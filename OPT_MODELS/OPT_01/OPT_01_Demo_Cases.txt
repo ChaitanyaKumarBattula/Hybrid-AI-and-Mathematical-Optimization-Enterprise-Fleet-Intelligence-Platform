@@ -1,0 +1,16 @@
+01 Normal distribution: OPTIMAL_REVIEW | cost INR 2300.0
+02 Surplus supply: OPTIMAL_REVIEW | cost INR 2180.0
+03 Insufficient supply: INFEASIBLE | cost INR N/A
+04 Lane closure: OPTIMAL_REVIEW | cost INR 2970.0
+05 Isolated customer: INFEASIBLE | cost INR N/A
+06 Lane capacity restriction: OPTIMAL_REVIEW | cost INR 2500.0
+07 Tariff increase: OPTIMAL_REVIEW | cost INR 2970.0
+08 Demand shift: OPTIMAL_REVIEW | cost INR 2180.0
+09 Depot outage: INFEASIBLE | cost INR N/A
+10 Zero demand: OPTIMAL_REVIEW | cost INR 0.0
+11 Equal tariffs: OPTIMAL_REVIEW | cost INR 1500.0
+12 Fractional tonnes: OPTIMAL_REVIEW | cost INR 2270.0
+13 Negative tariff (invalid): REJECTED | cost INR N/A
+14 Fuel surcharge enabled: OPTIMAL_REVIEW | cost INR 6757.667117885506
+15 Fuel price increase: OPTIMAL_REVIEW | cost INR 8243.556157180674
+Select case, reload demo data, execute optimisation. All values generated; no real dispatch.

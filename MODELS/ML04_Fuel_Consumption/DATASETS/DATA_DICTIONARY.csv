@@ -1,0 +1,12 @@
+variable,definition,role
+distance_km,Planned network distance (km),input
+traffic_index,Expected congestion index 0–1,input
+historical_speed_kph,"Historical road speed (km/h), not actual trip speed",input
+departure_hour,Departure hour 0–23,input
+load_fraction,Planned load/capacity ratio,input
+vehicle_age_years,Vehicle age in years,input
+gradient_pct,Mean absolute road gradient (%),input
+vehicle_type,Vehicle class,input
+weather,Expected weather,input
+road_type,Road class,input
+fuel_litres,Generated trip fuel consumed (litres),target

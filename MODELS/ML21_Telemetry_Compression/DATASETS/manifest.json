@@ -1,0 +1,6 @@
+{
+  "provenance": "Derived without new measurements from ML06 programmatically generated operational telemetry; same chronological splits and vehicle identifiers. Event labels excluded.",
+  "files": {
+    "telemetry.csv": "5345d2cf0bf034ec0f512db64e7356ad5552b4de175b09fd4c984c329349185a"
+  }
+}

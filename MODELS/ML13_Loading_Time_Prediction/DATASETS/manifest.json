@@ -1,0 +1,10 @@
+{
+  "provenance": "Programmatically generated loading operations linked to ML01 trip identifiers; not commercially measured. Duration includes queue delay. Features are assumed available before loading.",
+  "files": {
+    "DATA_DICTIONARY.csv": "9db40a5d576848fadcabec491b8b0fd5f8f47ca6e207b074486f97f6f3deacaa",
+    "validation.csv": "7e3176fe228a2cf6bd109f4c9c3cff9fce05bf5890c241d9eb4038de7b142c46",
+    "operational_records.csv": "b385186d8d6ae00b3239b947d598a2aa46a8475e45dc3164d21224a153c191ea",
+    "test.csv": "e0421a9fe8359c49e0542b5c1ecf9f76c68ba2ccd50dd5c9a448124749d7b7aa",
+    "train.csv": "21869cfe703746e78b33d9eb201b28a90422183d36ae883922eb674156528734"
+  }
+}

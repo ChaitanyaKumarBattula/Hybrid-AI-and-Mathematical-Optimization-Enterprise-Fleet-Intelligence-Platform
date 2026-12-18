@@ -1,0 +1,762 @@
+{
+  "01": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "02": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "closure"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "03": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "breakdown"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "04": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "depot"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "05": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "06": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": false,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "07": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": false,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "08": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 45.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "09": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 20.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "10": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 12,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 12,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "11": {
+    "travel": {
+      "distance_km": -1,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "12": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": true,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "13": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "14": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 30,
+      "engine_temp_c": 85.0,
+      "vibration_mm_s": 1.8,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 0,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": false,
+    "diversion": false,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  },
+  "15": {
+    "travel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "fuel": {
+      "distance_km": 24.0,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55.0,
+      "departure_hour": 6,
+      "load_fraction": 0.8383910841964312,
+      "vehicle_age_years": 5,
+      "gradient_pct": 1.7171241667484916,
+      "vehicle_type": "light_truck",
+      "weather": "clear",
+      "road_type": "urban"
+    },
+    "health": {
+      "age_years": 5,
+      "odometer_km": 300250.43886384496,
+      "days_since_service": 115,
+      "engine_temp_c": 110.0,
+      "vibration_mm_s": 6.0,
+      "battery_voltage": 12.61702012594807,
+      "fault_count": 4,
+      "weekly_km": 998.386692501588,
+      "vehicle_type": "light_truck"
+    },
+    "events": [
+      "none",
+      "closure",
+      "breakdown",
+      "depot",
+      "congestion"
+    ],
+    "spare": true,
+    "diversion": true,
+    "safety_hold": false,
+    "deadline": 100.0,
+    "fuel_weight": 2.0,
+    "time_weight": 1.0,
+    "late_weight": 3.0,
+    "risk_weight": 30.0,
+    "hold_loss": 240.0,
+    "secondary_delay": 20.0
+  }
+}

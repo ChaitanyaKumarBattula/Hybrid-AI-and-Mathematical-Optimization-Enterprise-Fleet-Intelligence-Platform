@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 7,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 360.0315336794322,
+    "greedy": 381.0819726897128
+  },
+  {
+    "seed": 19,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 360.0315336794322,
+    "greedy": 381.0819726897128
+  },
+  {
+    "seed": 31,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 360.0315336794322,
+    "greedy": 381.0819726897128
+  },
+  {
+    "seed": 43,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 360.0315336794322,
+    "greedy": 381.0819726897128
+  },
+  {
+    "seed": 97,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 360.0315336794322,
+    "greedy": 381.0819726897128
+  }
+]

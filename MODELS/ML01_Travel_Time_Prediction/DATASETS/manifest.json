@@ -1,0 +1,12 @@
+{
+  "origin": "Programmatically generated operational simulation; no commercial fleet observations. Relationships and noise are assumptions in generate().",
+  "seed": 42,
+  "records": 20000,
+  "split": "Chronological 70/15/15; final period includes modest drift",
+  "files": {
+    "test.csv": "b223155d53946aede9c5d3d4655a3cad7b747a78be917ac5e77126afd8ab022b",
+    "operational_records.csv": "1334bb0828dd80fe81efaf7682a15d0cf36acab7de5e8902a33946642d637008",
+    "train.csv": "cef9d9a709843cd5693d3dbaad31e2b56384bc20a2618cfb92ac4907d2fe9b45",
+    "validation.csv": "8a66a733b6a1f584dc36b16267a88bd05f13ccbecc63c98e050c6d0d951ed901"
+  }
+}

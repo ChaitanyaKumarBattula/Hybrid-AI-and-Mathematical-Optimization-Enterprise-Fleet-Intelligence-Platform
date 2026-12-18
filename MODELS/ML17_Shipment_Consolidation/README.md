@@ -1,0 +1,2 @@
+# ML17 — Shipment Consolidation Intelligence
+Custom FP-Growth with Apriori exact-count comparison. Programmatically generated 12,000 baskets, chronological 70/15/15 split. Max itemset length three, validation-selected support, fixed confidence 0.35 and lift >1. Run root CMD options 70–73. JSON rule artifact is a deployable lookup, not an executable classifier. See the executed notebook and Word report. No commercial or Windows validation; association is not proof of consolidation savings. No new dependency.

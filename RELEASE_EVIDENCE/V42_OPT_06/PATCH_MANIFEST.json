@@ -1,0 +1,150 @@
+{
+  "baseline": "V41_OPT_05 candidate",
+  "release": "V42_OPT_06 candidate",
+  "files": [
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/Demo_Results.json",
+      "sha256": "63c4dde3016488ad944aa16ae45687e76332df70848b55fa10b8564477e72c0e",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/OPT_06_Demo_Cases.txt",
+      "sha256": "0dc3bb6b04c92af1172a124289e046a832c9cabaa55d8e4a5701ddbd3d33bac2",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/OPT_06_Engineering.ipynb",
+      "sha256": "3f25e8dce813fa60dcdac35c3f268af81f18d169d648f2a6bb42b15cd3c56e03",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/OPT_06_Engineering_Report.docx",
+      "sha256": "744f3ca09dafa507de3e69863ed5d583c5a1c2061e5f45fa585d1f14388ec645",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/Operational_Scenarios.json",
+      "sha256": "3281f6df3b2203caf612036a7a2ec11015daf7219021eb33a77c3eee3febc665",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/OPT_MODELS/OPT_06/engine.py",
+      "sha256": "5d6ff02dd0665fe95bede3bb35e5193a7b0ec4a5dc437c5e028fc1e3574e6395",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/main.py",
+      "sha256": "ffe23a8839737d87e3ea1681190b9c521d11b39165488790f6eff9eedf244b50",
+      "previous_sha256": "43eea3ec06b6de1c38ed43d830d611065a4fd251f1154e51731c9e8a871b8507",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/static/opt6.js",
+      "sha256": "f3d0a788bc464f36a4405e82803b0bccc6a48ad68b725614ab198aa61fa1689c",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/opt6_explain.html",
+      "sha256": "c95fe1b1822e98b3ef672f92e670b6f055f059c0ced72e1c288b80f0ef89f637",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/opt_6.html",
+      "sha256": "6494a040e312d02a56bdd90a402420153c522fc6eea12750f14bfc3a35307237",
+      "previous_sha256": null,
+      "operation": "add"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/opt_home.html",
+      "sha256": "ff8ae049250b37bdd24e62404d592387a8c2e93f39e8a1242575e583e2e7e204",
+      "previous_sha256": "4765362900afc26c8be7917ca4ec3283cc482ffed04cb851b79b330a09490d20",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid10.py",
+      "sha256": "900f3b0293ee0edf6df42ccef2b09b9517e5eb09c95acb52c6e0cfc6613a2f49",
+      "previous_sha256": "c6f8b38327cc3bccffcbf72b48c03855bfd9a2b017767eb5ab9d42fc67a4e737",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid11.py",
+      "sha256": "5aa31e016d4aa900312289a85b00fe4a930859bc3a9edbdd3eaf6ed2f9db1640",
+      "previous_sha256": "56e6d0f1e3229a9666403d5952f790f9d0c2e8c5739e770a623f7741ab735976",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid12.py",
+      "sha256": "6bb5f1e4975eddb2fafef81b56e6bfe8c6aa74931aef4a16902f22e966f90805",
+      "previous_sha256": "12ec666faef2df19a9b8569c7926eb9458c946496f0fef987082ceb0933202df",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid6.py",
+      "sha256": "a5fc6cf9d44b61e8354f98f3d4bcc31625ae3e2f313e7d7395041e15bb8ea0e7",
+      "previous_sha256": "1c718ce7f6464a7db732401fe6b7405c1740a036ad56bae50429b985ab54107b",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid7.py",
+      "sha256": "baee83358bf6cf373d2c78d0ce676526796592b183e523073385584b94a49d23",
+      "previous_sha256": "f5de8b30a2701d671f2beb7d463ff96f9b83b28f7325128b45dc37c22346afed",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid8.py",
+      "sha256": "84fd1924836d6d67c0e8b9443a2aca8093d2ffa9f851cae0f815daecb32870ff",
+      "previous_sha256": "423ba35d8e6d137ed2102f07db95641ab51e6c6bcb3196535bf22dbca0b1c0a9",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_hybrid9.py",
+      "sha256": "c9ac4efa1fecfc705e9244c1693f257303ae127d538132d4c92d8b3cc43d2cf6",
+      "previous_sha256": "56426bbfbb6a6561eb6810eecdb6849df39252a3784a0e64cb2e95fd96a1d8dd",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_opt2.py",
+      "sha256": "264654303581ee605235eb2b5c570df66348d0301abbf9bf4dec7689724fc82c",
+      "previous_sha256": "55fc74a721c7f6b942ac85b5389910ee4bc11d6bbd15572848d8a8bc1f2b16b3",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_opt3.py",
+      "sha256": "2e027fa6a5467039dc07530a6bc3cf796852497f1e9e3c629c9e983f1be9a39a",
+      "previous_sha256": "06e0ea08d22dbdee926c45c196bdd534721eeb736549456cfef40720054a3d28",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_opt4.py",
+      "sha256": "dcc55091a8e81ca8cc69342bde3c9ccd62fcafb82a17f7ba3056e30256248b93",
+      "previous_sha256": "9328b535a5982d67b83a1708205ba587b432a1716a01f36c6ff13a6013b83c4d",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_opt5.py",
+      "sha256": "2da6e8767e60dffc519b3e3b6217086a9199f94db027f49fb675a311722b5257",
+      "previous_sha256": "4d6028dcf72117b9453090b52ada003940c8e910adfbb6b1b1d83a71dd2b2d1b",
+      "operation": "replace"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_opt6.py",
+      "sha256": "f3b31c6673ab2b4ce6f6544ca421477bcb55e957fdfd04c31660d9279c617d83",
+      "previous_sha256": null,
+      "operation": "add"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+.........................................................F
+=================================== FAILURES ===================================
+__________________________________ test_pages __________________________________
+
+    def test_pages():
+     assert 'AI_10 Hybrid' in c.get('/ai').text
+     assert 'Execute Hybrid AI' in c.get('/ai/10').text
+     assert 'Typical Inputs to the AI Algorithm' in c.get('/ai/10/explain').text
+>    assert c.get('/health').json()['release']=='V45_OPT_09'
+E    AssertionError: assert 'V46_OPT_10' == 'V45_OPT_09'
+E      
+E      - V45_OPT_09
+E      ?   ^      -
+E      + V46_OPT_10
+E      ?   ^     +
+
+WEB_APP/tests/test_hybrid10.py:25: AssertionError
+=============================== warnings summary ===============================
+WEB_APP/tests/test_hybrid10.py: 16 warnings
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED WEB_APP/tests/test_hybrid10.py::test_pages - AssertionError: assert 'V46_OPT_10' == 'V45_OPT_09'
+  
+  - V45_OPT_09
+  ?   ^      -
+  + V46_OPT_10
+  ?   ^     +
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 57 passed, 16 warnings in 8.09s
+Exception ignored in: <function Booster.__del__ at 0x7f0d2ad53a60>
+Traceback (most recent call last):
+  File "/opt/pyvenv/lib/python3.13/site-packages/xgboost/core.py", line 2092, in __del__
+AttributeError: 'NoneType' object has no attribute 'XGBoosterFree'

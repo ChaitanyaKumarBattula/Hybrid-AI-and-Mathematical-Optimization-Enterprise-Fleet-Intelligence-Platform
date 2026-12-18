@@ -1,0 +1,12 @@
+{
+  "provenance": "Programmatically generated operational simulation; not observed commercial data. Network-wide order totals, not a direct aggregation of ML01 trips.",
+  "seed": 3103,
+  "rows": 1825,
+  "files": {
+    "test.csv": "c7c6105c290f31ee0b87b88a5bccf9c707fba1f4480385365db91ba12a8cc64c",
+    "operational_records.csv": "7bbf52622aa5c2b6b20012a88b63d6562741f3056a65f45c26a0e948e9d8fbed",
+    "train.csv": "2315b094009ee0ca6f73f3729cb822bfe882bcc83f153ffdd4017f92b682db52",
+    "validation.csv": "33a1e728d28d6c3b2c65963b5becc67f5c0e2cbde04b2c940346a5031221f940",
+    "DATA_DICTIONARY.csv": "820094efcf4cc95b429da70f8bc5855e35b8cc85385ef78e2ec88afe6cbea9ed"
+  }
+}

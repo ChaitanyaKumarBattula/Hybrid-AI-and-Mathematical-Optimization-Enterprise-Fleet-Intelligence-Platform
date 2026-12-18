@@ -1,0 +1,62 @@
+AI_12 — Demonstration catalogue
+Select case; Reload Demo Data; Execute Hybrid AI.
+
+01 — Normal contingency
+All three strategies and four adverse events.
+Expected: reserve_spare; worst loss 193.61; reference match true; leaves 41/69
+
+02 — Road closure only
+Worst-case road closure.
+Expected: prebook_diversion; worst loss 93.30; reference match true; leaves 11/14
+
+03 — Vehicle breakdown only
+Worst-case breakdown.
+Expected: reserve_spare; worst loss 95.58; reference match true; leaves 10/14
+
+04 — Depot outage only
+Worst-case depot outage.
+Expected: standard; worst loss 175.69; reference match true; leaves 11/14
+
+05 — Severe congestion only
+Worst-case congestion.
+Expected: prebook_diversion; worst loss 93.30; reference match true; leaves 15/20
+
+06 — No spare vehicle
+Transfer unavailable.
+Expected: hold; worst loss 240.00; reference match true; leaves 21/45
+
+07 — No alternate road
+Diversion unavailable.
+Expected: hold; worst loss 240.00; reference match true; leaves 15/41
+
+08 — Tight deadline
+Increased lateness losses.
+Expected: hold; worst loss 240.00; reference match true; leaves 26/69
+
+09 — High fuel priority
+Increase fuel weight.
+Expected: hold; worst loss 240.00; reference match true; leaves 21/69
+
+10 — Older vehicle
+Change fuel and health observations.
+Expected: reserve_spare; worst loss 194.84; reference match true; leaves 41/69
+
+11 — Invalid distance
+Reject invalid model input.
+Expected: rejection (422).
+
+12 — Safety hold
+No dispatch permitted.
+Expected: hold; worst loss 240.00; reference match true; leaves 9/9
+
+13 — No disruptions
+Nominal scenario only.
+Expected: standard; worst loss 45.45; reference match true; leaves 7/7
+
+14 — No recovery resources
+No spare or diversion.
+Expected: hold; worst loss 240.00; reference match true; leaves 12/23
+
+15 — High health risk
+Change health observations.
+Expected: standard; worst loss 203.98; reference match true; leaves 39/69

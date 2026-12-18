@@ -1,0 +1,1 @@
+920 files under AI_MODELS, OPT_MODELS, MODELS and SAVED_MODELS verified byte-identical against V46. V47 and V48 patch manifests verified before applying.

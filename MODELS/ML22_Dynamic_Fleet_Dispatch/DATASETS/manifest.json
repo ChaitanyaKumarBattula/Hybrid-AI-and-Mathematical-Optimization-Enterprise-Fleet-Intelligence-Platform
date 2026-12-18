@@ -1,0 +1,8 @@
+{
+  "files": {
+    "stress.npz": "02846d84f32901cebc56128eec7adb9234ba56abb016e747402574569c85a8d0",
+    "test.npz": "568c10381c6957eb59e7abf248a7c669ffecedb52f1dc052542229865c752b6e",
+    "validation.npz": "07c4523f2d100d58ec17b3e6dcb88f47fee798b4da9bf89e85a5bf7688a73981"
+  },
+  "provenance": "Programmatically generated dispatch simulator scenarios, independent seeds"
+}

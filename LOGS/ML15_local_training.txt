@@ -1,0 +1,52 @@
+{
+  "model": {
+    "mae": 7.58807869011163,
+    "rmse": 9.56668276084114,
+    "smape": 10.477850651573473,
+    "bias": 0.5648589562747124
+  },
+  "baseline": {
+    "mae": 9.989010989010989,
+    "rmse": 12.635057920116102,
+    "smape": 13.801942469962889,
+    "bias": 0.15384615384615385
+  },
+  "per_depot": {
+    "D01": {
+      "mae": 7.938829582175191,
+      "rmse": 10.31498461517852,
+      "smape": 8.405551101114046,
+      "bias": 1.5031620422668297
+    },
+    "D02": {
+      "mae": 8.393052166392692,
+      "rmse": 10.23533262682515,
+      "smape": 11.041965286062041,
+      "bias": -0.37938487238700985
+    },
+    "D03": {
+      "mae": 6.43235432176701,
+      "rmse": 7.962619892133753,
+      "smape": 11.98603556754433,
+      "bias": 0.570799698944317
+    }
+  },
+  "selected": {
+    "D01": [
+      "mul",
+      "add"
+    ],
+    "D02": [
+      "add",
+      "add"
+    ],
+    "D03": [
+      "add",
+      "damped"
+    ]
+  },
+  "runtime_seconds": 10.81359058399994,
+  "evaluation": "7-day rolling forecasts, refit using prior observations only; deployment fit includes all observed dates after evaluation",
+  "provenance": "Programmatically generated depot order allocation, not measured commercial data",
+  "artifact_sha256": "85f0376e13e2fba3f11286357a8c3376b8d89f07943581ed97f0b524a914df86"
+}

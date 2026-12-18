@@ -1,0 +1,10 @@
+field,role,description
+orders_90d,feature,Orders in preceding 90 days
+recency_days,feature,Days since last order
+mean_order_value_inr,feature,Mean order value INR
+mean_weight_kg,feature,Mean shipment weight kg
+urgent_fraction,feature,Share urgent orders
+return_fraction,feature,Share returned orders
+reference_segment,evaluation only,"Generator reference profile, not a training label"
+customer_id,identifier,Fictional unique customer
+split,partition,Independent customer partition

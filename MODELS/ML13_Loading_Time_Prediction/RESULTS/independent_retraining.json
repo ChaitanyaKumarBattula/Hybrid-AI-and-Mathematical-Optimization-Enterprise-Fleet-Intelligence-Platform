@@ -1,0 +1,137 @@
+{
+  "metrics_match": false,
+  "hash_match": true,
+  "local": {
+    "test": {
+      "mae": 4.532901519292458,
+      "rmse": 6.41356527043527,
+      "r2": 0.9545067082749502,
+      "bias": -0.1469454797416867,
+      "p90_abs": 9.23488091000093
+    },
+    "baseline": {
+      "mae": 10.819918362731189,
+      "rmse": 18.127540617191066,
+      "r2": 0.636565544840267,
+      "bias": -2.4111674431458865,
+      "p90_abs": 22.79302718852838
+    },
+    "median_baseline": {
+      "mae": 19.22557622774331,
+      "rmse": 31.168208659267766,
+      "r2": -0.07441486762599059,
+      "bias": -8.202678590329654,
+      "p90_abs": 41.890830536092494
+    },
+    "validation": {
+      "mae": 4.548244922099068,
+      "rmse": 6.254312295076815,
+      "r2": 0.9539349724429633,
+      "bias": 0.07712982931565612,
+      "p90_abs": 9.278912936669697
+    },
+    "tuning": [
+      {
+        "params": {
+          "n_estimators": 40,
+          "max_depth": 12,
+          "min_samples_leaf": 4
+        },
+        "mae": 4.6779970698524105
+      },
+      {
+        "params": {
+          "n_estimators": 60,
+          "max_depth": 18,
+          "min_samples_leaf": 2
+        },
+        "mae": 4.548244922099068
+      },
+      {
+        "params": {
+          "n_estimators": 40,
+          "max_depth": 18,
+          "min_samples_leaf": 6
+        },
+        "mae": 4.622062502779388
+      }
+    ],
+    "selected": {
+      "n_estimators": 60,
+      "max_depth": 18,
+      "min_samples_leaf": 2
+    },
+    "learning": [
+      {
+        "records": 1000,
+        "mae": 5.6037745857968595
+      },
+      {
+        "records": 4000,
+        "mae": 4.919470224929544
+      },
+      {
+        "records": 8000,
+        "mae": 4.615600690711533
+      },
+      {
+        "records": 14000,
+        "mae": 4.548244922099068
+      }
+    ],
+    "importance": [
+      {
+        "feature": "parcel_count",
+        "mae_increase": 14.942869506979983
+      },
+      {
+        "feature": "total_weight_kg",
+        "mae_increase": 2.000307995665616
+      },
+      {
+        "feature": "load_fraction",
+        "mae_increase": 0.16394806487366775
+      },
+      {
+        "feature": "staff_count",
+        "mae_increase": 6.778924799932176
+      },
+      {
+        "feature": "queue_length",
+        "mae_increase": 2.192248179280244
+      },
+      {
+        "feature": "departure_hour",
+        "mae_increase": 0.006327187666054002
+      },
+      {
+        "feature": "vehicle_type",
+        "mae_increase": 0.0061222833981817715
+      },
+      {
+        "feature": "depot_id",
+        "mae_increase": 0.8626953290510784
+      },
+      {
+        "feature": "handling_type",
+        "mae_increase": 4.894835883306369
+      }
+    ],
+    "seconds": 4.82981232200018,
+    "sklearn": "1.8.0",
+    "model_sha256": "d781ccd49e2da0dba3af4a7d363f3ea1c8b2b23f941178658188aabac029aaf6",
+    "data_manifest_sha256": "2000f974846fa5b648919d14094bfbdfa2f7707f3d8fbb3a7e62f5a94d0c3774",
+    "features": [
+      "parcel_count",
+      "total_weight_kg",
+      "load_fraction",
+      "staff_count",
+      "queue_length",
+      "departure_hour",
+      "vehicle_type",
+      "depot_id",
+      "handling_type"
+    ],
+    "target": "loading_minutes"
+  }
+}

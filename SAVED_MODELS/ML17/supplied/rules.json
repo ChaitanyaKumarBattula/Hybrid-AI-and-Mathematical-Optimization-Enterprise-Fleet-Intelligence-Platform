@@ -1,0 +1,279 @@
+{
+  "confidence": 0.35,
+  "itemsets": [
+    {
+      "count": 1727,
+      "items": [
+        "Accessories"
+      ]
+    },
+    {
+      "count": 1112,
+      "items": [
+        "Accessories",
+        "Electronics"
+      ]
+    },
+    {
+      "count": 2093,
+      "items": [
+        "Apparel"
+      ]
+    },
+    {
+      "count": 1120,
+      "items": [
+        "Apparel",
+        "Footwear"
+      ]
+    },
+    {
+      "count": 2101,
+      "items": [
+        "Books"
+      ]
+    },
+    {
+      "count": 1073,
+      "items": [
+        "Books",
+        "Stationery"
+      ]
+    },
+    {
+      "count": 1821,
+      "items": [
+        "Cleaning"
+      ]
+    },
+    {
+      "count": 1181,
+      "items": [
+        "Cleaning",
+        "Personal care"
+      ]
+    },
+    {
+      "count": 2070,
+      "items": [
+        "Electronics"
+      ]
+    },
+    {
+      "count": 1763,
+      "items": [
+        "Footwear"
+      ]
+    },
+    {
+      "count": 2109,
+      "items": [
+        "Homeware"
+      ]
+    },
+    {
+      "count": 1127,
+      "items": [
+        "Homeware",
+        "Kitchenware"
+      ]
+    },
+    {
+      "count": 1726,
+      "items": [
+        "Kitchenware"
+      ]
+    },
+    {
+      "count": 2174,
+      "items": [
+        "Personal care"
+      ]
+    },
+    {
+      "count": 2097,
+      "items": [
+        "Sports"
+      ]
+    },
+    {
+      "count": 1079,
+      "items": [
+        "Sports",
+        "Toys"
+      ]
+    },
+    {
+      "count": 1694,
+      "items": [
+        "Stationery"
+      ]
+    },
+    {
+      "count": 1721,
+      "items": [
+        "Toys"
+      ]
+    }
+  ],
+  "max_len": 3,
+  "rules": [
+    {
+      "a": [
+        "Accessories"
+      ],
+      "b": [
+        "Electronics"
+      ],
+      "confidence": 0.6438911407064273,
+      "conviction": 2.116126596980255,
+      "leverage": 0.08171641156462583,
+      "lift": 2.612891585475357,
+      "support": 0.13238095238095238
+    },
+    {
+      "a": [
+        "Electronics"
+      ],
+      "b": [
+        "Accessories"
+      ],
+      "confidence": 0.5371980676328502,
+      "conviction": 1.7165113331345059,
+      "leverage": 0.08171641156462583,
+      "lift": 2.612891585475357,
+      "support": 0.13238095238095238
+    },
+    {
+      "a": [
+        "Apparel"
+      ],
+      "b": [
+        "Footwear"
+      ],
+      "confidence": 0.5351170568561873,
+      "conviction": 1.6996085988352174,
+      "leverage": 0.08103799603174602,
+      "lift": 2.5496218250663487,
+      "support": 0.13333333333333333
+    },
+    {
+      "a": [
+        "Footwear"
+      ],
+      "b": [
+        "Apparel"
+      ],
+      "confidence": 0.6352807714123653,
+      "conviction": 2.05866122343183,
+      "leverage": 0.08103799603174602,
+      "lift": 2.5496218250663487,
+      "support": 0.13333333333333333
+    },
+    {
+      "a": [
+        "Books"
+      ],
+      "b": [
+        "Stationery"
+      ],
+      "confidence": 0.5107091861018562,
+      "conviction": 1.6316131647211414,
+      "leverage": 0.07729742063492062,
+      "lift": 2.5324422451331716,
+      "support": 0.12773809523809523
+    },
+    {
+      "a": [
+        "Stationery"
+      ],
+      "b": [
+        "Books"
+      ],
+      "confidence": 0.6334120425029516,
+      "conviction": 2.0455689747718733,
+      "leverage": 0.07729742063492062,
+      "lift": 2.532442245133171,
+      "support": 0.12773809523809523
+    },
+    {
+      "a": [
+        "Cleaning"
+      ],
+      "b": [
+        "Personal care"
+      ],
+      "confidence": 0.6485447556287754,
+      "conviction": 2.1089185267857147,
+      "leverage": 0.08448903061224491,
+      "lift": 2.505876700681561,
+      "support": 0.1405952380952381
+    },
+    {
+      "a": [
+        "Personal care"
+      ],
+      "b": [
+        "Cleaning"
+      ],
+      "confidence": 0.5432382704691813,
+      "conviction": 1.714710832973673,
+      "leverage": 0.08448903061224491,
+      "lift": 2.505876700681561,
+      "support": 0.1405952380952381
+    },
+    {
+      "a": [
+        "Homeware"
+      ],
+      "b": [
+        "Kitchenware"
+      ],
+      "confidence": 0.5343764817449028,
+      "conviction": 1.7063652894966541,
+      "leverage": 0.08257746598639455,
+      "lift": 2.600673491690141,
+      "support": 0.13416666666666666
+    },
+    {
+      "a": [
+        "Kitchenware"
+      ],
+      "b": [
+        "Homeware"
+      ],
+      "confidence": 0.6529548088064889,
+      "conviction": 2.1580145480562836,
+      "leverage": 0.08257746598639455,
+      "lift": 2.600673491690141,
+      "support": 0.13416666666666666
+    },
+    {
+      "a": [
+        "Sports"
+      ],
+      "b": [
+        "Toys"
+      ],
+      "confidence": 0.5145445875059609,
+      "conviction": 1.6378827532977827,
+      "leverage": 0.07730531462585034,
+      "lift": 2.5114320366357186,
+      "support": 0.12845238095238096
+    },
+    {
+      "a": [
+        "Toys"
+      ],
+      "b": [
+        "Sports"
+      ],
+      "confidence": 0.6269610691458455,
+      "conviction": 2.0114714063195374,
+      "leverage": 0.07730531462585034,
+      "lift": 2.5114320366357186,
+      "support": 0.12845238095238096
+    }
+  ],
+  "support": 0.06
+}

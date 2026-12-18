@@ -1,0 +1,17 @@
+........................................................................ [ 39%]
+........................................................................ [ 79%]
+.....................................                                    [100%]
+=============================== warnings summary ===============================
+MODELS/ML05_Vehicle_Breakdown_Risk/TESTS/test_ml05.py::test_missing
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+    warnings.warn(msg, UserWarning)
+
+MODELS/ML14_Order_Cancellation/TESTS/test_ml14.py::test_reload
+MODELS/ML14_Order_Cancellation/TESTS/test_ml14.py::test_missing
+MODELS/ML14_Order_Cancellation/TESTS/test_ml14.py::test_probabilities
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+181 passed, 4 warnings in 10.74s
+GREEN - PASSED

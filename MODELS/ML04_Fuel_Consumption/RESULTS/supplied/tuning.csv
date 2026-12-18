@@ -1,0 +1,4 @@
+n_estimators,max_depth,learning_rate,min_samples_leaf,validation_mae
+35,2,0.15,15,2.449920603904793
+50,3,0.15,15,1.60087718898017
+60,3,0.12,15,1.6438766263947864

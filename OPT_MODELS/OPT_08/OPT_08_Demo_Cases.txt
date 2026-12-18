@@ -1,0 +1,17 @@
+V44_OPT_08 | Generated operational scenarios
+Select case, reload, execute.
+01 Normal network: OPTIMAL_REVIEW | cost INR 346.0 | opened 2
+02 Higher demand: OPTIMAL_REVIEW | cost INR 502.0 | opened 1
+03 Depot closed: OPTIMAL_REVIEW | cost INR 466.0 | opened 1
+04 Capacity shortage: INFEASIBLE | cost INR N/A | opened N/A
+05 High opening cost: OPTIMAL_REVIEW | cost INR 466.0 | opened 1
+06 Mandatory depot: OPTIMAL_REVIEW | cost INR 466.0 | opened 1
+07 Mandatory closed depot: INFEASIBLE | cost INR N/A | opened N/A
+08 Customer lane blocked: OPTIMAL_REVIEW | cost INR 466.0 | opened 1
+09 Isolated customer: INFEASIBLE | cost INR N/A | opened N/A
+10 Zero customers: OPTIMAL_REVIEW | cost INR 0.0 | opened 0
+11 Single customer: OPTIMAL_REVIEW | cost INR 140.0 | opened 1
+12 Equal assignment tariffs: OPTIMAL_REVIEW | cost INR 340.0 | opened 2
+13 Invalid capacity: REJECTED | cost INR N/A | opened N/A
+14 Fractional demand: OPTIMAL_REVIEW | cost INR 351.0 | opened 2
+15 Expanded network: OPTIMAL_REVIEW | cost INR 550.0 | opened 3

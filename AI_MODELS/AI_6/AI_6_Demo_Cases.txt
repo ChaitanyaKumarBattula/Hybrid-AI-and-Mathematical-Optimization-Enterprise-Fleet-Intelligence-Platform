@@ -1,0 +1,118 @@
+FLEET INTELLIGENCE — AI_6 CASE-BASED DISRUPTION MANAGEMENT
+Use Artificial Intelligence > Logistics Disruption Management. Select scenario, Reload Demo Data, Execute Hybrid AI.
+Generated histories and configured similarity policy; recommendations require human review.
+Reference values below are actual development executions, not field outcomes.
+
+01 — Minor traffic delay
+Retrieve a comparable minor traffic disruption.
+Inputs: {"incident_type": "traffic_delay", "severity": 20, "elapsed_delay_minutes": 10, "remaining_deadline_minutes": 150, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: NOTIFY_AND_MONITOR
+Observed: NOTIFY_AND_MONITOR; best compatible similarity: 0.986743; PASS
+
+02 — Severe peak traffic
+Retrieve an alternative-route response.
+Inputs: {"incident_type": "traffic_delay", "severity": 85, "elapsed_delay_minutes": 65, "remaining_deadline_minutes": 45, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.95, "historical_speed_kph": 20, "departure_hour": 17, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: REQUEST_ALTERNATE_ROUTE
+Observed: REQUEST_ALTERNATE_ROUTE; best compatible similarity: 0.994167; PASS
+
+03 — Traffic — no alternative
+Reject incompatible alternative-route precedents.
+Inputs: {"incident_type": "traffic_delay", "severity": 85, "elapsed_delay_minutes": 65, "remaining_deadline_minutes": 45, "route_open": true, "alternate_route_open": false, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.95, "historical_speed_kph": 20, "departure_hour": 17, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: 0.390049; PASS
+
+04 — Road closed — alternative open
+Only an alternate route may be proposed.
+Inputs: {"incident_type": "traffic_delay", "severity": 85, "elapsed_delay_minutes": 65, "remaining_deadline_minutes": 45, "route_open": false, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.95, "historical_speed_kph": 20, "departure_hour": 17, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: REQUEST_ALTERNATE_ROUTE
+Observed: REQUEST_ALTERNATE_ROUTE; best compatible similarity: 0.994167; PASS
+
+05 — Minor vehicle warning
+Retrieve an inspection response.
+Inputs: {"incident_type": "vehicle_warning", "severity": 25, "elapsed_delay_minutes": 15, "remaining_deadline_minutes": 140, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 50, "engine_temp_c": 94, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ARRANGE_INSPECTION
+Observed: ARRANGE_INSPECTION; best compatible similarity: 0.995209; PASS
+
+06 — Severe vehicle warning
+Retrieve spare-vehicle transfer response.
+Inputs: {"incident_type": "vehicle_warning", "severity": 85, "elapsed_delay_minutes": 55, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 11, "odometer_km": 340000, "days_since_service": 110, "engine_temp_c": 105, "vibration_mm_s": 5.4, "battery_voltage": 11.4, "fault_count": 6, "weekly_km": 1900}
+Expected: REQUEST_SPARE_TRANSFER
+Observed: REQUEST_SPARE_TRANSFER; best compatible similarity: 0.989691; PASS
+
+07 — Severe warning — no spare
+Reject spare transfer when resource unavailable.
+Inputs: {"incident_type": "vehicle_warning", "severity": 85, "elapsed_delay_minutes": 55, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": false, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 11, "odometer_km": 340000, "days_since_service": 110, "engine_temp_c": 105, "vibration_mm_s": 5.4, "battery_voltage": 11.4, "fault_count": 6, "weekly_km": 1900}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: 0.316941; PASS
+
+08 — Minor warehouse delay
+Retrieve loading rescheduling response.
+Inputs: {"incident_type": "warehouse_delay", "severity": 25, "elapsed_delay_minutes": 15, "remaining_deadline_minutes": 140, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: RESCHEDULE_LOADING
+Observed: RESCHEDULE_LOADING; best compatible similarity: 0.989706; PASS
+
+09 — Severe warehouse backlog
+Retrieve additional staffing response.
+Inputs: {"incident_type": "warehouse_delay", "severity": 85, "elapsed_delay_minutes": 65, "remaining_deadline_minutes": 45, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: REQUEST_EXTRA_STAFF
+Observed: REQUEST_EXTRA_STAFF; best compatible similarity: 0.974618; PASS
+
+10 — Warehouse — no extra staff
+Reject staffing response when unavailable.
+Inputs: {"incident_type": "warehouse_delay", "severity": 85, "elapsed_delay_minutes": 65, "remaining_deadline_minutes": 45, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": false, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: 0.6547; PASS
+
+11 — Unseen address exception
+Abstain for an unsupported incident category.
+Inputs: {"incident_type": "address_exception", "severity": 20, "elapsed_delay_minutes": 10, "remaining_deadline_minutes": 150, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: None; PASS
+
+12 — Invalid observation
+Reject negative elapsed delay.
+Inputs: {"incident_type": "traffic_delay", "severity": 20, "elapsed_delay_minutes": -5, "remaining_deadline_minutes": 150, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: REJECTED
+Observed: REJECTED; best compatible similarity: None; PASS
+
+13 — Reported safety stop
+Direct safety hold overrides historical retrieval.
+Inputs: {"incident_type": "traffic_delay", "severity": 20, "elapsed_delay_minutes": 10, "remaining_deadline_minutes": 150, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": true, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: SAFETY_HOLD
+Observed: SAFETY_HOLD; best compatible similarity: 0.986743; PASS
+
+14 — Both roads closed
+Abstain when no traffic resolution is feasible.
+Inputs: {"incident_type": "traffic_delay", "severity": 20, "elapsed_delay_minutes": 10, "remaining_deadline_minutes": 150, "route_open": false, "alternate_route_open": false, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: None; PASS
+
+15 — Novel traffic combination
+Exercise low-similarity abstention.
+Inputs: {"incident_type": "traffic_delay", "severity": 5, "elapsed_delay_minutes": 180, "remaining_deadline_minutes": 1, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 150, "traffic_index": 0.99, "historical_speed_kph": 20, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ESCALATE
+Observed: ESCALATE; best compatible similarity: 0.725833; PASS
+
+16 — Controlled traffic - free flow
+Fixed severity, delay and deadline; compare Case 17.
+Inputs: {"incident_type": "traffic_delay", "severity": 50, "elapsed_delay_minutes": 35, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: NOTIFY_AND_MONITOR
+Observed: NOTIFY_AND_MONITOR; best compatible similarity: 0.810238; PASS
+
+17 — Controlled traffic - congestion
+Only ML01 journey observations change from Case 16.
+Inputs: {"incident_type": "traffic_delay", "severity": 50, "elapsed_delay_minutes": 35, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.95, "historical_speed_kph": 20, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: REQUEST_ALTERNATE_ROUTE
+Observed: REQUEST_ALTERNATE_ROUTE; best compatible similarity: 0.905833; PASS
+
+18 — Controlled vehicle - lower risk
+Fixed severity, delay and deadline; compare Case 19.
+Inputs: {"incident_type": "vehicle_warning", "severity": 50, "elapsed_delay_minutes": 35, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 4, "odometer_km": 95000, "days_since_service": 50, "engine_temp_c": 94, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600}
+Expected: ARRANGE_INSPECTION
+Observed: ARRANGE_INSPECTION; best compatible similarity: 0.907193; PASS
+
+19 — Controlled vehicle - higher risk
+Only ML05 vehicle observations change from Case 18.
+Inputs: {"incident_type": "vehicle_warning", "severity": 50, "elapsed_delay_minutes": 35, "remaining_deadline_minutes": 50, "route_open": true, "alternate_route_open": true, "replacement_vehicle_available": true, "extra_staff_available": true, "reported_stop": false, "distance_km": 30, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "age_years": 11, "odometer_km": 340000, "days_since_service": 110, "engine_temp_c": 105, "vibration_mm_s": 5.4, "battery_voltage": 11.4, "fault_count": 6, "weekly_km": 1900}
+Expected: REQUEST_SPARE_TRANSFER
+Observed: REQUEST_SPARE_TRANSFER; best compatible similarity: 0.914572; PASS

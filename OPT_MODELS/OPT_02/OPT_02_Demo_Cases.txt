@@ -1,0 +1,16 @@
+01 Normal fleet: OPTIMAL_REVIEW | INR 11048.680057156245
+02 Higher demand: OPTIMAL_REVIEW | INR 20357.36011431249
+03 Low demand: OPTIMAL_REVIEW | INR 2979.377988009313
+04 Vehicle unavailable: INFEASIBLE | INR N/A
+05 Short shifts: INFEASIBLE | INR N/A
+06 Insufficient capacity: INFEASIBLE | INR N/A
+07 Zero demand: OPTIMAL_REVIEW | INR 0.0
+08 High fuel price: OPTIMAL_REVIEW | INR 17347.653434944434
+09 Peak traffic: INFEASIBLE | INR N/A
+10 Fixed cost increase: OPTIMAL_REVIEW | INR 17798.680057156245
+11 Single vehicle: OPTIMAL_REVIEW | INR 5099.9240811376185
+12 No vehicles available: INFEASIBLE | INR N/A
+13 Invalid demand: REJECTED | INR N/A
+14 Fractional demand: OPTIMAL_REVIEW | INR 11048.680057156245
+15 Zero fuel price: OPTIMAL_REVIEW | INR 2630.0
+Reload case, execute optimisation. Generated data; no dispatch.

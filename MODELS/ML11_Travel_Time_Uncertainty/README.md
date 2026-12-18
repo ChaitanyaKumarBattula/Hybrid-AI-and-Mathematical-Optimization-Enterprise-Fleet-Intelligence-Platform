@@ -1,0 +1,3 @@
+# ML11 — Travel Time Uncertainty
+By CHAITANYA KUMAR BATTULA. AI-assisted engineering.
+Three histogram gradient boosting quantile estimators (P10/P50/P90), preprocessing and ordering guardrail. Included records are programmatically generated operational trips shared with ML01. Run `python engine.py train --source local` with the root environment; `python engine.py verify --source local` verifies it. Supplied artifacts are separate. `python build_notebook.py` executes the notebook using supplied results by default. The notebook includes diagnostics and charts. Coverage on the final period is below nominal; experimental advisory only. Do not load untrusted artifacts. Windows and commercial validation are pending.

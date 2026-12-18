@@ -1,0 +1,3102 @@
+{
+  "01": {
+    "case": "01",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.731795895709394,
+    "posterior_any": 0.731795895709394,
+    "posterior_multiple": 0.25585754523855264,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.26820410429060604,
+        "likelihood": 1,
+        "weight": 0.26820410429060604,
+        "posterior": 0.26820410429060604
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.023717316303167563,
+        "likelihood": 1,
+        "weight": 0.023717316303167563,
+        "posterior": 0.023717316303167563
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.3080206188236297,
+        "likelihood": 1,
+        "weight": 0.3080206188236297,
+        "posterior": 0.3080206188236297
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.027238294745190853,
+        "likelihood": 1,
+        "weight": 0.027238294745190853,
+        "posterior": 0.027238294745190853
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.038729110455625326,
+        "likelihood": 1,
+        "weight": 0.038729110455625326,
+        "posterior": 0.038729110455625326
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.003424819188527804,
+        "likelihood": 1,
+        "weight": 0.003424819188527804,
+        "posterior": 0.003424819188527804
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04447868014765593,
+        "likelihood": 1,
+        "weight": 0.04447868014765593,
+        "posterior": 0.04447868014765593
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003933254222934441,
+        "likelihood": 1,
+        "weight": 0.003933254222934441,
+        "posterior": 0.003933254222934441
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.10547130488841872,
+        "likelihood": 1,
+        "weight": 0.10547130488841872,
+        "posterior": 0.10547130488841872
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.009326838250901687,
+        "likelihood": 1,
+        "weight": 0.009326838250901687,
+        "posterior": 0.009326838250901687
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.12112915529683911,
+        "likelihood": 1,
+        "weight": 0.12112915529683911,
+        "posterior": 0.12112915529683911
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.010711463559848517,
+        "likelihood": 1,
+        "weight": 0.010711463559848517,
+        "posterior": 0.010711463559848517
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.015230228589255691,
+        "likelihood": 1,
+        "weight": 0.015230228589255691,
+        "posterior": 0.015230228589255691
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0013468106678544017,
+        "likelihood": 1,
+        "weight": 0.0013468106678544017,
+        "posterior": 0.0013468106678544017
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.017491247746920433,
+        "likelihood": 1,
+        "weight": 0.017491247746920433,
+        "posterior": 0.017491247746920433
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.001546752822623785,
+        "likelihood": 1,
+        "weight": 0.001546752822623785,
+        "posterior": 0.001546752822623785
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "02": {
+    "case": "02",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.731795895709394,
+    "posterior_any": 0.9716145377481301,
+    "posterior_multiple": 0.4175326705461254,
+    "posterior_marginals": {
+      "late_delivery": 0.41353832630583565,
+      "breakdown": 0.1918705926104647,
+      "first_attempt_failure": 0.7291388841380609,
+      "cancellation": 0.12473688090862259
+    },
+    "evidence_probability": 0.47243215895301843,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.26820410429060604,
+        "likelihood": 0.05,
+        "weight": 0.013410205214530303,
+        "posterior": 0.028385462251869897
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.023717316303167563,
+        "likelihood": 0.55,
+        "weight": 0.01304452396674216,
+        "posterior": 0.027611422549326047
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.3080206188236297,
+        "likelihood": 0.55,
+        "weight": 0.16941134035299635,
+        "posterior": 0.35859400581119977
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.027238294745190853,
+        "likelihood": 0.75,
+        "weight": 0.02042872105889314,
+        "posterior": 0.043241597066902254
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.038729110455625326,
+        "likelihood": 0.55,
+        "weight": 0.02130101075059393,
+        "posterior": 0.045087977917930504
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.003424819188527804,
+        "likelihood": 0.75,
+        "weight": 0.002568614391395853,
+        "posterior": 0.005437001573068805
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04447868014765593,
+        "likelihood": 0.75,
+        "weight": 0.033359010110741945,
+        "posterior": 0.07061121788294554
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003933254222934441,
+        "likelihood": 0.9,
+        "weight": 0.0035399288006409966,
+        "posterior": 0.007492988640921519
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.10547130488841872,
+        "likelihood": 0.55,
+        "weight": 0.0580092176886303,
+        "posterior": 0.12278846092354838
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.009326838250901687,
+        "likelihood": 0.75,
+        "weight": 0.006995128688176266,
+        "posterior": 0.014806631080488965
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.12112915529683911,
+        "likelihood": 0.75,
+        "weight": 0.09084686647262934,
+        "posterior": 0.192296110141951
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.010711463559848517,
+        "likelihood": 0.9,
+        "weight": 0.009640317203863666,
+        "posterior": 0.020405717564248964
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.015230228589255691,
+        "likelihood": 0.75,
+        "weight": 0.011422671441941768,
+        "posterior": 0.024178437529011883
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0013468106678544017,
+        "likelihood": 0.9,
+        "weight": 0.0012121296010689615,
+        "posterior": 0.0025657220366945917
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.017491247746920433,
+        "likelihood": 0.9,
+        "weight": 0.01574212297222839,
+        "posterior": 0.033321446632920436
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.001546752822623785,
+        "likelihood": 0.97,
+        "weight": 0.0015003502379450715,
+        "posterior": 0.0031758003969714426
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "03": {
+    "case": "03",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.731795895709394,
+    "posterior_any": 0.5170405031314531,
+    "posterior_multiple": 0.11107895459042698,
+    "posterior_marginals": {
+      "late_delivery": 0.16468971524828258,
+      "breakdown": 0.06735639053419176,
+      "first_attempt_failure": 0.3602964308409704,
+      "cancellation": 0.04229946193846119
+    },
+    "evidence_probability": 0.5275678410469815,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.26820410429060604,
+        "likelihood": 0.95,
+        "weight": 0.25479389907607575,
+        "posterior": 0.48295949686854694
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.023717316303167563,
+        "likelihood": 0.44999999999999996,
+        "weight": 0.010672792336425402,
+        "posterior": 0.020230179904910005
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.3080206188236297,
+        "likelihood": 0.44999999999999996,
+        "weight": 0.13860927847063334,
+        "posterior": 0.26273261500465445
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.027238294745190853,
+        "likelihood": 0.25,
+        "weight": 0.006809573686297713,
+        "posterior": 0.012907484415243765
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.038729110455625326,
+        "likelihood": 0.44999999999999996,
+        "weight": 0.017428099705031397,
+        "posterior": 0.03303480301309604
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.003424819188527804,
+        "likelihood": 0.25,
+        "weight": 0.000856204797131951,
+        "posterior": 0.001622928333601182
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04447868014765593,
+        "likelihood": 0.25,
+        "weight": 0.011119670036913982,
+        "posterior": 0.021077232484160727
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003933254222934441,
+        "likelihood": 0.09999999999999998,
+        "weight": 0.00039332542229344395,
+        "posterior": 0.0007455447275043763
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.10547130488841872,
+        "likelihood": 0.44999999999999996,
+        "weight": 0.047462087199788415,
+        "posterior": 0.08996395061836564
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.009326838250901687,
+        "likelihood": 0.25,
+        "weight": 0.0023317095627254218,
+        "posterior": 0.004419734072679718
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.12112915529683911,
+        "likelihood": 0.25,
+        "weight": 0.030282288824209778,
+        "posterior": 0.057399800496014404
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.010711463559848517,
+        "likelihood": 0.09999999999999998,
+        "weight": 0.0010711463559848514,
+        "posterior": 0.0020303480853933677
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.015230228589255691,
+        "likelihood": 0.25,
+        "weight": 0.003807557147313923,
+        "posterior": 0.007217189622016495
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0013468106678544017,
+        "likelihood": 0.09999999999999998,
+        "weight": 0.00013468106678544013,
+        "posterior": 0.00025528672581361225
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.017491247746920433,
+        "likelihood": 0.09999999999999998,
+        "weight": 0.0017491247746920428,
+        "posterior": 0.003315449954684175
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.001546752822623785,
+        "likelihood": 0.030000000000000027,
+        "weight": 4.6402584678713594e-05,
+        "posterior": 8.795567331516195e-05
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "04": {
+    "case": "04",
+    "status": "ESCALATE_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.9388963580131531,
+        "threshold": 0.35,
+        "late_risk_flag": true
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5961293381530265,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.9801879055516166,
+    "posterior_any": 0.9801879055516166,
+    "posterior_multiple": 0.641906129432139,
+    "posterior_marginals": {
+      "late_delivery": 0.9388963580131531,
+      "breakdown": 0.1261809038413978,
+      "first_attempt_failure": 0.5961293381530266,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.019812094448383437,
+        "likelihood": 1,
+        "weight": 0.019812094448383437,
+        "posterior": 0.019812094448383437
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.001751985533194535,
+        "likelihood": 1,
+        "weight": 0.001751985533194535,
+        "posterior": 0.001751985533194535
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.029243448129973575,
+        "likelihood": 1,
+        "weight": 0.029243448129973575,
+        "posterior": 0.029243448129973575
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.0025860011013938465,
+        "likelihood": 1,
+        "weight": 0.0025860011013938465,
+        "posterior": 0.0025860011013938465
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.002860898778108663,
+        "likelihood": 1,
+        "weight": 0.002860898778108663,
+        "posterior": 0.002860898778108663
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.000252989570801752,
+        "likelihood": 1,
+        "weight": 0.000252989570801752,
+        "posterior": 0.000252989570801752
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.004222801644757549,
+        "likelihood": 1,
+        "weight": 0.004222801644757549,
+        "posterior": 0.004222801644757549
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.00037342278023356465,
+        "likelihood": 1,
+        "weight": 0.00037342278023356465,
+        "posterior": 0.00037342278023356465
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.30442544367820085,
+        "likelihood": 1,
+        "weight": 0.30442544367820085,
+        "posterior": 0.30442544367820085
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.02692037304032003,
+        "likelihood": 1,
+        "weight": 0.02692037304032003,
+        "posterior": 0.02692037304032003
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.44934419704293577,
+        "likelihood": 1,
+        "weight": 0.44934419704293577,
+        "posterior": 0.44934419704293577
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.03973555318420022,
+        "likelihood": 1,
+        "weight": 0.03973555318420022,
+        "posterior": 0.03973555318420022
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.04395953098816445,
+        "likelihood": 1,
+        "weight": 0.04395953098816445,
+        "posterior": 0.04395953098816445
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0038873458097997866,
+        "likelihood": 1,
+        "weight": 0.0038873458097997866,
+        "posterior": 0.0038873458097997866
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.0648860355284267,
+        "likelihood": 1,
+        "weight": 0.0648860355284267,
+        "posterior": 0.0648860355284267
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.005737878741105327,
+        "likelihood": 1,
+        "weight": 0.005737878741105327,
+        "posterior": 0.005737878741105327
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Review deadline and route",
+      "Confirm address and appointment",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "05": {
+    "case": "05",
+    "status": "ESCALATE_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.9943832159042358,
+        "threshold": 0.35,
+        "late_risk_flag": true
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.9979011459047451,
+    "posterior_any": 0.997901145904745,
+    "posterior_multiple": 0.6234254693558721,
+    "posterior_marginals": {
+      "late_delivery": 0.9943832159042358,
+      "breakdown": 0.1261809038413978,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.08124554976104904
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.002098854095254911,
+        "likelihood": 1,
+        "weight": 0.002098854095254911,
+        "posterior": 0.002098854095254911
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.000185601881757269,
+        "likelihood": 1,
+        "weight": 0.000185601881757269,
+        "posterior": 0.000185601881757269
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.002410441625980631,
+        "likelihood": 1,
+        "weight": 0.002410441625980631,
+        "posterior": 0.002410441625980631
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.000213155598885839,
+        "likelihood": 1,
+        "weight": 0.000213155598885839,
+        "posterior": 0.000213155598885839
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.0003030779573652337,
+        "likelihood": 1,
+        "weight": 0.0003030779573652337,
+        "posterior": 0.0003030779573652337
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 2.6801214688200993e-05,
+        "likelihood": 1,
+        "weight": 2.6801214688200993e-05,
+        "posterior": 2.6801214688200993e-05
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.0003480717054139083,
+        "likelihood": 1,
+        "weight": 0.0003480717054139083,
+        "posterior": 0.0003480717054139083
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 3.078001641816698e-05,
+        "likelihood": 1,
+        "weight": 3.078001641816698e-05,
+        "posterior": 3.078001641816698e-05
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.3715765550837698,
+        "likelihood": 1,
+        "weight": 0.3715765550837698,
+        "posterior": 0.3715765550837698
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.032858552672311976,
+        "likelihood": 1,
+        "weight": 0.032858552672311976,
+        "posterior": 0.032858552672311976
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.4267393324944882,
+        "likelihood": 1,
+        "weight": 0.4267393324944882,
+        "posterior": 0.4267393324944882
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.03773660270615353,
+        "likelihood": 1,
+        "weight": 0.03773660270615353,
+        "posterior": 0.03773660270615353
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.053656261087515776,
+        "likelihood": 1,
+        "weight": 0.053656261087515776,
+        "posterior": 0.053656261087515776
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.004744828641694004,
+        "likelihood": 1,
+        "weight": 0.004744828641694004,
+        "posterior": 0.004744828641694004
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.061621856189162445,
+        "likelihood": 1,
+        "weight": 0.061621856189162445,
+        "posterior": 0.061621856189162445
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.0054492270291400585,
+        "likelihood": 1,
+        "weight": 0.0054492270291400585,
+        "posterior": 0.0054492270291400585
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Review deadline and route",
+      "Confirm address and appointment",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "06": {
+    "case": "06",
+    "status": "ESCALATE_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.9952196398810836,
+        "threshold": 0.3749999999999999,
+        "risk_flag": true
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.9985327487010563,
+    "posterior_any": 0.9985327487010563,
+    "posterior_multiple": 0.690674965684045,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.9952196398810836,
+      "first_attempt_failure": 0.5345494673656429,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.0014672512989436753,
+        "likelihood": 1,
+        "weight": 0.0014672512989436753,
+        "posterior": 0.0014672512989436753
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.00012974918204672483,
+        "likelihood": 1,
+        "weight": 0.00012974918204672483,
+        "posterior": 0.00012974918204672483
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.0016850735907483088,
+        "likelihood": 1,
+        "weight": 0.0016850735907483088,
+        "posterior": 0.0016850735907483088
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.0001490112295320746,
+        "likelihood": 1,
+        "weight": 0.0001490112295320746,
+        "posterior": 0.0001490112295320746
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.30546596344728766,
+        "likelihood": 1,
+        "weight": 0.30546596344728766,
+        "posterior": 0.30546596344728766
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.02701238630964864,
+        "likelihood": 1,
+        "weight": 0.02701238630964864,
+        "posterior": 0.02701238630964864
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.35081422538053736,
+        "likelihood": 1,
+        "weight": 0.35081422538053736,
+        "posterior": 0.35081422538053736
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.031022537738593224,
+        "likelihood": 1,
+        "weight": 0.031022537738593224,
+        "posterior": 0.031022537738593224
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.0005769967969287226,
+        "likelihood": 1,
+        "weight": 0.0005769967969287226,
+        "posterior": 0.0005769967969287226
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 5.102388561453634e-05,
+        "likelihood": 1,
+        "weight": 5.102388561453634e-05,
+        "posterior": 5.102388561453634e-05
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.0006626554463785003,
+        "likelihood": 1,
+        "weight": 0.0006626554463785003,
+        "posterior": 0.0006626554463785003
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 5.859868872381778e-05,
+        "likelihood": 1,
+        "weight": 5.859868872381778e-05,
+        "posterior": 5.859868872381778e-05
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.12012453668074567,
+        "likelihood": 1,
+        "weight": 0.12012453668074567,
+        "posterior": 0.12012453668074567
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.010622625033141552,
+        "likelihood": 1,
+        "weight": 0.010622625033141552,
+        "posterior": 0.010622625033141552
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.13795774759738108,
+        "likelihood": 1,
+        "weight": 0.13795774759738108,
+        "posterior": 0.13795774759738108
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.012199617693748487,
+        "likelihood": 1,
+        "weight": 0.012199617693748487,
+        "posterior": 0.012199617693748487
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Arrange qualified vehicle inspection",
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "07": {
+    "case": "07",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.9160919206948624,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.9516500902353497,
+    "posterior_any": 0.9516500902353497,
+    "posterior_multiple": 0.39350427415632616,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.1261809038413978,
+      "first_attempt_failure": 0.9160919206948624,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.048349909764650215,
+        "likelihood": 1,
+        "weight": 0.048349909764650215,
+        "posterior": 0.048349909764650215
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.004275587452887401,
+        "likelihood": 1,
+        "weight": 0.004275587452887401,
+        "posterior": 0.004275587452887401
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.5278748133495855,
+        "likelihood": 1,
+        "weight": 0.5278748133495855,
+        "posterior": 0.5278748133495855
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.046680023595471014,
+        "likelihood": 1,
+        "weight": 0.046680023595471014,
+        "posterior": 0.046680023595471014
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.0069818058927454026,
+        "likelihood": 1,
+        "weight": 0.0069818058927454026,
+        "posterior": 0.0069818058927454026
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0006174018073419981,
+        "likelihood": 1,
+        "weight": 0.0006174018073419981,
+        "posterior": 0.0006174018073419981
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.07622598471053585,
+        "likelihood": 1,
+        "weight": 0.07622598471053585,
+        "posterior": 0.07622598471053585
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.006740671604120246,
+        "likelihood": 1,
+        "weight": 0.006740671604120246,
+        "posterior": 0.006740671604120246
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.01901360938380528,
+        "likelihood": 1,
+        "weight": 0.01901360938380528,
+        "posterior": 0.01901360938380528
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.0016813754174767098,
+        "likelihood": 1,
+        "weight": 0.0016813754174767098,
+        "posterior": 0.0016813754174767098
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.20758685080145256,
+        "likelihood": 1,
+        "weight": 0.20758685080145256,
+        "posterior": 0.20758685080145256
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.018356926393273496,
+        "likelihood": 1,
+        "weight": 0.018356926393273496,
+        "posterior": 0.018356926393273496
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.0027455962313970477,
+        "likelihood": 1,
+        "weight": 0.0027455962313970477,
+        "posterior": 0.0027455962313970477
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0002427933548334943,
+        "likelihood": 1,
+        "weight": 0.0002427933548334943,
+        "posterior": 0.0002427933548334943
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.029975880104779074,
+        "likelihood": 1,
+        "weight": 0.029975880104779074,
+        "posterior": 0.029975880104779074
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.0026507701356446923,
+        "likelihood": 1,
+        "weight": 0.0026507701356446923,
+        "posterior": 0.0026507701356446923
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "08": {
+    "case": "08",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.2980267246936071,
+        "threshold": 0.29999999999999993,
+        "risk_flag": false
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.5955056438029805,
+    "posterior_any": 0.5955056438029805,
+    "posterior_multiple": 0.17052868717993433,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.2980267246936071,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.40449435619701946,
+        "likelihood": 1,
+        "weight": 0.40449435619701946,
+        "posterior": 0.40449435619701946
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.03576947718285478,
+        "likelihood": 1,
+        "weight": 0.03576947718285478,
+        "posterior": 0.03576947718285478
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.1717303669172163,
+        "likelihood": 1,
+        "weight": 0.1717303669172163,
+        "posterior": 0.1717303669172163
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.015186133865503637,
+        "likelihood": 1,
+        "weight": 0.015186133865503637,
+        "posterior": 0.015186133865503637
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.05840964530079385,
+        "likelihood": 1,
+        "weight": 0.05840964530079385,
+        "posterior": 0.05840964530079385
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.005165170892589037,
+        "likelihood": 1,
+        "weight": 0.005165170892589037,
+        "posterior": 0.005165170892589037
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.024798145302487407,
+        "likelihood": 1,
+        "weight": 0.024798145302487407,
+        "posterior": 0.024798145302487407
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.0021929025188732088,
+        "likelihood": 1,
+        "weight": 0.0021929025188732088,
+        "posterior": 0.0021929025188732088
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.15906746722218135,
+        "likelihood": 1,
+        "weight": 0.15906746722218135,
+        "posterior": 0.15906746722218135
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.014066352353670349,
+        "likelihood": 1,
+        "weight": 0.014066352353670349,
+        "posterior": 0.014066352353670349
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.06753299296307651,
+        "likelihood": 1,
+        "weight": 0.06753299296307651,
+        "posterior": 0.06753299296307651
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.00597194945707986,
+        "likelihood": 1,
+        "weight": 0.00597194945707986,
+        "posterior": 0.00597194945707986
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.022969601916566183,
+        "likelihood": 1,
+        "weight": 0.022969601916566183,
+        "posterior": 0.022969601916566183
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0020312042407179716,
+        "likelihood": 1,
+        "weight": 0.0020312042407179716,
+        "posterior": 0.0020312042407179716
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.009751874419609941,
+        "likelihood": 1,
+        "weight": 0.009751874419609941,
+        "posterior": 0.009751874419609941
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.0008623592497602153,
+        "likelihood": 1,
+        "weight": 0.0008623592497602153,
+        "posterior": 0.0008623592497602153
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "09": {
+    "case": "09",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.18313337743296085,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.7615391351045921,
+    "posterior_any": 0.7615391351045921,
+    "posterior_multiple": 0.306007853394237,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.18313337743296085
+    },
+    "evidence_probability": 0.9999999999999999,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.2384608648954079,
+        "likelihood": 1,
+        "weight": 0.2384608648954079,
+        "posterior": 0.23846086489540794
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.05346055569836564,
+        "likelihood": 1,
+        "weight": 0.05346055569836564,
+        "posterior": 0.05346055569836565
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.2738618164124573,
+        "likelihood": 1,
+        "weight": 0.2738618164124573,
+        "posterior": 0.2738618164124574
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.06139709715636321,
+        "likelihood": 1,
+        "weight": 0.06139709715636321,
+        "posterior": 0.06139709715636322
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.03443413813634796,
+        "likelihood": 1,
+        "weight": 0.03443413813634796,
+        "posterior": 0.034434138136347964
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.007719791507805171,
+        "likelihood": 1,
+        "weight": 0.007719791507805171,
+        "posterior": 0.007719791507805172
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.03954609332124131,
+        "likelihood": 1,
+        "weight": 0.03954609332124131,
+        "posterior": 0.039546093321241316
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.008865841049349055,
+        "likelihood": 1,
+        "weight": 0.008865841049349055,
+        "posterior": 0.008865841049349057
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.09377477146318416,
+        "likelihood": 1,
+        "weight": 0.09377477146318416,
+        "posterior": 0.09377477146318418
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.021023371676136226,
+        "likelihood": 1,
+        "weight": 0.021023371676136226,
+        "posterior": 0.02102337167613623
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.10769620104261071,
+        "likelihood": 1,
+        "weight": 0.10769620104261071,
+        "posterior": 0.10769620104261073
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.02414441781407691,
+        "likelihood": 1,
+        "weight": 0.02414441781407691,
+        "posterior": 0.024144417814076915
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.01354123007011674,
+        "likelihood": 1,
+        "weight": 0.01354123007011674,
+        "posterior": 0.013541230070116742
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0030358091869933513,
+        "likelihood": 1,
+        "weight": 0.0030358091869933513,
+        "posterior": 0.0030358091869933518
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.015551507225672952,
+        "likelihood": 1,
+        "weight": 0.015551507225672952,
+        "posterior": 0.015551507225672953
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.0034864933438712646,
+        "likelihood": 1,
+        "weight": 0.0034864933438712646,
+        "posterior": 0.003486493343871265
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Review stock and customer contact",
+      "Arrange qualified vehicle inspection"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "10": {
+    "case": "10",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.18055302522335548,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.7607858750219318,
+    "posterior_any": 0.7607858750219318,
+    "posterior_multiple": 0.30473777568801075,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.18055302522335548
+    },
+    "evidence_probability": 0.9999999999999999,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.2392141249780682,
+        "likelihood": 1,
+        "weight": 0.2392141249780682,
+        "posterior": 0.23921412497806824
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.05270729561570536,
+        "likelihood": 1,
+        "weight": 0.05270729561570536,
+        "posterior": 0.05270729561570537
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.2747269024908745,
+        "likelihood": 1,
+        "weight": 0.2747269024908745,
+        "posterior": 0.27472690249087456
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.06053201107794601,
+        "likelihood": 1,
+        "weight": 0.06053201107794601,
+        "posterior": 0.060532011077946014
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.0345429101218488,
+        "likelihood": 1,
+        "weight": 0.0345429101218488,
+        "posterior": 0.034542910121848805
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.007611019522304332,
+        "likelihood": 1,
+        "weight": 0.007611019522304332,
+        "posterior": 0.007611019522304333
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.03967101316306573,
+        "likelihood": 1,
+        "weight": 0.03967101316306573,
+        "posterior": 0.03967101316306574
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.008740921207524633,
+        "likelihood": 1,
+        "weight": 0.008740921207524633,
+        "posterior": 0.008740921207524635
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.0940709911054923,
+        "likelihood": 1,
+        "weight": 0.0940709911054923,
+        "posterior": 0.09407099110549232
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.02072715203382809,
+        "likelihood": 1,
+        "weight": 0.02072715203382809,
+        "posterior": 0.020727152033828092
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.1080363962747933,
+        "likelihood": 1,
+        "weight": 0.1080363962747933,
+        "posterior": 0.10803639627479332
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.023804222581894317,
+        "likelihood": 1,
+        "weight": 0.023804222581894317,
+        "posterior": 0.02380422258189432
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.013584004669992539,
+        "likelihood": 1,
+        "weight": 0.013584004669992539,
+        "posterior": 0.01358400466999254
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0029930345871175524,
+        "likelihood": 1,
+        "weight": 0.0029930345871175524,
+        "posterior": 0.002993034587117553
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.015600631972509044,
+        "likelihood": 1,
+        "weight": 0.015600631972509044,
+        "posterior": 0.015600631972509046
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003437368597035173,
+        "likelihood": 1,
+        "weight": 0.003437368597035173,
+        "posterior": 0.0034373685970351736
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Review stock and customer contact",
+      "Arrange qualified vehicle inspection"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "11": {
+    "case": "11",
+    "status": "ESCALATE_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.9388963580131531,
+        "threshold": 0.35,
+        "late_risk_flag": true
+      },
+      "ML05": {
+        "probability": 0.9952196398810836,
+        "threshold": 0.3749999999999999,
+        "risk_flag": true
+      },
+      "ML09": {
+        "probability": 0.9285665347140041,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.18313337743296085,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.9999829556446286,
+    "posterior_any": 0.9999829556446286,
+    "posterior_multiple": 0.995947225079791,
+    "posterior_marginals": {
+      "late_delivery": 0.9388963580131532,
+      "breakdown": 0.9952196398810838,
+      "first_attempt_failure": 0.9285665347140042,
+      "cancellation": 0.18313337743296085
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 1.7044355371461944e-05,
+        "likelihood": 1,
+        "weight": 1.7044355371461944e-05,
+        "posterior": 1.7044355371461944e-05
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 3.821175059808844e-06,
+        "likelihood": 1,
+        "weight": 3.821175059808844e-06,
+        "posterior": 3.821175059808844e-06
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.0002215602720706199,
+        "likelihood": 1,
+        "weight": 0.0002215602720706199,
+        "posterior": 0.0002215602720706199
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 4.967161077257553e-05,
+        "likelihood": 1,
+        "weight": 4.967161077257553e-05,
+        "posterior": 4.967161077257553e-05
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.0035484517469024516,
+        "likelihood": 1,
+        "weight": 0.0035484517469024516,
+        "posterior": 0.0035484517469024516
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0007955276113816298,
+        "likelihood": 1,
+        "weight": 0.0007955276113816298,
+        "posterior": 0.0007955276113816298
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04612646928199664,
+        "likelihood": 1,
+        "weight": 0.04612646928199664,
+        "posterior": 0.04612646928199664
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.010341095933291737,
+        "likelihood": 1,
+        "weight": 0.010341095933291737,
+        "posterior": 0.010341095933291737
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.0002618973708047108,
+        "likelihood": 1,
+        "weight": 0.0002618973708047108,
+        "posterior": 0.0002618973708047108
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 5.871478737318957e-05,
+        "likelihood": 1,
+        "weight": 5.871478737318957e-05,
+        "posterior": 5.871478737318957e-05
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.003404414626746584,
+        "likelihood": 1,
+        "weight": 0.003404414626746584,
+        "posterior": 0.003404414626746584
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.0007632359207174095,
+        "likelihood": 1,
+        "weight": 0.0007632359207174095,
+        "posterior": 0.0007632359207174095
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.05452422005335271,
+        "likelihood": 1,
+        "weight": 0.05452422005335271,
+        "posterior": 0.05452422005335271
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.012223788185749972,
+        "likelihood": 1,
+        "weight": 0.012223788185749972,
+        "posterior": 0.012223788185749972
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.708762564859794,
+        "likelihood": 1,
+        "weight": 0.708762564859794,
+        "posterior": 0.708762564859794
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.15889752220861453,
+        "likelihood": 1,
+        "weight": 0.15889752220861453,
+        "posterior": 0.15889752220861453
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Arrange qualified vehicle inspection",
+      "Review deadline and route",
+      "Confirm address and appointment",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "12": {
+    "case": "12",
+    "status": "SAFETY_HOLD",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.731795895709394,
+    "posterior_any": 0.731795895709394,
+    "posterior_multiple": 0.25585754523855264,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.26820410429060604,
+        "likelihood": 1,
+        "weight": 0.26820410429060604,
+        "posterior": 0.26820410429060604
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.023717316303167563,
+        "likelihood": 1,
+        "weight": 0.023717316303167563,
+        "posterior": 0.023717316303167563
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.3080206188236297,
+        "likelihood": 1,
+        "weight": 0.3080206188236297,
+        "posterior": 0.3080206188236297
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.027238294745190853,
+        "likelihood": 1,
+        "weight": 0.027238294745190853,
+        "posterior": 0.027238294745190853
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.038729110455625326,
+        "likelihood": 1,
+        "weight": 0.038729110455625326,
+        "posterior": 0.038729110455625326
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.003424819188527804,
+        "likelihood": 1,
+        "weight": 0.003424819188527804,
+        "posterior": 0.003424819188527804
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04447868014765593,
+        "likelihood": 1,
+        "weight": 0.04447868014765593,
+        "posterior": 0.04447868014765593
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003933254222934441,
+        "likelihood": 1,
+        "weight": 0.003933254222934441,
+        "posterior": 0.003933254222934441
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.10547130488841872,
+        "likelihood": 1,
+        "weight": 0.10547130488841872,
+        "posterior": 0.10547130488841872
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.009326838250901687,
+        "likelihood": 1,
+        "weight": 0.009326838250901687,
+        "posterior": 0.009326838250901687
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.12112915529683911,
+        "likelihood": 1,
+        "weight": 0.12112915529683911,
+        "posterior": 0.12112915529683911
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.010711463559848517,
+        "likelihood": 1,
+        "weight": 0.010711463559848517,
+        "posterior": 0.010711463559848517
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.015230228589255691,
+        "likelihood": 1,
+        "weight": 0.015230228589255691,
+        "posterior": 0.015230228589255691
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0013468106678544017,
+        "likelihood": 1,
+        "weight": 0.0013468106678544017,
+        "posterior": 0.0013468106678544017
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.017491247746920433,
+        "likelihood": 1,
+        "weight": 0.017491247746920433,
+        "posterior": 0.017491247746920433
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.001546752822623785,
+        "likelihood": 1,
+        "weight": 0.001546752822623785,
+        "posterior": 0.001546752822623785
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "13": {
+    "case": "13",
+    "status": "INTERVENTION_REVIEW",
+    "model_predictions": {
+      "ML02": {
+        "probability": 0.28225380182266235,
+        "threshold": 0.35,
+        "late_risk_flag": false
+      },
+      "ML05": {
+        "probability": 0.1261809038413978,
+        "threshold": 0.3749999999999999,
+        "risk_flag": false
+      },
+      "ML09": {
+        "probability": 0.5345494673656428,
+        "threshold": 0.29999999999999993,
+        "risk_flag": true
+      },
+      "ML14": {
+        "probability": 0.08124554976104906,
+        "threshold": 0.19999999999999998,
+        "risk_flag": false
+      }
+    },
+    "prior_any": 0.731795895709394,
+    "posterior_any": 0.731795895709394,
+    "posterior_multiple": 0.25585754523855264,
+    "posterior_marginals": {
+      "late_delivery": 0.28225380182266235,
+      "breakdown": 0.12618090384139782,
+      "first_attempt_failure": 0.5345494673656428,
+      "cancellation": 0.08124554976104906
+    },
+    "evidence_probability": 1.0,
+    "states": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.26820410429060604,
+        "likelihood": 1,
+        "weight": 0.26820410429060604,
+        "posterior": 0.26820410429060604
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.023717316303167563,
+        "likelihood": 1,
+        "weight": 0.023717316303167563,
+        "posterior": 0.023717316303167563
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.3080206188236297,
+        "likelihood": 1,
+        "weight": 0.3080206188236297,
+        "posterior": 0.3080206188236297
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.027238294745190853,
+        "likelihood": 1,
+        "weight": 0.027238294745190853,
+        "posterior": 0.027238294745190853
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.038729110455625326,
+        "likelihood": 1,
+        "weight": 0.038729110455625326,
+        "posterior": 0.038729110455625326
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.003424819188527804,
+        "likelihood": 1,
+        "weight": 0.003424819188527804,
+        "posterior": 0.003424819188527804
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.04447868014765593,
+        "likelihood": 1,
+        "weight": 0.04447868014765593,
+        "posterior": 0.04447868014765593
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.003933254222934441,
+        "likelihood": 1,
+        "weight": 0.003933254222934441,
+        "posterior": 0.003933254222934441
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prior": 0.10547130488841872,
+        "likelihood": 1,
+        "weight": 0.10547130488841872,
+        "posterior": 0.10547130488841872
+      },
+      {
+        "events": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "prior": 0.009326838250901687,
+        "likelihood": 1,
+        "weight": 0.009326838250901687,
+        "posterior": 0.009326838250901687
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prior": 0.12112915529683911,
+        "likelihood": 1,
+        "weight": 0.12112915529683911,
+        "posterior": 0.12112915529683911
+      },
+      {
+        "events": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "prior": 0.010711463559848517,
+        "likelihood": 1,
+        "weight": 0.010711463559848517,
+        "posterior": 0.010711463559848517
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "prior": 0.015230228589255691,
+        "likelihood": 1,
+        "weight": 0.015230228589255691,
+        "posterior": 0.015230228589255691
+      },
+      {
+        "events": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prior": 0.0013468106678544017,
+        "likelihood": 1,
+        "weight": 0.0013468106678544017,
+        "posterior": 0.0013468106678544017
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prior": 0.017491247746920433,
+        "likelihood": 1,
+        "weight": 0.017491247746920433,
+        "posterior": 0.017491247746920433
+      },
+      {
+        "events": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prior": 0.001546752822623785,
+        "likelihood": 1,
+        "weight": 0.001546752822623785,
+        "posterior": 0.001546752822623785
+      }
+    ],
+    "reference_matched": true,
+    "recommended_reviews": [
+      "Confirm address and appointment",
+      "Review deadline and route",
+      "Arrange qualified vehicle inspection",
+      "Review stock and customer contact"
+    ],
+    "limitations": "Independent Bernoulli scenario priors from differently trained models; no common horizon or joint calibration established. Authored alert likelihoods and thresholds; report must be independent of model inputs conditional on latent events. No causal or real-world probability claim. Human review only."
+  },
+  "14": {
+    "error": "Invalid distance_km; expected 0.1 to 150"
+  },
+  "15": {
+    "error": "Shared vehicle/distance mismatch"
+  }
+}

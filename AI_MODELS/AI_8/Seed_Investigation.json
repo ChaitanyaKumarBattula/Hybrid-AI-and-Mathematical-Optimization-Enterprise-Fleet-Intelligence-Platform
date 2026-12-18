@@ -1,0 +1,97 @@
+[
+  {
+    "seed": 7,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 223.24682772560823,
+    "greedy": 253.39145136016376,
+    "route": [
+      "Depot",
+      "S1",
+      "S2",
+      "S6",
+      "S3",
+      "S7",
+      "S8",
+      "S9",
+      "S4",
+      "S5",
+      "Depot"
+    ]
+  },
+  {
+    "seed": 19,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 223.24682772560823,
+    "greedy": 253.39145136016376,
+    "route": [
+      "Depot",
+      "S1",
+      "S2",
+      "S6",
+      "S3",
+      "S7",
+      "S8",
+      "S9",
+      "S4",
+      "S5",
+      "Depot"
+    ]
+  },
+  {
+    "seed": 32,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 223.24682772560823,
+    "greedy": 253.39145136016376,
+    "route": [
+      "Depot",
+      "S1",
+      "S2",
+      "S6",
+      "S3",
+      "S7",
+      "S8",
+      "S9",
+      "S4",
+      "S5",
+      "Depot"
+    ]
+  },
+  {
+    "seed": 43,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 225.0590088110685,
+    "greedy": 253.39145136016376,
+    "route": [
+      "Depot",
+      "S1",
+      "S2",
+      "S3",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S4",
+      "S5",
+      "Depot"
+    ]
+  },
+  {
+    "seed": 97,
+    "status": "FEASIBLE_REVIEW",
+    "objective": 223.3685972852008,
+    "greedy": 253.39145136016376,
+    "route": [
+      "Depot",
+      "S5",
+      "S4",
+      "S9",
+      "S8",
+      "S7",
+      "S3",
+      "S6",
+      "S2",
+      "S1",
+      "Depot"
+    ]
+  }
+]

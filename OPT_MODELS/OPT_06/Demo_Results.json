@@ -1,0 +1,1569 @@
+{
+  "01": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 7,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 585.0,
+    "reference_cost": 585.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 70.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 72.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 105.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 140.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 114.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "02": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 7,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 585.0,
+    "reference_cost": 585.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 70.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 72.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 105.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 140.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 114.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "03": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 8,
+    "augmentations": [
+      {
+        "amount": 4,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 4,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "reference_cost": null
+  },
+  "04": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 56.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 6,
+        "path_cost": 66.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 722.0,
+    "reference_cost": 722.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 132.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 0,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 168.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 140.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 114.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "05": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 7,
+    "augmentations": [
+      {
+        "amount": 7,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "reference_cost": null
+  },
+  "06": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 3,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 56.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 3,
+        "path_cost": 66.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 659.0,
+    "reference_cost": 659.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 3,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 30.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 3,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 66.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 3,
+        "capacity": 3,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 45.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 4,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 96.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 140.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 114.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "07": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 56.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 6,
+        "path_cost": 66.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 722.0,
+    "reference_cost": 722.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 132.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 60.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 168.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 140.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 114.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "08": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 5,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 7,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 60.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 600.0,
+    "reference_cost": 600.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 6,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 60.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 84.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 6,
+        "capacity": 8,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 90.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 98.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 5,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 100.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 1,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 35.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 7,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 133.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "09": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 7,
+    "augmentations": [
+      {
+        "amount": 6,
+        "path_cost": 45.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 56.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "reference_cost": null
+  },
+  "10": {
+    "required_tonnes": 0,
+    "delivered_tonnes": 0,
+    "augmentations": [],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "reference_cost": 0.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 22.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 21.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 12.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 15.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 30.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 24.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 14.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 20.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 35.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 32.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 19.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "11": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 7,
+        "path_cost": 30.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 30.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 5,
+        "path_cost": 30.0,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 390.0,
+    "reference_cost": 390.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 8,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 80.0
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 5,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 50.0
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 8,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 80.0
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 5,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 50.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 70.0
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 8,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 60.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 10.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "12": {
+    "required_tonnes": 2,
+    "delivered_tonnes": 2,
+    "augmentations": [
+      {
+        "amount": 1,
+        "path_cost": 1.0,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 1,
+        "path_cost": 3.0,
+        "reverse_arcs": 1
+      }
+    ],
+    "reverse_arc_uses": 1,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 4.0,
+    "reference_cost": 4.0,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 1,
+        "unit_cost": 1.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      },
+      {
+        "source": "S1",
+        "target": "C2",
+        "tonnes": 1,
+        "capacity": 1,
+        "unit_cost": 2.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 2.0
+      },
+      {
+        "source": "S2",
+        "target": "C1",
+        "tonnes": 1,
+        "capacity": 1,
+        "unit_cost": 2.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 2.0
+      },
+      {
+        "source": "S2",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 1,
+        "unit_cost": 100.0,
+        "predicted_reference_trip_litres": 0.0,
+        "cost": 0.0
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numerical input"
+  },
+  "14": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 6,
+        "path_cost": 388.6692137121513,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 7,
+        "path_cost": 397.69150961149614,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 5115.855849553381,
+    "reference_cost": 5115.855849553381,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 116.18936435267179,
+        "predicted_reference_trip_litres": 5.8994091307039875,
+        "cost": 813.3255504687025
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 185.16893600082318,
+        "predicted_reference_trip_litres": 9.064940888934622,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 184.16893600082318,
+        "predicted_reference_trip_litres": 9.064940888934622,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 119.50614878365452,
+        "predicted_reference_trip_litres": 5.97256382131414,
+        "cost": 717.0368927019272
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 138.25107262941216,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 967.7575084058851
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 264.2002077140795,
+        "predicted_reference_trip_litres": 13.011122650782196,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 208.73620295801683,
+        "predicted_reference_trip_litres": 10.263122386556491,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 126.91199229908466,
+        "predicted_reference_trip_litres": 6.272888461060259,
+        "cost": 761.471953794508
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 143.25107262941216,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 1002.7575084058851
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 269.2002077140795,
+        "predicted_reference_trip_litres": 13.011122650782196,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 240.68282143190987,
+        "predicted_reference_trip_litres": 11.593490079550548,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 142.25107262941216,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 853.5064357764729
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  },
+  "15": {
+    "required_tonnes": 13,
+    "delivered_tonnes": 13,
+    "augmentations": [
+      {
+        "amount": 6,
+        "path_cost": 503.22561828286854,
+        "reverse_arcs": 0
+      },
+      {
+        "amount": 7,
+        "path_cost": 515.2553461486616,
+        "reverse_arcs": 0
+      }
+    ],
+    "reverse_arc_uses": 0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 6626.141132737842,
+    "reference_cost": 6626.141132737842,
+    "certificate": true,
+    "allocation": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 151.5858191368957,
+        "predicted_reference_trip_litres": 5.8994091307039875,
+        "cost": 1061.10073395827
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 239.55858133443093,
+        "predicted_reference_trip_litres": 9.064940888934622,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 238.55858133443093,
+        "predicted_reference_trip_litres": 9.064940888934622,
+        "cost": 0.0
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 155.34153171153937,
+        "predicted_reference_trip_litres": 5.97256382131414,
+        "cost": 932.0491902692363
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 179.3347635058829,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 1255.3433445411804
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 342.2669436187727,
+        "predicted_reference_trip_litres": 13.011122650782196,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 270.3149372773558,
+        "predicted_reference_trip_litres": 10.263122386556491,
+        "cost": 0.0
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 164.54932306544623,
+        "predicted_reference_trip_litres": 6.272888461060259,
+        "cost": 987.2959383926774
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "tonnes": 7,
+        "capacity": 8,
+        "unit_cost": 184.3347635058829,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 1290.3433445411804
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "tonnes": 0,
+        "capacity": 8,
+        "unit_cost": 347.2669436187727,
+        "predicted_reference_trip_litres": 13.011122650782196,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "tonnes": 0,
+        "capacity": 7,
+        "unit_cost": 310.24376190921316,
+        "predicted_reference_trip_litres": 11.593490079550548,
+        "cost": 0.0
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "tonnes": 6,
+        "capacity": 7,
+        "unit_cost": 183.3347635058829,
+        "predicted_reference_trip_litres": 6.847281812745121,
+        "cost": 1100.0085810352975
+      }
+    ],
+    "node_balance": {
+      "S1": 0.0,
+      "S2": 0.0,
+      "W1": 0.0,
+      "W2": 0.0,
+      "H1": 0.0,
+      "H2": 0.0,
+      "C1": 0.0,
+      "C2": 0.0
+    }
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "01": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.91446956072454,
+      153.0142917469264
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 11048.680057156245,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 2,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 10.0,
+        "minutes": 301.8289391214491,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 8.0,
+        "minutes": 153.0142917469264,
+        "fuel_litres": 38.88804534597354
+      }
+    ],
+    "total_capacity": 18.0,
+    "vehicles_activated": 2,
+    "total_trips": 3,
+    "certificate": true,
+    "enumeration_cost": 11048.680057156245,
+    "mip_gap": 0.0,
+    "dual_bound": 11048.680057156245,
+    "node_count": 1
+  },
+  "02": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.9144695607245,
+      153.0142917469264
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 20357.36011431249,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 6.0,
+        "minutes": 301.8289391214491,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 2,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 10.0,
+        "minutes": 301.828939121449,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 16.0,
+        "minutes": 306.0285834938528,
+        "fuel_litres": 77.77609069194708
+      }
+    ],
+    "total_capacity": 32.0,
+    "vehicles_activated": 3,
+    "total_trips": 6,
+    "certificate": true,
+    "enumeration_cost": 20357.36011431249,
+    "mip_gap": 0.0,
+    "dual_bound": 20357.36011431249,
+    "node_count": 0
+  },
+  "03": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.91446956072454,
+      153.0142917469264
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2979.377988009313,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 3.0,
+        "minutes": 150.91446956072454,
+        "fuel_litres": 25.548644311214588
+      },
+      {
+        "vehicle": 2,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 3,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      }
+    ],
+    "total_capacity": 3.0,
+    "vehicles_activated": 1,
+    "total_trips": 1,
+    "certificate": true,
+    "enumeration_cost": 2979.377988009313,
+    "mip_gap": 0.0,
+    "dual_bound": 2979.377988009313,
+    "node_count": 1
+  },
+  "04": {
+    "predicted_round_trip_minutes": [
+      150.91446956072457,
+      150.91446956072454,
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      0
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE",
+    "enumeration_cost": null
+  },
+  "05": {
+    "predicted_round_trip_minutes": [
+      150.9144695607245,
+      150.91446956072454,
+      153.01429174692638
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      0,
+      0,
+      0
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE",
+    "enumeration_cost": null
+  },
+  "06": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.9144695607245,
+      153.01429174692638
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE",
+    "enumeration_cost": null
+  },
+  "07": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.91446956072454,
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 2,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 3,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      }
+    ],
+    "total_capacity": 0.0,
+    "vehicles_activated": 0,
+    "total_trips": 0,
+    "certificate": true,
+    "enumeration_cost": 0.0,
+    "mip_gap": 0.0,
+    "dual_bound": 0.0,
+    "node_count": 0
+  },
+  "08": {
+    "predicted_round_trip_minutes": [
+      150.9144695607245,
+      150.9144695607245,
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      4267.783089794334,
+      4337.783089794334,
+      6572.087255355766
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 17347.653434944434,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 2,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 10.0,
+        "minutes": 301.828939121449,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 8.0,
+        "minutes": 153.01429174692635,
+        "fuel_litres": 38.88804534597354
+      }
+    ],
+    "total_capacity": 18.0,
+    "vehicles_activated": 2,
+    "total_trips": 3,
+    "certificate": true,
+    "enumeration_cost": 17347.653434944434,
+    "mip_gap": 0.0,
+    "dual_bound": 17347.653434944434,
+    "node_count": 1
+  },
+  "09": {
+    "predicted_round_trip_minutes": [
+      230.55970340767217,
+      230.55970340767217,
+      230.5004925972307
+    ],
+    "predicted_round_trip_litres": [
+      26.991888608918682,
+      26.991888608918682,
+      41.819386714771845
+    ],
+    "max_trips": [
+      1,
+      1,
+      1
+    ],
+    "variable_trip_cost": [
+      2609.269974802681,
+      2679.269974802681,
+      4113.744804329466
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE",
+    "enumeration_cost": null
+  },
+  "10": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.91446956072454,
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 17798.680057156245,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 2,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 10.0,
+        "minutes": 301.8289391214491,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 8.0,
+        "minutes": 153.01429174692635,
+        "fuel_litres": 38.88804534597354
+      }
+    ],
+    "total_capacity": 18.0,
+    "vehicles_activated": 2,
+    "total_trips": 3,
+    "certificate": true,
+    "enumeration_cost": 17798.680057156245,
+    "mip_gap": 0.0,
+    "dual_bound": 17798.680057156245,
+    "node_count": 1
+  },
+  "11": {
+    "predicted_round_trip_minutes": [
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      38.88804534597354
+    ],
+    "max_trips": [
+      2
+    ],
+    "variable_trip_cost": [
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 5099.9240811376185,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 8.0,
+        "minutes": 153.01429174692635,
+        "fuel_litres": 38.88804534597354
+      }
+    ],
+    "total_capacity": 8.0,
+    "vehicles_activated": 1,
+    "total_trips": 1,
+    "certificate": true,
+    "enumeration_cost": 5099.9240811376185,
+    "mip_gap": 0.0,
+    "dual_bound": 5099.9240811376185,
+    "node_count": 0
+  },
+  "12": {
+    "predicted_round_trip_minutes": [
+      150.9144695607245,
+      150.9144695607245,
+      153.0142917469264
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      0,
+      0,
+      0
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE",
+    "enumeration_cost": null
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numeric input"
+  },
+  "14": {
+    "predicted_round_trip_minutes": [
+      150.91446956072454,
+      150.91446956072454,
+      153.01429174692638
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      2479.377988009313,
+      2549.377988009313,
+      3849.9240811376185
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 11048.680057156245,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 2,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 10.0,
+        "minutes": 301.8289391214491,
+        "fuel_litres": 51.097288622429176
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 8.0,
+        "minutes": 153.01429174692638,
+        "fuel_litres": 38.88804534597354
+      }
+    ],
+    "total_capacity": 18.0,
+    "vehicles_activated": 2,
+    "total_trips": 3,
+    "certificate": true,
+    "enumeration_cost": 11048.680057156245,
+    "mip_gap": 0.0,
+    "dual_bound": 11048.680057156245,
+    "node_count": 1
+  },
+  "15": {
+    "predicted_round_trip_minutes": [
+      150.9144695607245,
+      150.9144695607245,
+      153.01429174692635
+    ],
+    "predicted_round_trip_litres": [
+      25.548644311214588,
+      25.548644311214588,
+      38.88804534597354
+    ],
+    "max_trips": [
+      2,
+      2,
+      2
+    ],
+    "variable_trip_cost": [
+      180.0,
+      250.0,
+      350.0
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2630.0,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "active": 1,
+        "trips": 1,
+        "capacity_tonnes": 3.0,
+        "minutes": 150.9144695607245,
+        "fuel_litres": 25.548644311214588
+      },
+      {
+        "vehicle": 2,
+        "active": 0,
+        "trips": 0,
+        "capacity_tonnes": 0.0,
+        "minutes": 0.0,
+        "fuel_litres": 0.0
+      },
+      {
+        "vehicle": 3,
+        "active": 1,
+        "trips": 2,
+        "capacity_tonnes": 16.0,
+        "minutes": 306.0285834938527,
+        "fuel_litres": 77.77609069194708
+      }
+    ],
+    "total_capacity": 19.0,
+    "vehicles_activated": 2,
+    "total_trips": 3,
+    "certificate": true,
+    "enumeration_cost": 2630.0,
+    "mip_gap": 0.0,
+    "dual_bound": 2630.0,
+    "node_count": 1
+  }
+}

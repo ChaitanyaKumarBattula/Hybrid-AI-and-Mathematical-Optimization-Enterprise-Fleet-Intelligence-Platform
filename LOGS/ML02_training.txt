@@ -1,0 +1,158 @@
+{
+  "source": "supplied",
+  "timestamp_utc": "2026-12-10T02:30:44.129850+00:00",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "xgboost": "3.1.3",
+  "seed": 42,
+  "threads": 2,
+  "rows": {
+    "train": 14000,
+    "validation": 3000,
+    "test": 3000
+  },
+  "features": [
+    "distance_km",
+    "traffic_index",
+    "historical_speed_kph",
+    "departure_hour",
+    "load_fraction",
+    "available_minutes",
+    "stops_before",
+    "loading_delay_minutes",
+    "vehicle_type",
+    "weather",
+    "road_type"
+  ],
+  "target": "late",
+  "params": {
+    "n_estimators": 120,
+    "max_depth": 5,
+    "learning_rate": 0.06
+  },
+  "threshold": 0.35,
+  "baseline_threshold": 0.35,
+  "validation_ap": 0.8165132063896617,
+  "test_metrics": {
+    "accuracy": 0.8626666666666667,
+    "precision": 0.7349726775956285,
+    "recall": 0.7116402116402116,
+    "f1": 0.7231182795698925,
+    "roc_auc": 0.9136374246668364,
+    "average_precision": 0.8012925117426958,
+    "brier": 0.10291765630245209,
+    "log_loss": 0.32739115959964626,
+    "mcc": 0.6319831641087289,
+    "confusion_matrix": [
+      [
+        2050,
+        194
+      ],
+      [
+        218,
+        538
+      ]
+    ],
+    "prevalence": 0.252
+  },
+  "baseline_test_metrics": {
+    "accuracy": 0.8063333333333333,
+    "precision": 0.6171352074966533,
+    "recall": 0.6097883597883598,
+    "f1": 0.6134397870924817,
+    "roc_auc": 0.8403019456941025,
+    "average_precision": 0.6721892880260875,
+    "brier": 0.1308168528347242,
+    "log_loss": 0.412004177192298,
+    "mcc": 0.48426418039854713,
+    "confusion_matrix": [
+      [
+        1958,
+        286
+      ],
+      [
+        295,
+        461
+      ]
+    ],
+    "prevalence": 0.252
+  },
+  "segment_metrics": {
+    "highway": {
+      "accuracy": 0.8537037037037037,
+      "precision": 0.6875,
+      "recall": 0.7192307692307692,
+      "f1": 0.7030075187969925,
+      "roc_auc": 0.9056848030018761,
+      "average_precision": 0.7819490610054396,
+      "brier": 0.10307078808546066,
+      "log_loss": 0.3311825967139095,
+      "mcc": 0.6062929093229656,
+      "confusion_matrix": [
+        [
+          735,
+          85
+        ],
+        [
+          73,
+          187
+        ]
+      ],
+      "prevalence": 0.24074074074074073
+    },
+    "rural": {
+      "accuracy": 0.8583333333333333,
+      "precision": 0.7032967032967034,
+      "recall": 0.6095238095238096,
+      "f1": 0.6530612244897959,
+      "roc_auc": 0.8842158730158731,
+      "average_precision": 0.7171254832421645,
+      "brier": 0.10633451491594315,
+      "log_loss": 0.33951376248072324,
+      "mcc": 0.5669078785334863,
+      "confusion_matrix": [
+        [
+          348,
+          27
+        ],
+        [
+          41,
+          64
+        ]
+      ],
+      "prevalence": 0.21875
+    },
+    "urban": {
+      "accuracy": 0.8708333333333333,
+      "precision": 0.7777777777777778,
+      "recall": 0.7340153452685422,
+      "f1": 0.7552631578947369,
+      "roc_auc": 0.9282351478329136,
+      "average_precision": 0.8379986231537371,
+      "brier": 0.10166383534669876,
+      "log_loss": 0.32050671413692317,
+      "mcc": 0.6681436622058955,
+      "confusion_matrix": [
+        [
+          967,
+          82
+        ],
+        [
+          104,
+          287
+        ]
+      ],
+      "prevalence": 0.27152777777777776
+    }
+  },
+  "dataset_hashes": {
+    "test.csv": "1eec663d175c18607d83ad7a50dc366faf6526df626d61c3600ab799e95108bb",
+    "operational_records.csv": "71a172a0ec0c2a5817766b9937f9db3fc4aebcb6f00a6847f1f29e3a06cfe70f",
+    "train.csv": "1e3cc9d37a80f2c27ba08895843df4cbf2b4013745143218eb4fd0532d9e3943",
+    "validation.csv": "19d1734bb9dcfbefb8bb836a4a2db11e50287c1de8bce0354b85344d64b77e79"
+  },
+  "artifact_sha256": "253d0e6219e7968cdad1a356e7cdc45c757d358946cc384ea4f3604013645579",
+  "artifact_bytes": 101437,
+  "seconds": 2.142137907999995,
+  "provenance": "Programmatically generated operational simulation; not validated on commercial fleet observations."
+}

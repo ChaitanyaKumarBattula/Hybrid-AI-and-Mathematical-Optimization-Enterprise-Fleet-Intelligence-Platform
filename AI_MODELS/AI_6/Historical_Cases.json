@@ -1,0 +1,5343 @@
+{
+  "provenance": "Seed 601; six authored resolution prototypes, twelve generated variations each; no demo queries copied into library; no measured intervention outcomes.",
+  "artifacts": {
+    "ML01": "6d6564f9853125bb2da11b17ed36017e404a3e43d1977d6f3e82d78bd73784b4",
+    "ML05": "4dad210b34bf1e4e642f6d5b293d96511ac76fef9ef18c73547c5d23fef49f0b"
+  },
+  "features": [
+    "severity",
+    "elapsed_delay",
+    "deadline_pressure",
+    "breakdown_probability"
+  ],
+  "records": [
+    {
+      "id": "H01-01",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 17,
+        "elapsed_delay_minutes": 13,
+        "remaining_deadline_minutes": 158,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.31874504151135996,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.17,
+        0.07222222222222222,
+        0.14858163316569178,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.31874504151135996,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 46.951796080358605
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-02",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 14,
+        "elapsed_delay_minutes": 10,
+        "remaining_deadline_minutes": 152,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.2604640548624381,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.14,
+        0.05555555555555555,
+        0.1381538296658033,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.2604640548624381,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 41.998764218404204
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-03",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 12,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 151,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.31325301567299946,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.12,
+        0.08888888888888889,
+        0.14126632914935763,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.31325301567299946,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.662431403106005
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-04",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 27,
+        "elapsed_delay_minutes": 8,
+        "remaining_deadline_minutes": 146,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.29796165545193876,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.27,
+        0.044444444444444446,
+        0.12369552109416912,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.29796165545193876,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.119092159497384
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-05",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 28,
+        "elapsed_delay_minutes": 7,
+        "remaining_deadline_minutes": 152,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.31682705440339515,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.28,
+        0.03888888888888889,
+        0.16176421298540475,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.31682705440339515,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 49.17632074756304
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-06",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 18,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 147,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.312381082800741,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.18,
+        0.08888888888888889,
+        0.14511031089491838,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.312381082800741,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.662431403106005
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-07",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 23,
+        "elapsed_delay_minutes": 6,
+        "remaining_deadline_minutes": 158,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.2630850331028683,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.23,
+        0.03333333333333333,
+        0.10018342092001566,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.2630850331028683,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 31.657961010724947
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-08",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 13,
+        "elapsed_delay_minutes": 9,
+        "remaining_deadline_minutes": 151,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.32959393393423375,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.13,
+        0.05,
+        0.15695678745963793,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.32959393393423375,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 47.40094981281065
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-09",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 19,
+        "elapsed_delay_minutes": 10,
+        "remaining_deadline_minutes": 156,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 26,
+        "traffic_index": 0.2674601797421283,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.19,
+        0.05555555555555555,
+        0.10669313471851072,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 26,
+            "traffic_index": 0.2674601797421283,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 33.28825803217534
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-10",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 18,
+        "elapsed_delay_minutes": 4,
+        "remaining_deadline_minutes": 148,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.3338525477696398,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.18,
+        0.022222222222222223,
+        0.16739928670934975,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.3338525477696398,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 49.55018886596753
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-11",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 21,
+        "elapsed_delay_minutes": 10,
+        "remaining_deadline_minutes": 146,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.3330610573436556,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.21,
+        0.05555555555555555,
+        0.17271964261342382,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.3330610573436556,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 50.43413564311975
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H01-12",
+      "incident_type": "traffic_delay",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 12,
+        "elapsed_delay_minutes": 13,
+        "remaining_deadline_minutes": 151,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.2862772518737276,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.12,
+        0.07222222222222222,
+        0.11960066660596126,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.2862772518737276,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.1194013150003
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-01",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 89,
+        "elapsed_delay_minutes": 59,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.9373272806914708,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.89,
+        0.3277777777777778,
+        0.8107935567304791,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.9373272806914708,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 87.56570412689175
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-02",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 84,
+        "elapsed_delay_minutes": 68,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.926094505975734,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.84,
+        0.37777777777777777,
+        0.8107935567304794,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.926094505975734,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 87.56570412689177
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-03",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 85,
+        "elapsed_delay_minutes": 67,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 29,
+        "traffic_index": 0.974150908216219,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.85,
+        0.37222222222222223,
+        0.9700649951181651,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 29,
+            "traffic_index": 0.974150908216219,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 100.88675949228917
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-04",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 93,
+        "elapsed_delay_minutes": 70,
+        "remaining_deadline_minutes": 39,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 29,
+        "traffic_index": 0.9621891411125084,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.93,
+        0.3888888888888889,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 29,
+            "traffic_index": 0.9621891411125084,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 100.15440567448992
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-05",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 91,
+        "elapsed_delay_minutes": 65,
+        "remaining_deadline_minutes": 55,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.9484372156889905,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.91,
+        0.3611111111111111,
+        0.984502656013415,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.9484372156889905,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 108.29529216147566
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-06",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 80,
+        "elapsed_delay_minutes": 67,
+        "remaining_deadline_minutes": 41,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.951707820421057,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.8,
+        0.37222222222222223,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.951707820421057,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 93.890109864846
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-07",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 93,
+        "elapsed_delay_minutes": 61,
+        "remaining_deadline_minutes": 50,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 26,
+        "traffic_index": 0.9706220886853442,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.93,
+        0.3388888888888889,
+        0.9001219298927426,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 26,
+            "traffic_index": 0.9706220886853442,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 90.01219298927427
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-08",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 77,
+        "elapsed_delay_minutes": 67,
+        "remaining_deadline_minutes": 41,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 29,
+        "traffic_index": 0.9714526192784372,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.77,
+        0.37222222222222223,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 29,
+            "traffic_index": 0.9714526192784372,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 100.88675949228913
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-09",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 82,
+        "elapsed_delay_minutes": 66,
+        "remaining_deadline_minutes": 41,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 26,
+        "traffic_index": 0.9397890472846651,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.82,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 26,
+            "traffic_index": 0.9397890472846651,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 88.9322534017513
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-10",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 92,
+        "elapsed_delay_minutes": 62,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 26,
+        "traffic_index": 0.9215501336964119,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.92,
+        0.34444444444444444,
+        0.8234467907569565,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 26,
+            "traffic_index": 0.9215501336964119,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 88.9322534017513
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-11",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 83,
+        "elapsed_delay_minutes": 66,
+        "remaining_deadline_minutes": 42,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.9130489854628068,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.83,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.9130489854628068,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 90.77813103912493
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H02-12",
+      "incident_type": "traffic_delay",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "observations": {
+        "incident_type": "traffic_delay",
+        "severity": 94,
+        "elapsed_delay_minutes": 72,
+        "remaining_deadline_minutes": 46,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.9209590984599552,
+        "historical_speed_kph": 20,
+        "departure_hour": 17,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.94,
+        0.4,
+        1.0,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.9209590984599552,
+            "historical_speed_kph": 20,
+            "departure_hour": 17,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 102.55385775282437
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-01",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 31,
+        "elapsed_delay_minutes": 8,
+        "remaining_deadline_minutes": 148,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.3274576198077581,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.31,
+        0.044444444444444446,
+        0.12330370323070218,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.3274576198077581,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.497896156287844
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-02",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 27,
+        "elapsed_delay_minutes": 9,
+        "remaining_deadline_minutes": 141,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.27218471407211065,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.27,
+        0.05,
+        0.17028597672212178,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.27218471407211065,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 48.02064543563834
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-03",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 29,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 133,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.3317271881161981,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.29,
+        0.08888888888888889,
+        0.18627890551115617,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.3317271881161981,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 49.55018886596754
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-04",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 22,
+        "elapsed_delay_minutes": 21,
+        "remaining_deadline_minutes": 147,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.3011033185551094,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.22,
+        0.11666666666666667,
+        0.15318200908663893,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.3011033185551094,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.03551067147184
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-05",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 20,
+        "elapsed_delay_minutes": 11,
+        "remaining_deadline_minutes": 144,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.3218679251939084,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.2,
+        0.06111111111111111,
+        0.1539932006736677,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.3218679251939084,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 44.3500417940163
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-06",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 16,
+        "elapsed_delay_minutes": 11,
+        "remaining_deadline_minutes": 134,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.3151523814124861,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.16,
+        0.06111111111111111,
+        0.11886697806683674,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.3151523814124861,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 31.856350121912246
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-07",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 24,
+        "elapsed_delay_minutes": 19,
+        "remaining_deadline_minutes": 149,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.27204993864264415,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.24,
+        0.10555555555555556,
+        0.14248554513413905,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.27204993864264415,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.460692449973436
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-08",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 22,
+        "elapsed_delay_minutes": 11,
+        "remaining_deadline_minutes": 136,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.2848522684434979,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.22,
+        0.06111111111111111,
+        0.11706785941438562,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.2848522684434979,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 31.84245776071289
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-09",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 27,
+        "elapsed_delay_minutes": 14,
+        "remaining_deadline_minutes": 148,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 26,
+        "traffic_index": 0.3347319909898299,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.27,
+        0.07777777777777778,
+        0.1143971705485946,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 26,
+            "traffic_index": 0.3347319909898299,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 33.861562482384
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-10",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 24,
+        "elapsed_delay_minutes": 14,
+        "remaining_deadline_minutes": 138,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.33541428995551936,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.24,
+        0.07777777777777778,
+        0.17895650493902154,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.33541428995551936,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 49.39199536316995
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-11",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 19,
+        "elapsed_delay_minutes": 20,
+        "remaining_deadline_minutes": 141,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 29,
+        "traffic_index": 0.329176645827487,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.19,
+        0.1111111111111111,
+        0.13355323580466008,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 29,
+            "traffic_index": 0.329176645827487,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 37.662012496914144
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H03-12",
+      "incident_type": "vehicle_warning",
+      "resolution": "ARRANGE_INSPECTION",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 24,
+        "elapsed_delay_minutes": 18,
+        "remaining_deadline_minutes": 137,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.3329776058876662,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 50,
+        "engine_temp_c": 94,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.24,
+        0.1,
+        0.13320400057039358,
+        0.012581549851548137
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.3329776058876662,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.497896156287844
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 50,
+            "engine_temp_c": 94,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.012581549851548137,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-01",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 80,
+        "elapsed_delay_minutes": 52,
+        "remaining_deadline_minutes": 40,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.3008271296370305,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.8,
+        0.28888888888888886,
+        0.562943883393398,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.3008271296370305,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.03551067147184
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-02",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 83,
+        "elapsed_delay_minutes": 59,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.27893960011093055,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.83,
+        0.3277777777777778,
+        0.4052010375635431,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.27893960011093055,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.14090790660848
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-03",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 92,
+        "elapsed_delay_minutes": 48,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.28796307200157584,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.92,
+        0.26666666666666666,
+        0.36937069480803003,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.28796307200157584,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 38.41455226003512
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-04",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 87,
+        "elapsed_delay_minutes": 54,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.2780084738196811,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.87,
+        0.3,
+        0.4614892604112134,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.2780084738196811,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 47.994883082766194
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-05",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 78,
+        "elapsed_delay_minutes": 56,
+        "remaining_deadline_minutes": 51,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.3154117863343675,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.78,
+        0.3111111111111111,
+        0.3123171580579632,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.3154117863343675,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 31.856350121912246
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-06",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 93,
+        "elapsed_delay_minutes": 52,
+        "remaining_deadline_minutes": 44,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.31262773310962905,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.93,
+        0.28888888888888886,
+        0.48480035685347733,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.31262773310962905,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.662431403106005
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-07",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 89,
+        "elapsed_delay_minutes": 49,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 35,
+        "traffic_index": 0.3105523768102458,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.89,
+        0.2722222222222222,
+        0.44363923281758144,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 35,
+            "traffic_index": 0.3105523768102458,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 47.9130371442988
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-08",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 93,
+        "elapsed_delay_minutes": 49,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.33566227259991643,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.93,
+        0.2722222222222222,
+        0.4131583882349243,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.33566227259991643,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 44.62110592937182
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-09",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 79,
+        "elapsed_delay_minutes": 48,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.3335054482032733,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.79,
+        0.26666666666666666,
+        0.3465798721479834,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.3335054482032733,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.044306703390276
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-10",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 87,
+        "elapsed_delay_minutes": 59,
+        "remaining_deadline_minutes": 50,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.2924052224299799,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.87,
+        0.3277777777777778,
+        0.4812271874516478,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.2924052224299799,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 48.122718745164775
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-11",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 84,
+        "elapsed_delay_minutes": 61,
+        "remaining_deadline_minutes": 52,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.3369777203059896,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.84,
+        0.3388888888888889,
+        0.3465798721479834,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.3369777203059896,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.044306703390276
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H04-12",
+      "incident_type": "vehicle_warning",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "observations": {
+        "incident_type": "vehicle_warning",
+        "severity": 77,
+        "elapsed_delay_minutes": 61,
+        "remaining_deadline_minutes": 45,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.26795508020376657,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 11,
+        "odometer_km": 340000,
+        "days_since_service": 110,
+        "engine_temp_c": 105,
+        "vibration_mm_s": 5.4,
+        "battery_voltage": 11.4,
+        "fault_count": 6,
+        "weekly_km": 1900
+      },
+      "vector": [
+        0.77,
+        0.3388888888888889,
+        0.4259512893368128,
+        0.9958626481646724
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.26795508020376657,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 38.335616040313155
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 11,
+            "odometer_km": 340000,
+            "days_since_service": 110,
+            "engine_temp_c": 105,
+            "vibration_mm_s": 5.4,
+            "battery_voltage": 11.4,
+            "fault_count": 6,
+            "weekly_km": 1900,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.9958626481646724,
+            "threshold": 0.3749999999999999,
+            "risk_flag": true
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-01",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 33,
+        "elapsed_delay_minutes": 10,
+        "remaining_deadline_minutes": 144,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.3331777249206313,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.33,
+        0.05555555555555555,
+        0.17511852653861026,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.3331777249206313,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 50.43413564311975
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-02",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 17,
+        "elapsed_delay_minutes": 21,
+        "remaining_deadline_minutes": 143,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.32405988845138384,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.17,
+        0.11666666666666667,
+        0.17400192684914548,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.32405988845138384,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 49.764551078855604
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-03",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 30,
+        "elapsed_delay_minutes": 22,
+        "remaining_deadline_minutes": 134,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.3091228811253973,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.3,
+        0.12222222222222222,
+        0.15918817687726122,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.3091228811253973,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.662431403106005
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-04",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 21,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 140,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.3218587263554292,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.21,
+        0.08888888888888889,
+        0.12872966679782244,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.3218587263554292,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.04430670339028
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-05",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 31,
+        "elapsed_delay_minutes": 13,
+        "remaining_deadline_minutes": 139,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.26984057776567877,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.31,
+        0.07222222222222222,
+        0.17292471585960018,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.26984057776567877,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 48.073071008968846
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-06",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 17,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 130,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 32,
+        "traffic_index": 0.261974605138636,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.17,
+        0.08888888888888889,
+        0.161623182133748,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 32,
+            "traffic_index": 0.261974605138636,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.02202735477448
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-07",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 20,
+        "elapsed_delay_minutes": 21,
+        "remaining_deadline_minutes": 145,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.29015125240433276,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.2,
+        0.11666666666666667,
+        0.16594040946608543,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.29015125240433276,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 48.122718745164775
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-08",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 24,
+        "elapsed_delay_minutes": 10,
+        "remaining_deadline_minutes": 134,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.317684196918124,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.24,
+        0.05555555555555555,
+        0.17519326895656193,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.317684196918124,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 46.9517960803586
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-09",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 23,
+        "elapsed_delay_minutes": 16,
+        "remaining_deadline_minutes": 134,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.31823924675075094,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.23,
+        0.08888888888888889,
+        0.1342266451538821,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.31823924675075094,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 35.97274090124041
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-10",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 21,
+        "elapsed_delay_minutes": 8,
+        "remaining_deadline_minutes": 145,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.3112767798546369,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.21,
+        0.044444444444444446,
+        0.13245103395943206,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.3112767798546369,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 38.4107998482353
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-11",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 20,
+        "elapsed_delay_minutes": 21,
+        "remaining_deadline_minutes": 143,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.32069047477293205,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.2,
+        0.11666666666666667,
+        0.15507007620285415,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.32069047477293205,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 44.350041794016285
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H05-12",
+      "incident_type": "warehouse_delay",
+      "resolution": "RESCHEDULE_LOADING",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 23,
+        "elapsed_delay_minutes": 14,
+        "remaining_deadline_minutes": 147,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.3264431544427386,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.23,
+        0.07777777777777778,
+        0.13193014555235452,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.3264431544427386,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 38.78746279239223
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-01",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 79,
+        "elapsed_delay_minutes": 67,
+        "remaining_deadline_minutes": 48,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.3263755007886862,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.79,
+        0.37222222222222223,
+        0.46079029589881465,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.3263755007886862,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 44.23586840628621
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-02",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 82,
+        "elapsed_delay_minutes": 63,
+        "remaining_deadline_minutes": 46,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.3287553546771932,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.82,
+        0.35,
+        0.48082465659006746,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.3287553546771932,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 44.23586840628621
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-03",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 88,
+        "elapsed_delay_minutes": 71,
+        "remaining_deadline_minutes": 44,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 28,
+        "traffic_index": 0.29251173601850833,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.88,
+        0.39444444444444443,
+        0.41044422908519756,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 28,
+            "traffic_index": 0.29251173601850833,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 36.119092159497384
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-04",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 81,
+        "elapsed_delay_minutes": 65,
+        "remaining_deadline_minutes": 44,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.2918440799429835,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.81,
+        0.3611111111111111,
+        0.5117671667212709,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.2918440799429835,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.03551067147184
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-05",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 79,
+        "elapsed_delay_minutes": 61,
+        "remaining_deadline_minutes": 35,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 31,
+        "traffic_index": 0.29845636069535686,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.79,
+        0.3388888888888889,
+        0.6033613172408945,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 31,
+            "traffic_index": 0.29845636069535686,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 42.23529220686262
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-06",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 91,
+        "elapsed_delay_minutes": 68,
+        "remaining_deadline_minutes": 42,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 34,
+        "traffic_index": 0.2746434683354154,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.91,
+        0.37777777777777777,
+        0.5730122978274376,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 34,
+            "traffic_index": 0.2746434683354154,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 48.13303301750476
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-07",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 81,
+        "elapsed_delay_minutes": 71,
+        "remaining_deadline_minutes": 36,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.26842797950260605,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.81,
+        0.39444444444444443,
+        0.6258962003177141,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.26842797950260605,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.06452642287542
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-08",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 76,
+        "elapsed_delay_minutes": 60,
+        "remaining_deadline_minutes": 36,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 30,
+        "traffic_index": 0.3062710324291995,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.76,
+        0.3333333333333333,
+        0.5334833312254904,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 30,
+            "traffic_index": 0.3062710324291995,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 38.41079984823531
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-09",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 94,
+        "elapsed_delay_minutes": 60,
+        "remaining_deadline_minutes": 55,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 25,
+        "traffic_index": 0.305412283122592,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.94,
+        0.3333333333333333,
+        0.2883183889944998,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 25,
+            "traffic_index": 0.305412283122592,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 31.715022789394975
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-10",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 94,
+        "elapsed_delay_minutes": 68,
+        "remaining_deadline_minutes": 54,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.31120075638890426,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.94,
+        0.37777777777777777,
+        0.41699546918029484,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.31120075638890426,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.03551067147184
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-11",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 91,
+        "elapsed_delay_minutes": 65,
+        "remaining_deadline_minutes": 41,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 33,
+        "traffic_index": 0.30992484113885627,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.91,
+        0.3611111111111111,
+        0.5492135447740469,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 33,
+            "traffic_index": 0.30992484113885627,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 45.03551067147185
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    },
+    {
+      "id": "H06-12",
+      "incident_type": "warehouse_delay",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "observations": {
+        "incident_type": "warehouse_delay",
+        "severity": 83,
+        "elapsed_delay_minutes": 59,
+        "remaining_deadline_minutes": 50,
+        "route_open": true,
+        "alternate_route_open": true,
+        "replacement_vehicle_available": true,
+        "extra_staff_available": true,
+        "reported_stop": false,
+        "distance_km": 27,
+        "traffic_index": 0.31353847474373886,
+        "historical_speed_kph": 55,
+        "departure_hour": 9,
+        "load_fraction": 0.65,
+        "vehicle_type": "truck",
+        "weather": "clear",
+        "road_type": "urban",
+        "age_years": 4,
+        "odometer_km": 95000,
+        "days_since_service": 20,
+        "engine_temp_c": 88,
+        "vibration_mm_s": 1.5,
+        "battery_voltage": 12.7,
+        "fault_count": 0,
+        "weekly_km": 600
+      },
+      "vector": [
+        0.83,
+        0.3277777777777778,
+        0.35551329318869745,
+        0.004487821293023102
+      ],
+      "model_evidence": {
+        "ML01": {
+          "inputs": {
+            "distance_km": 27,
+            "traffic_index": 0.31353847474373886,
+            "historical_speed_kph": 55,
+            "departure_hour": 9,
+            "load_fraction": 0.65,
+            "vehicle_type": "truck",
+            "weather": "clear",
+            "road_type": "urban"
+          },
+          "output": {
+            "travel_minutes": 35.55132931886975
+          }
+        },
+        "ML05": {
+          "inputs": {
+            "age_years": 4,
+            "odometer_km": 95000,
+            "days_since_service": 20,
+            "engine_temp_c": 88,
+            "vibration_mm_s": 1.5,
+            "battery_voltage": 12.7,
+            "fault_count": 0,
+            "weekly_km": 600,
+            "vehicle_type": "truck"
+          },
+          "output": {
+            "probability": 0.004487821293023102,
+            "threshold": 0.3749999999999999,
+            "risk_flag": false
+          }
+        }
+      },
+      "outcome": "Programmatically generated resolved-case narrative; not field observation"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Run from Fleet root with -f TERRAFORM/Dockerfile.cloud.
+FROM python:3.12-slim-bookworm AS base
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 MPLBACKEND=Agg
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl libgomp1 && rm -rf /var/lib/apt/lists/* \
+ && curl -fsSL https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem -o /etc/ssl/certs/rds-global.pem
+COPY requirements.txt /tmp/requirements.txt
+COPY TERRAFORM/requirements.cloud.txt /tmp/cloud.txt
+# Notebook authoring tools and pytest are not needed for the inference runtime.
+RUN grep -Ev '^(jupyterlab|ipykernel|nbclient|nbformat|pytest)([=<>]|$)' /tmp/requirements.txt >/tmp/runtime.txt \
+ && pip install --no-cache-dir -r /tmp/runtime.txt -r /tmp/cloud.txt && pip check
+COPY WEB_APP /app/WEB_APP
+COPY TERRAFORM/fleet_cloud /app/fleet_cloud
+RUN python -c "from pathlib import Path; p=Path('WEB_APP/centres.py'); s=p.read_text(); assert 'SQLite reachable' in s; p.write_text(s.replace('SQLite reachable','PostgreSQL reachable'))"
+FROM base AS inference
+COPY MODELS/ML01_Travel_Time_Prediction /app/MODELS/ML01_Travel_Time_Prediction
+COPY MODELS/ML04_Fuel_Consumption /app/MODELS/ML04_Fuel_Consumption
+# SageMaker launches the container with the argument 'serve'. Python is PID 1.
+COPY TERRAFORM/serve.sh /serve.sh
+RUN chmod 755 /serve.sh
+EXPOSE 8080
+ENTRYPOINT ["/serve.sh"]
+FROM base AS application
+COPY MODELS /app/MODELS
+COPY AI_MODELS /app/AI_MODELS
+COPY OPT_MODELS /app/OPT_MODELS
+COPY SAVED_MODELS /app/SAVED_MODELS
+RUN useradd -m -u 10001 fleet && chown -R fleet:fleet /app
+USER 10001
+EXPOSE 8000
+CMD ["python","-m","uvicorn","fleet_cloud.main:app","--host","0.0.0.0","--port","8000"]

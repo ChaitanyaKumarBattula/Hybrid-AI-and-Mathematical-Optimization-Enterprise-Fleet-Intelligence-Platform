@@ -1,0 +1,30 @@
+01 Normal negotiation: Three vehicles bid for six shipments.
+Expected: COMPLETE_REVIEW; awards 6; fuel 60.65; makespan 218.39
+02 Urgent shipment: Prioritise the final shipment.
+Expected: COMPLETE_REVIEW; awards 6; fuel 55.08; makespan 289.52
+03 Vehicle withdrawal: Cancel contracts for V1 before execution and reannounce.
+Expected: COMPLETE_REVIEW; awards 6; fuel 71.23; makespan 290.70
+04 Depot congestion: Increase queue and reduce staff.
+Expected: COMPLETE_REVIEW; awards 6; fuel 60.65; makespan 450.58
+05 High breakdown risk: Elevated risk excludes V1.
+Expected: COMPLETE_REVIEW; awards 6; fuel 71.23; makespan 290.70
+06 Inspection hold: Exclude V1 by policy.
+Expected: COMPLETE_REVIEW; awards 6; fuel 71.23; makespan 290.70
+07 Peak traffic: Journey predictions affect bids.
+Expected: COMPLETE_REVIEW; awards 6; fuel 73.95; makespan 398.36
+08 No vehicles: All refuse.
+Expected: NO_CONTRACTS; awards 0; fuel 0.00; makespan 0.00
+09 Excess payload: Oversized shipment receives no bid.
+Expected: PARTIAL_REVIEW; awards 5; fuel 47.92; makespan 210.26
+10 Tight deadline: First shipment receives no feasible bid.
+Expected: PARTIAL_REVIEW; awards 5; fuel 47.92; makespan 210.26
+11 Invalid distance: Reject invalid observations.
+Expected: REJECTED; awards 0; fuel 0.00; makespan 0.00
+12 Single shipment: Boundary case.
+Expected: COMPLETE_REVIEW; awards 1; fuel 4.87; makespan 78.80
+13 Loading bay closed: No loading resources.
+Expected: NO_CONTRACTS; awards 0; fuel 0.00; makespan 0.00
+14 Fuel priority: Change fuel weight.
+Expected: COMPLETE_REVIEW; awards 6; fuel 48.83; makespan 296.09
+15 Withdrawal without backup: Reannounce but no backup can accept.
+Expected: NO_CONTRACTS; awards 0; fuel 0.00; makespan 0.00

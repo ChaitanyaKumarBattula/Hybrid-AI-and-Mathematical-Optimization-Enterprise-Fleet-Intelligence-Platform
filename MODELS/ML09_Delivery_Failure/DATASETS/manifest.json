@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated operational simulation outcomes and customer/address attributes linked to ML02 trip IDs. Stochastic Bernoulli outcomes with nonlinear interactions and a modest final-period shift. Historical failure fraction is a generated pre-dispatch proxy, not measured customer history. No commercial delivery records.",
+  "seed": 49,
+  "files": {
+    "test.csv": "d48f84687c5c19210c7ef7a88ee436623974824c3bf931479bf981f4ddcc7480",
+    "operational_records.csv": "908813c8a2cd76b342d039419768e111c2493f3df51cbb5b48470a84f5df9983",
+    "train.csv": "4a763f1eec28ca93f64acbf1892d5cc53fe413b19ed0c0c3d57d6f88cba0ac06",
+    "validation.csv": "1aaae8745b8a8a67d69e1b35fe4cf154379eb9aa075f590cbb91c1877cda60ee",
+    "DATA_DICTIONARY.csv": "77fc0400b31694a46c8e79a6f63b5e3b08c9a5bb0b5b796bcb6d6dad1f12fb76"
+  }
+}

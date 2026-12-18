@@ -1,0 +1,6 @@
+{
+  "provenance": "Programmatically generated ratings with latent preference structure; ML08 customer identifiers reused; no actual carrier ratings.",
+  "files": {
+    "ratings.csv": "7123ebfe1bbf79cda1305cfc25fb27c3c108017fcc64b4841526291c55efb7bd"
+  }
+}

@@ -1,0 +1,6 @@
+removed,validation_brier
+age_years,0.12033244719286504
+days_since_service,0.12154944540938117
+engine_temp_c,0.12353387070194458
+vibration_mm_s,0.12087940345230469
+battery_voltage,0.11973207296318716

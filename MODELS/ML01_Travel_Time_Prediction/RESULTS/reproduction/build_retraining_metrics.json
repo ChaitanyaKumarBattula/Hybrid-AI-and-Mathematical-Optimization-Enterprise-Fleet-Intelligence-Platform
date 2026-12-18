@@ -1,0 +1,84 @@
+{
+  "source": "local",
+  "timestamp_utc": "2026-12-10T02:25:14.306712+00:00",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seed": 42,
+  "threads": 2,
+  "rows": {
+    "train": 14000,
+    "validation": 3000,
+    "test": 3000
+  },
+  "features": [
+    "distance_km",
+    "traffic_index",
+    "historical_speed_kph",
+    "departure_hour",
+    "load_fraction",
+    "vehicle_type",
+    "weather",
+    "road_type"
+  ],
+  "target": "travel_minutes",
+  "params": {
+    "n_estimators": 50,
+    "max_depth": 18,
+    "min_samples_leaf": 2
+  },
+  "test_metrics": {
+    "mae": 6.9165063926254735,
+    "rmse": 11.439440573966687,
+    "r2": 0.9837393819136282,
+    "median_ae": 4.328965617449782,
+    "bias": -4.515408042358393,
+    "p90_ae": 15.028665606098528
+  },
+  "baseline_test_metrics": {
+    "mae": 31.610706405380085,
+    "rmse": 46.69640792306848,
+    "r2": 0.7290467124133625,
+    "median_ae": 20.91083678610795,
+    "bias": -31.49087900944245,
+    "p90_ae": 71.92465775464565
+  },
+  "validation_mae": 6.203384975308424,
+  "segment_metrics": {
+    "highway": {
+      "mae": 5.075782700245043,
+      "rmse": 7.265272371072612,
+      "r2": 0.9719654260873443,
+      "median_ae": 3.575363275885263,
+      "bias": -2.7801133295562304,
+      "p90_ae": 10.71006961686476
+    },
+    "rural": {
+      "mae": 6.852154994529675,
+      "rmse": 10.001726579911304,
+      "r2": 0.9762233797932027,
+      "median_ae": 4.957094554111578,
+      "bias": -3.8449084341815856,
+      "p90_ae": 14.181403801166717
+    },
+    "urban": {
+      "mae": 8.318499627942726,
+      "rmse": 14.131301644997253,
+      "r2": 0.9803787694790488,
+      "median_ae": 4.867160826091194,
+      "bias": -6.040378946352285,
+      "p90_ae": 18.08625775031556
+    }
+  },
+  "dataset_hashes": {
+    "test.csv": "b223155d53946aede9c5d3d4655a3cad7b747a78be917ac5e77126afd8ab022b",
+    "operational_records.csv": "1334bb0828dd80fe81efaf7682a15d0cf36acab7de5e8902a33946642d637008",
+    "train.csv": "cef9d9a709843cd5693d3dbaad31e2b56384bc20a2618cfb92ac4907d2fe9b45",
+    "validation.csv": "8a66a733b6a1f584dc36b16267a88bd05f13ccbecc63c98e050c6d0d951ed901"
+  },
+  "artifact_sha256": "6d6564f9853125bb2da11b17ed36017e404a3e43d1977d6f3e82d78bd73784b4",
+  "artifact_bytes": 9053128,
+  "seconds": 10.541760441000008,
+  "reload_verified": true,
+  "provenance": "Programmatically generated operational simulation; results do not establish commercial fleet accuracy."
+}

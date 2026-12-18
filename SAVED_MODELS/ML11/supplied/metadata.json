@@ -1,0 +1,203 @@
+{
+  "test": {
+    "pinball": [
+      2.1463011077934726,
+      3.5091538559232536,
+      1.8868264849295235
+    ],
+    "mean_pinball": 2.5140938162154165,
+    "coverage": 0.7303333333333333,
+    "width": 26.571336592191507,
+    "median_mae": 7.018307711846507,
+    "below": 0.039,
+    "above": 0.23066666666666666,
+    "interval_score": 40.33127592722996
+  },
+  "baseline": {
+    "pinball": [
+      3.1025125743054973,
+      11.078600453458785,
+      8.03403851031736
+    ],
+    "mean_pinball": 7.40505051269388,
+    "coverage": 0.8093333333333333,
+    "width": 63.25875363128216,
+    "median_mae": 22.15720090691757,
+    "below": 0.069,
+    "above": 0.12166666666666667,
+    "interval_score": 111.36551084622857
+  },
+  "validation": {
+    "pinball": [
+      2.013958475558811,
+      2.947729939505134,
+      1.4854275619340258
+    ],
+    "mean_pinball": 2.1490386589993236,
+    "coverage": 0.815,
+    "width": 27.736823247085326,
+    "median_mae": 5.895459879010268,
+    "below": 0.094,
+    "above": 0.091,
+    "interval_score": 34.99386037492837
+  },
+  "raw_crossing_rate": 0.15033333333333335,
+  "tuning": [
+    {
+      "max_iter": 60,
+      "max_leaf_nodes": 15,
+      "learning_rate": 0.1,
+      "pinball": [
+        3.068522911370812,
+        3.604708400821833,
+        2.353876229778714
+      ],
+      "mean_pinball": 3.0090358473237857,
+      "coverage": 0.8483333333333334,
+      "width": 47.157229114384684,
+      "median_mae": 7.209416801643666,
+      "below": 0.07966666666666666,
+      "above": 0.072,
+      "interval_score": 54.22399141149526
+    },
+    {
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "learning_rate": 0.1,
+      "pinball": [
+        2.013958475558811,
+        2.947729939505134,
+        1.4854275619340258
+      ],
+      "mean_pinball": 2.1490386589993236,
+      "coverage": 0.815,
+      "width": 27.736823247085326,
+      "median_mae": 5.895459879010268,
+      "below": 0.094,
+      "above": 0.091,
+      "interval_score": 34.99386037492837
+    },
+    {
+      "max_iter": 80,
+      "max_leaf_nodes": 31,
+      "learning_rate": 0.1,
+      "pinball": [
+        2.249188343217118,
+        2.8160599251302423,
+        1.6092014943292579
+      ],
+      "mean_pinball": 2.224816587558873,
+      "coverage": 0.7996666666666666,
+      "width": 30.10519219707329,
+      "median_mae": 5.632119850260485,
+      "below": 0.10066666666666667,
+      "above": 0.09966666666666667,
+      "interval_score": 38.58389837546376
+    }
+  ],
+  "selected": {
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "learning_rate": 0.1
+  },
+  "learning": [
+    {
+      "records": 1000,
+      "pinball": [
+        2.855640971259419,
+        4.326597991583808,
+        2.9182968927856177
+      ],
+      "mean_pinball": 3.366845285209615,
+      "coverage": 0.6986666666666667,
+      "width": 33.930042801373325,
+      "median_mae": 8.653195983167617,
+      "below": 0.15933333333333333,
+      "above": 0.142,
+      "interval_score": 57.73937864045036
+    },
+    {
+      "records": 4000,
+      "pinball": [
+        2.3487368793280328,
+        3.256427700015115,
+        1.7347991796168405
+      ],
+      "mean_pinball": 2.446654586319996,
+      "coverage": 0.7563333333333333,
+      "width": 28.746615142513104,
+      "median_mae": 6.51285540003023,
+      "below": 0.12866666666666668,
+      "above": 0.115,
+      "interval_score": 40.83536058944873
+    },
+    {
+      "records": 8000,
+      "pinball": [
+        2.089318346493193,
+        3.0436481184829622,
+        1.6451193936638082
+      ],
+      "mean_pinball": 2.259361952879988,
+      "coverage": 0.7816666666666666,
+      "width": 27.839775887505912,
+      "median_mae": 6.0872962369659245,
+      "below": 0.11433333333333333,
+      "above": 0.104,
+      "interval_score": 37.34437740157001
+    },
+    {
+      "records": 14000,
+      "pinball": [
+        2.013958475558811,
+        2.947729939505134,
+        1.4854275619340258
+      ],
+      "mean_pinball": 2.1490386589993236,
+      "coverage": 0.815,
+      "width": 27.736823247085326,
+      "median_mae": 5.895459879010268,
+      "below": 0.094,
+      "above": 0.091,
+      "interval_score": 34.99386037492837
+    }
+  ],
+  "importance": [
+    {
+      "feature": "distance_km",
+      "pinball_increase": 32.74173969825628
+    },
+    {
+      "feature": "traffic_index",
+      "pinball_increase": 4.57632424254344
+    },
+    {
+      "feature": "historical_speed_kph",
+      "pinball_increase": 15.772034933908945
+    },
+    {
+      "feature": "departure_hour",
+      "pinball_increase": 0.0004358891354718786
+    },
+    {
+      "feature": "load_fraction",
+      "pinball_increase": 0.04946685963356856
+    },
+    {
+      "feature": "vehicle_type",
+      "pinball_increase": 0.22335348777425956
+    },
+    {
+      "feature": "weather",
+      "pinball_increase": 1.6386376526774975
+    },
+    {
+      "feature": "road_type",
+      "pinball_increase": 0.9332512753580935
+    }
+  ],
+  "seconds": 7.4956838350000226,
+  "sklearn": "1.8.0",
+  "model_sha256": "c5126361169fcfe17f22a3471b9a7d18f2e5658e34d18c375a90e9c82bc92585",
+  "data_manifest_sha256": "3e25352d6d86df360b0eb174aeec6019a339a0691c40f8fd1abbaa64feb191e4"
+}

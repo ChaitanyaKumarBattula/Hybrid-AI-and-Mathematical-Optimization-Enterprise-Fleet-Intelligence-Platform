@@ -1,0 +1,15 @@
+01 — Normal demand: OPTIMAL_REVIEW; reserve=3; cost=1015.0
+02 — High demand probability: OPTIMAL_REVIEW; reserve=3; cost=1180.0
+03 — Low demand probability: OPTIMAL_REVIEW; reserve=1; cost=730.0
+04 — Expensive outsourcing: OPTIMAL_REVIEW; reserve=5; cost=1200.0
+05 — Cheap outsourcing: OPTIMAL_REVIEW; reserve=1; cost=540.0
+06 — High reservation cost: OPTIMAL_REVIEW; reserve=1; cost=1600.0
+07 — No outsourcing: OPTIMAL_REVIEW; reserve=5; cost=1200.0
+08 — No reserve capacity: OPTIMAL_REVIEW; reserve=0; cost=1737.5
+09 — Zero demand: OPTIMAL_REVIEW; reserve=0; cost=0.0
+10 — Certain high demand: OPTIMAL_REVIEW; reserve=5; cost=1400
+11 — Hard service requirement: OPTIMAL_REVIEW; reserve=3; cost=1015.0
+12 — Insufficient capacity: INFEASIBLE; reserve=—; cost=—
+13 — Invalid probability: REJECTED; reserve=—; cost=—
+14 — Equal scenario demands: OPTIMAL_REVIEW; reserve=3; cost=840.0
+15 — Expanded scenarios: OPTIMAL_REVIEW; reserve=3; cost=1050.0

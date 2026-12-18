@@ -1,0 +1,1562 @@
+{
+  "01": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "02": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 12,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "03": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 4,
+      "S2": 4
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "04": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 0,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "05": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 0,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 0,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "06": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 3,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "07": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 60,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "08": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 5,
+      "C2": 8
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "09": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 0,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "10": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 0,
+      "C2": 0
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "11": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 10,
+        "distance_km": 19
+      }
+    ]
+  },
+  "12": {
+    "nodes": [
+      "S1",
+      "S2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 1,
+      "S2": 1
+    },
+    "demand": {
+      "C1": 1,
+      "C2": 1
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "C1",
+        "capacity": 1,
+        "tariff": 1,
+        "distance_km": 10
+      },
+      {
+        "source": "S1",
+        "target": "C2",
+        "capacity": 1,
+        "tariff": 2,
+        "distance_km": 10
+      },
+      {
+        "source": "S2",
+        "target": "C1",
+        "capacity": 1,
+        "tariff": 2,
+        "distance_km": 10
+      },
+      {
+        "source": "S2",
+        "target": "C2",
+        "capacity": 1,
+        "tariff": 100,
+        "distance_km": 10
+      }
+    ]
+  },
+  "13": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 0,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": -1,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "14": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 90,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  },
+  "15": {
+    "nodes": [
+      "S1",
+      "S2",
+      "W1",
+      "W2",
+      "H1",
+      "H2",
+      "C1",
+      "C2"
+    ],
+    "supply": {
+      "S1": 8,
+      "S2": 7
+    },
+    "demand": {
+      "C1": 7,
+      "C2": 6
+    },
+    "fuel_price": 120,
+    "reference_payload": 5,
+    "lanes": [
+      {
+        "source": "S1",
+        "target": "W1",
+        "capacity": 8,
+        "tariff": 10,
+        "distance_km": 15
+      },
+      {
+        "source": "S1",
+        "target": "W2",
+        "capacity": 8,
+        "tariff": 22,
+        "distance_km": 25
+      },
+      {
+        "source": "S2",
+        "target": "W1",
+        "capacity": 7,
+        "tariff": 21,
+        "distance_km": 24
+      },
+      {
+        "source": "S2",
+        "target": "W2",
+        "capacity": 7,
+        "tariff": 12,
+        "distance_km": 16
+      },
+      {
+        "source": "W1",
+        "target": "H1",
+        "capacity": 8,
+        "tariff": 15,
+        "distance_km": 20
+      },
+      {
+        "source": "W1",
+        "target": "H2",
+        "capacity": 8,
+        "tariff": 30,
+        "distance_km": 35
+      },
+      {
+        "source": "W2",
+        "target": "H1",
+        "capacity": 7,
+        "tariff": 24,
+        "distance_km": 28
+      },
+      {
+        "source": "W2",
+        "target": "H2",
+        "capacity": 7,
+        "tariff": 14,
+        "distance_km": 18
+      },
+      {
+        "source": "H1",
+        "target": "C1",
+        "capacity": 8,
+        "tariff": 20,
+        "distance_km": 20
+      },
+      {
+        "source": "H1",
+        "target": "C2",
+        "capacity": 8,
+        "tariff": 35,
+        "distance_km": 35
+      },
+      {
+        "source": "H2",
+        "target": "C1",
+        "capacity": 7,
+        "tariff": 32,
+        "distance_km": 32
+      },
+      {
+        "source": "H2",
+        "target": "C2",
+        "capacity": 7,
+        "tariff": 19,
+        "distance_km": 19
+      }
+    ]
+  }
+}

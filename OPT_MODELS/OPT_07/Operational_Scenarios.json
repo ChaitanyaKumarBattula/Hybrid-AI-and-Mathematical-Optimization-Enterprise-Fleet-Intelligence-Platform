@@ -1,0 +1,659 @@
+{
+  "01": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "02": {
+    "weight_capacity": 5,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "03": {
+    "weight_capacity": 10,
+    "volume_capacity": 5,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "04": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": true,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "05": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": true,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": true,
+        "available": true
+      }
+    ]
+  },
+  "06": {
+    "weight_capacity": 0,
+    "volume_capacity": 0,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "07": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": []
+  },
+  "08": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "09": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 10,
+        "value": 200,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "10": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": false
+      }
+    ]
+  },
+  "11": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "12": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "A",
+        "weight": 6,
+        "volume": 6,
+        "value": 13,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "B",
+        "weight": 5,
+        "volume": 5,
+        "value": 10,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "C",
+        "weight": 5,
+        "volume": 5,
+        "value": 10,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "13": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": -1,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "14": {
+    "weight_capacity": 10,
+    "volume_capacity": 9.5,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 5.5,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  },
+  "15": {
+    "weight_capacity": 10,
+    "volume_capacity": 10,
+    "items": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J6",
+        "weight": 3,
+        "volume": 1,
+        "value": 50,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J7",
+        "weight": 4,
+        "volume": 2,
+        "value": 55,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J8",
+        "weight": 1,
+        "volume": 3,
+        "value": 60,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J9",
+        "weight": 2,
+        "volume": 1,
+        "value": 65,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J10",
+        "weight": 3,
+        "volume": 2,
+        "value": 70,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J11",
+        "weight": 4,
+        "volume": 3,
+        "value": 75,
+        "mandatory": false,
+        "available": true
+      },
+      {
+        "id": "J12",
+        "weight": 1,
+        "volume": 1,
+        "value": 80,
+        "mandatory": false,
+        "available": true
+      }
+    ]
+  }
+}

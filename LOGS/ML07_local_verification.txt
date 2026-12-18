@@ -1,0 +1,8 @@
+{
+  "ari": 0.8673139683015468,
+  "clusters": 6,
+  "coverage": 0.8573333333333333,
+  "noise_precision": 0.5420560747663551,
+  "noise_recall": 0.9666666666666667,
+  "silhouette_nonnoise": 0.8488099975664177
+}

@@ -1,0 +1,11 @@
+field,role,description
+departure_hour,input,upstream observation or departure context
+historical_speed_kph,input,upstream observation or departure context
+upstream_occupancy,input,upstream observation or departure context
+upstream_flow,input,upstream observation or departure context
+incident_indicator,input,upstream observation or departure context
+rain_indicator,input,upstream observation or departure context
+road_type,input,upstream observation or departure context
+congestion_class,target,generated downstream congestion category
+trip_id,identifier,excluded
+departure_time,identifier,chronological split

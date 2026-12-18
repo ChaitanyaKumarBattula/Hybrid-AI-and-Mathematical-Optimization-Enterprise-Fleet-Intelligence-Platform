@@ -1,0 +1,93 @@
+{
+  "test": {
+    "c_index": 0.7276304784017624,
+    "brier_90_known": 0.179157320324945,
+    "known_90": 712
+  },
+  "baseline": {
+    "c_index": 0.5,
+    "brier_90_known": 0.2322187968225237,
+    "known_90": 712
+  },
+  "tuning": [
+    {
+      "depth": 4,
+      "leaf": 40,
+      "c_index": 0.6944813984426603,
+      "brier_90_known": 0.1720459921220032,
+      "known_90": 715
+    },
+    {
+      "depth": 5,
+      "leaf": 30,
+      "c_index": 0.697142086314203,
+      "brier_90_known": 0.17124895639846685,
+      "known_90": 715
+    },
+    {
+      "depth": 6,
+      "leaf": 25,
+      "c_index": 0.7014168628071188,
+      "brier_90_known": 0.1698369146312463,
+      "known_90": 715
+    }
+  ],
+  "selected": [
+    6,
+    25,
+    24
+  ],
+  "seconds": 2.6356782099999805,
+  "event_fraction": 0.6426666666666667,
+  "restricted_mean_horizon_days": 365,
+  "learning": [
+    {
+      "records": 500,
+      "c_index": 0.6952651849922319,
+      "brier_90_known": 0.17209568934746283,
+      "known_90": 715
+    },
+    {
+      "records": 1500,
+      "c_index": 0.6991841177400898,
+      "brier_90_known": 0.17035675767964306,
+      "known_90": 715
+    },
+    {
+      "records": 3500,
+      "c_index": 0.7014168628071188,
+      "brier_90_known": 0.1698369146312463,
+      "known_90": 715
+    }
+  ],
+  "importance": [
+    {
+      "feature": "age_years",
+      "c_index_drop": 0.0719083458149985
+    },
+    {
+      "feature": "odometer_km",
+      "c_index_drop": 0.004428277716273965
+    },
+    {
+      "feature": "days_since_service",
+      "c_index_drop": 0.006274943948795797
+    },
+    {
+      "feature": "engine_temp_c",
+      "c_index_drop": 0.013219711417700175
+    },
+    {
+      "feature": "vibration_mm_s",
+      "c_index_drop": 0.015364076992492426
+    },
+    {
+      "feature": "battery_voltage",
+      "c_index_drop": 0.005837698039835915
+    },
+    {
+      "feature": "weekly_km",
+      "c_index_drop": 0.0036607715994827483
+    }
+  ]
+}

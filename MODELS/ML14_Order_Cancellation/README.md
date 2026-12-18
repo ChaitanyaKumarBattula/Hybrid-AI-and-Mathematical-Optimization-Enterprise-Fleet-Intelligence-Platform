@@ -1,0 +1,4 @@
+# ML14 — Order Cancellation Prediction
+By CHAITANYA KUMAR BATTULA
+
+LightGBM predicts cancellation before dispatch from order-entry attributes. Data are programmatically generated operational simulations, not commercial observations. Use the root environment. From this module directory run `python engine.py verify --source supplied`, `python engine.py train --source local`, `python engine.py verify --source local`, or `python build_notebook.py`. `python engine.py generate` recreates the data deterministically; do not run it over modified data without backing up. The notebook uses saved experimental results by default. Logistic regression has better average precision and Brier score; LightGBM is advisory only. Order identifiers are not linked to other modules. Windows and real-world validation are pending.

@@ -1,0 +1,94 @@
+{
+  "baseline": "V36_AI_12",
+  "release": "V37_OPT_01",
+  "files": {
+    "OPT_MODELS/__init__.py": {
+      "before": null,
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "OPT_MODELS/OPT_01/engine.py": {
+      "before": null,
+      "after": "56becc662aad517ebdffa9c69401ceefb43cb7e6ba62f5d59604a4f83b2dbc2f"
+    },
+    "OPT_MODELS/OPT_01/__init__.py": {
+      "before": null,
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "OPT_MODELS/OPT_01/Demo_Results.json": {
+      "before": null,
+      "after": "20625e1fde1022358d40dd93e0690d1354bee70632cc763527e36af7516f3fe2"
+    },
+    "OPT_MODELS/OPT_01/Operational_Scenarios.json": {
+      "before": null,
+      "after": "4e855a57ae6e4bb723110b7f60f58b4b0d2a3a53766c8ffadf5dd80acdf45323"
+    },
+    "OPT_MODELS/OPT_01/OPT_01_Demo_Cases.txt": {
+      "before": null,
+      "after": "e802e12cf217a30bd746b3e0cc35ebd3462cfa14a21936ad8acff931119132ec"
+    },
+    "OPT_MODELS/OPT_01/OPT_01_Engineering_Report.docx": {
+      "before": null,
+      "after": "68e8b9ea207247c3c56e2dce8e982d8ac97eddf2d6cfe1de5a8260b320d1d879"
+    },
+    "OPT_MODELS/OPT_01/OPT_01_Engineering.ipynb": {
+      "before": null,
+      "after": "b4bc27b259cd96c81e5c290ec6f627fa656509282498476ac2a3e00f57115cef"
+    },
+    "WEB_APP/main.py": {
+      "before": "adbc5e4f37789b27fe2b35e5000dd6f10a90c9a8fc3978268ffe970b7598ef4f",
+      "after": "d5754331607e6428734404a6fd898f911bfd7332e3dc3ab7f817524201315db3"
+    },
+    "WEB_APP/templates/opt_explain.html": {
+      "before": null,
+      "after": "3f2f68c2047becde02e574a70d3348878e4e7cbdcfa302d1cdf80e7bb0c12865"
+    },
+    "WEB_APP/templates/opt_1.html": {
+      "before": null,
+      "after": "521604b070527153767766bc3cbbc610d833adef3068fa79a15e9b10ad7c2c30"
+    },
+    "WEB_APP/templates/opt_home.html": {
+      "before": null,
+      "after": "98255abfce83e2fd3ec668bab570b8bf87f034fa17cd67f0550e23167a6b3fee"
+    },
+    "WEB_APP/static/opt1.js": {
+      "before": null,
+      "after": "0c732a4cf9d27249103b2ac5de4af91f7aad7eda16851a6a46ff8223c7814096"
+    },
+    "WEB_APP/tests/test_hybrid6.py": {
+      "before": "b06ab399824a8f8e11d2939958f46d7693b5297447fa0fb478ff8872edf1b773",
+      "after": "e1b2836af397bf4f498fc3ba7bbb46153857a5924f188564620180e4cd312e07"
+    },
+    "WEB_APP/tests/test_ai.py": {
+      "before": "5b24c6cefae9617c10ff0889b023576c4e34eba6363ea0a64775b889bf80435a",
+      "after": "4c868831e4b0b687decbb6d62a6672b74a0790cd01d630881b5bf75e00bc49a7"
+    },
+    "WEB_APP/tests/test_opt1.py": {
+      "before": null,
+      "after": "7c69353c2ac88342594df31b22e072698d948844e50d37c31805c1d3a46b2578"
+    },
+    "WEB_APP/tests/test_hybrid7.py": {
+      "before": "4d522b6f3a13a43a2bae6b9df88bf8fb1eb0a10110aa1f37b2fbf62a7c3994f1",
+      "after": "6cd6dcec0f6cf016c74933df6611c3415dcb98119e02131d475c5571ad670d9f"
+    },
+    "WEB_APP/tests/test_hybrid8.py": {
+      "before": "550dd852aa4c23d782dd75a13529645954f8f5c7238270a2b03bd90cca26ac74",
+      "after": "e86ecd474d1889e954d9749679d5217873ed4a8e766404fed7586dc092a88d2a"
+    },
+    "WEB_APP/tests/test_hybrid10.py": {
+      "before": "8272fdf81f0fc403690d2c02789c16b4bf8c64be035bf24a63fa705fd7fde72e",
+      "after": "05ff518832217261b4791d5743051f2202265a7112bca4560b258c572bd7d3fb"
+    },
+    "WEB_APP/tests/test_hybrid11.py": {
+      "before": "77f3bbb9a10b1755e2711c1b877b625dd378852cff7a5e69d1efea61bda395d0",
+      "after": "7168284099b4130b960b92134f03e8318ddb7b3366304b0829e76428fff2d251"
+    },
+    "WEB_APP/tests/test_hybrid9.py": {
+      "before": "222ae36400c0f770a2bb29161223f1ccfda7960b5a5b3e0b8a5dd3f83df2b32d",
+      "after": "3b61b482a83ab110a2c416eea69ea6b77b223aa04bb9b526263e773c2f2bb70e"
+    },
+    "WEB_APP/tests/test_hybrid12.py": {
+      "before": "2900f20809d50de90f36920328fe59c55e98954c394cdba172b0e64db7260c19",
+      "after": "a7c10edc43db6c0a38121c81ce4376a01c1bfb34c16dfb7704350d45ce51b2a7"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "provenance": "Programmatically generated independent diagnostic records with designed dependencies and one fault per record. No commercial vehicle measurements.",
+  "files": {
+    "diagnostics.csv": "a02deaededf35a08f717f3f556c12626d830fe1c585b38fb010f486345ce3f44"
+  }
+}

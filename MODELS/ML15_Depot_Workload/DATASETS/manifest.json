@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated depot allocations of ML03 operational simulation order totals; not commercial observations",
+  "seed": 1515,
+  "files": {
+    "DATA_DICTIONARY.csv": "8e7360b7648aa43c99a7e579c24f167e1286d92b147235f9239516e4fd120881",
+    "operational_records.csv": "5cd6d23ec18649c49b60b430757b35e838a7744542895c7e72a25c5eba2a7e33",
+    "test.csv": "6db1e1fae99cd4e2cc556bbf6fe337090a45738355589161ce8e8e17476bfc5b",
+    "train.csv": "fbc10aa051890a1ebd59591fd139ddd2276c0e0381cf54ec1dd19b091b396420",
+    "validation.csv": "3081e3d992d36341ca407760e93e1ce056a5eba63657bb9c23297ee737824b76"
+  }
+}

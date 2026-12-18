@@ -1,0 +1,75 @@
+{
+  "model": "Isolation Forest",
+  "source": "supplied",
+  "features": [
+    "engine_temp_c",
+    "vibration_mm_s",
+    "battery_voltage",
+    "brake_events_per_100km",
+    "idle_fraction",
+    "rpm_variation",
+    "fuel_rate_lph"
+  ],
+  "target": "injected_event",
+  "threshold": 0.45912949448816914,
+  "baseline_threshold": 4.627292819383927,
+  "selected_trees": 100,
+  "max_samples": 512,
+  "validation_ap": 0.8527758785804427,
+  "test": {
+    "roc_auc": 0.9733331409143988,
+    "average_precision": 0.8849167175366817,
+    "precision": 0.6495327102803738,
+    "recall": 0.8996763754045307,
+    "f1": 0.7544097693351425,
+    "f2": 0.8353365384615384,
+    "false_alarm_rate": 0.055741360089186176,
+    "confusion_matrix": [
+      [
+        2541,
+        150
+      ],
+      [
+        31,
+        278
+      ]
+    ]
+  },
+  "baseline": {
+    "roc_auc": 0.9870123232301365,
+    "average_precision": 0.9582955360929476,
+    "precision": 0.918918918918919,
+    "recall": 0.8802588996763754,
+    "f1": 0.8991735537190083,
+    "f2": 0.8877284595300261,
+    "false_alarm_rate": 0.008918617614269788,
+    "confusion_matrix": [
+      [
+        2667,
+        24
+      ],
+      [
+        37,
+        272
+      ]
+    ]
+  },
+  "records": [
+    14000,
+    3000,
+    3000
+  ],
+  "prevalence": [
+    0.06514285714285714,
+    0.06833333333333333,
+    0.103
+  ],
+  "seconds": 2.8867322229998535,
+  "artifact_sha256": "376b332e82a88d16e03196bb0fd3b6502c5d63342c827cdba45be5a3d03d64b5",
+  "artifact_bytes": 400003,
+  "dataset_manifest_sha256": "3c144b7ab81236d93ef2d65bcf2259182a73b767b55b0c70a5febba5356c7757",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "workers_limit": 2,
+  "provenance": "Generated telemetry; no real fleet validation. Labels used only for validation selection and evaluation; scores are not probabilities."
+}

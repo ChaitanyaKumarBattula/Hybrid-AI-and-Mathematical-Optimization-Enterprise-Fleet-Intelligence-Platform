@@ -1,0 +1,11 @@
+V36 baseline: 1061 entries; CRC verified
+V37_OPT_01: 22 files; all before/after SHA-256 checks passed
+V38_OPT_02 candidate: 20 files; all before/after SHA-256 checks passed
+V39_OPT_03 candidate: 21 files; all before/after SHA-256 checks passed
+V40_OPT_04 candidate: 22 files; all before/after SHA-256 checks passed
+V41_OPT_05 candidate: 23 files; all before/after SHA-256 checks passed
+V42_OPT_06 candidate: 24 files; all before/after SHA-256 checks passed
+V43_OPT_07 candidate: 25 files; all before/after SHA-256 checks passed
+V44_OPT_08 candidate: 26 files; all before/after SHA-256 checks passed
+V45_OPT_09 candidate: 27 files; all before/after SHA-256 checks passed
+V46_OPT_10 candidate: 21 files; all before/after SHA-256 checks passed

@@ -1,0 +1,3 @@
+field,type,meaning
+date,calendar date,Daily order arrival date; no missing days
+orders,nonnegative integer,Network-level daily orders; generated operational history

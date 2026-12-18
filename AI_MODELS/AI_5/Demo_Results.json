@@ -1,0 +1,4620 @@
+{
+  "01": {
+    "case": "01",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136725,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.32866655505355,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136725,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 53.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 90.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 95.88658449367372
+      }
+    ],
+    "total_minutes": 95.88658449367372,
+    "deadline_minutes": 180,
+    "reference_minutes": 95.88658449367372,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 46,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136725
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460537
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.32866655505355
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "02": {
+    "case": "02",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "packed",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 16.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 45.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 82.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 87.88658449367372
+      }
+    ],
+    "total_minutes": 87.88658449367372,
+    "deadline_minutes": 180,
+    "reference_minutes": 87.88658449367372,
+    "reference_match": true,
+    "expanded": 7,
+    "oracle_visits": 66,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "03": {
+    "case": "03",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "documents_ready",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 8.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 18.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 47.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 84.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 89.88658449367372
+      }
+    ],
+    "total_minutes": 89.88658449367372,
+    "deadline_minutes": 180,
+    "reference_minutes": 89.88658449367372,
+    "reference_match": true,
+    "expanded": 7,
+    "oracle_visits": 66,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460537
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "04": {
+    "case": "04",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "inspection_complete",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "inspection_complete",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 43.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 80.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 85.88658449367372
+      }
+    ],
+    "total_minutes": 85.88658449367372,
+    "deadline_minutes": 180,
+    "reference_minutes": 85.88658449367372,
+    "reference_match": true,
+    "expanded": 7,
+    "oracle_visits": 66,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "05": {
+    "case": "05",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 60.545235244023374,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 60.545235244023374,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 84.54523524402337
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 122.43107670456035
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 127.43107670456035
+      }
+    ],
+    "total_minutes": 127.43107670456035,
+    "deadline_minutes": 180,
+    "reference_minutes": 127.43107670456035,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 46,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 1,
+          "queue_length": 12,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 60.545235244023374
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "06": {
+    "case": "06",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136725,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136725,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 53.00074303313673
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 94.32940958819027
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 99.32940958819027
+      }
+    ],
+    "total_minutes": 99.32940958819027,
+    "deadline_minutes": 180,
+    "reference_minutes": 99.32940958819027,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 34,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136725
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "07": {
+    "case": "07",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 53.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 90.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 95.88658449367372
+      }
+    ],
+    "total_minutes": 95.88658449367372,
+    "deadline_minutes": 180,
+    "reference_minutes": 95.88658449367372,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 34,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460537
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "08": {
+    "case": "08",
+    "status": "DEADLINE_MET",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 101.53211519234135,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 53.00074303313673
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 94.32940958819027
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 99.32940958819027
+      }
+    ],
+    "total_minutes": 99.32940958819027,
+    "deadline_minutes": 180,
+    "reference_minutes": 99.32940958819027,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 46,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.98,
+          "historical_speed_kph": 20,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 101.53211519234135
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "09": {
+    "case": "09",
+    "status": "INFEASIBLE",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [],
+    "total_minutes": null,
+    "deadline_minutes": 180,
+    "reference_minutes": null,
+    "reference_match": true,
+    "expanded": 4,
+    "oracle_visits": 5,
+    "blockers": [
+      "stock_available"
+    ],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "10": {
+    "case": "10",
+    "status": "INFEASIBLE",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.32866655505355,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [],
+    "total_minutes": null,
+    "deadline_minutes": 180,
+    "reference_minutes": null,
+    "reference_match": true,
+    "expanded": 4,
+    "oracle_visits": 5,
+    "blockers": [
+      "payment_confirmed"
+    ],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460537
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.32866655505355
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "11": {
+    "case": "11",
+    "status": "DEADLINE_MISSED",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 6.0
+      },
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 14.0
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 24.0
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 53.00074303313673
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460537,
+        "source": "ML01 Random Forest",
+        "before": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 90.88658449367372
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes",
+        "before": [
+          "at_customer",
+          "capacity_ok",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "loaded",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "after": [
+          "at_customer",
+          "capacity_ok",
+          "delivered",
+          "documents_ready",
+          "express_open",
+          "inspection_complete",
+          "packed",
+          "payment_confirmed",
+          "regular_open",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "elapsed_minutes": 95.88658449367372
+      }
+    ],
+    "total_minutes": 95.88658449367372,
+    "deadline_minutes": 10,
+    "reference_minutes": 95.88658449367372,
+    "reference_match": true,
+    "expanded": 11,
+    "oracle_visits": 46,
+    "blockers": [],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460537
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "12": {
+    "status": "REJECTED",
+    "error": "Invalid weight_kg"
+  },
+  "13": {
+    "case": "13",
+    "status": "INFEASIBLE",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136732,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.88584146053699,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.32866655505355,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [],
+    "total_minutes": null,
+    "deadline_minutes": 180,
+    "reference_minutes": null,
+    "reference_match": true,
+    "expanded": 4,
+    "oracle_visits": 5,
+    "blockers": [
+      "vehicle_available"
+    ],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136732
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.88584146053699
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.32866655505355
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "14": {
+    "case": "14",
+    "status": "INFEASIBLE",
+    "initial": [
+      "at_depot",
+      "capacity_ok",
+      "payment_confirmed",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 29.000743033136736,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 37.885841460536994,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.328666555053545,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [],
+    "total_minutes": null,
+    "deadline_minutes": 180,
+    "reference_minutes": null,
+    "reference_match": true,
+    "expanded": 9,
+    "oracle_visits": 22,
+    "blockers": [
+      "no_open_route"
+    ],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 400,
+          "load_fraction": 0.4,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 29.000743033136736
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 37.885841460536994
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 0.4,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.328666555053545
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  },
+  "15": {
+    "case": "15",
+    "status": "INFEASIBLE",
+    "initial": [
+      "at_depot",
+      "express_open",
+      "payment_confirmed",
+      "regular_open",
+      "stock_available",
+      "vehicle_available"
+    ],
+    "goal": [
+      "delivered"
+    ],
+    "actions": [
+      {
+        "name": "Pack shipment",
+        "pre": [
+          "at_depot",
+          "stock_available"
+        ],
+        "add": [
+          "packed"
+        ],
+        "delete": [],
+        "minutes": 8.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Prepare documents",
+        "pre": [
+          "at_depot",
+          "payment_confirmed"
+        ],
+        "add": [
+          "documents_ready"
+        ],
+        "delete": [],
+        "minutes": 6.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Inspect vehicle",
+        "pre": [
+          "at_depot",
+          "vehicle_available"
+        ],
+        "add": [
+          "inspection_complete"
+        ],
+        "delete": [],
+        "minutes": 10.0,
+        "source": "Direct policy minutes"
+      },
+      {
+        "name": "Load shipment",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "documents_ready",
+          "inspection_complete",
+          "packed",
+          "stock_available",
+          "vehicle_available"
+        ],
+        "add": [
+          "loaded"
+        ],
+        "delete": [],
+        "minutes": 37.63766247980778,
+        "source": "ML13 Extra Trees"
+      },
+      {
+        "name": "Travel via regular",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "loaded",
+          "payment_confirmed",
+          "regular_open",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 38.136096732255496,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Travel via express",
+        "pre": [
+          "at_depot",
+          "capacity_ok",
+          "express_open",
+          "loaded",
+          "payment_confirmed",
+          "vehicle_available"
+        ],
+        "add": [
+          "at_customer"
+        ],
+        "delete": [
+          "at_depot"
+        ],
+        "minutes": 41.97402529572655,
+        "source": "ML01 Random Forest"
+      },
+      {
+        "name": "Obtain delivery confirmation",
+        "pre": [
+          "at_customer",
+          "loaded"
+        ],
+        "add": [
+          "delivered"
+        ],
+        "delete": [
+          "loaded"
+        ],
+        "minutes": 5.0,
+        "source": "Direct policy minutes"
+      }
+    ],
+    "steps": [],
+    "total_minutes": null,
+    "deadline_minutes": 180,
+    "reference_minutes": null,
+    "reference_match": true,
+    "expanded": 8,
+    "oracle_visits": 16,
+    "blockers": [
+      "capacity_ok"
+    ],
+    "model_evidence": {
+      "ML13": {
+        "inputs": {
+          "parcel_count": 35,
+          "total_weight_kg": 1200,
+          "load_fraction": 1,
+          "staff_count": 4,
+          "queue_length": 2,
+          "departure_hour": 9,
+          "vehicle_type": "light_truck",
+          "depot_id": "D01",
+          "handling_type": "standard"
+        },
+        "output": {
+          "loading_minutes": 37.63766247980778
+        }
+      },
+      "ML01_regular": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 1,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.136096732255496
+        }
+      },
+      "ML01_express": {
+        "inputs": {
+          "distance_km": 50,
+          "traffic_index": 0.1,
+          "historical_speed_kph": 80,
+          "departure_hour": 9,
+          "load_fraction": 1,
+          "vehicle_type": "light_truck",
+          "weather": "clear",
+          "road_type": "highway"
+        },
+        "output": {
+          "travel_minutes": 41.97402529572655
+        }
+      }
+    },
+    "limitations": "Single shipment, one vehicle, sequential actions, static departure predictions, illustrative policy durations. No real dispatch. Deadline is assessed against minimum-duration plan; no field validation."
+  }
+}

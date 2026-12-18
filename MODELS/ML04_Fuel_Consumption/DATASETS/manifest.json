@@ -1,0 +1,12 @@
+{
+  "provenance": "Programmatically generated fuel outcomes using ML01 trip identifiers, explicit fuel-rate assumptions and seeded random noise; not commercial observations. Vehicle age and gradient are generated covariates. Missing source load/traffic/weather use fixed 0.5/0.4/clear assumptions only for outcome generation; missing predictors remain and are imputed using training data.",
+  "source_sha256": "1334bb0828dd80fe81efaf7682a15d0cf36acab7de5e8902a33946642d637008",
+  "seed": 42,
+  "files": {
+    "DATA_DICTIONARY.csv": "7b0de01fd0b2ec7c00ef6ac716f5f2d421ecc901bc3c5653b81fbb1c7650480b",
+    "operational_records.csv": "c24f2ec04aab333ddc86f3957b75c9b20217a2160ef078e2eddd49240af52312",
+    "test.csv": "76d0d544570065820104e0ce5fb074451aedc92bf709c69008f549a0fc59c108",
+    "train.csv": "cf7131ffcc2ea075aab35e200d6cdc499dae1609ac2edcbefcf8ec45e1642040",
+    "validation.csv": "b50a4d4da7e54883b8f93bf2f7f9dc25f318f10399bd7a54fe2a50c85882598a"
+  }
+}

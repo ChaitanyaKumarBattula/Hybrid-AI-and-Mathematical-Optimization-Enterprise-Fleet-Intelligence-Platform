@@ -1,0 +1,18 @@
+AI_11 — Intelligent Dynamic Fleet Dispatch | V35
+Operational scenarios; generated observations, human review only.
+Reload Demo Data, Execute Hybrid AI.
+01 Normal dispatch: Current routine backlog and uncertain urgent arrivals. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+02 High future demand: Increase urgent arrival probability. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+03 No future demand: No new urgent arrivals. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+04 Peak traffic: Longer predicted vehicle occupancy; anticipate urgent demand. | DISPATCH_REVIEW | dispatch 1, reserve 2, trip 85.21 min, fuel 8.88 L, regret 0.00
+05 Fuel priority: Increase dispatch fuel cost. | HOLD_REVIEW | dispatch 0, reserve 3, trip 29.83 min, fuel 7.70 L, regret 0.00
+06 Urgent backlog: Three current urgent shipments. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+07 No vehicles: No dispatch possible. | HOLD_REVIEW | dispatch 0, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+08 Empty backlog: Consider future arrivals. | HOLD_REVIEW | dispatch 0, reserve 3, trip 29.83 min, fuel 7.70 L, regret 0.00
+09 Single vehicle: Limited capacity. | DISPATCH_REVIEW | dispatch 1, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+10 Short horizon: One decision remaining. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+11 Invalid distance: Reject invalid model observation. | REJECTED | Invalid distance_km; expected 0.1 to 150
+12 Long horizon: Six decision periods. | DISPATCH_REVIEW | dispatch 1, reserve 2, trip 29.83 min, fuel 7.70 L, regret 21.20
+13 Vehicles already busy: Two vehicles return after two slots. | DISPATCH_REVIEW | dispatch 1, reserve 0, trip 29.83 min, fuel 7.70 L, regret 0.00
+14 Older vehicle: Change predicted fuel. | DISPATCH_REVIEW | dispatch 3, reserve 0, trip 29.83 min, fuel 8.13 L, regret 0.00
+15 Demand certainty: Two new urgent jobs each period. | DISPATCH_REVIEW | dispatch 2, reserve 1, trip 29.83 min, fuel 7.70 L, regret 8.00

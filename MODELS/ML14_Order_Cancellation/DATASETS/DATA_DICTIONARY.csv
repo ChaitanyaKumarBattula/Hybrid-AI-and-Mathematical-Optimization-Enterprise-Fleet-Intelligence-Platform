@@ -1,0 +1,16 @@
+field,role,description
+order_value_inr,feature,Order value in INR
+promised_wait_hours,feature,Quoted hours until dispatch
+prior_cancel_fraction,feature,Prior cancellation fraction available at order entry
+stock_availability,feature,Stock availability fraction at order entry
+distance_km,feature,Expected delivery distance km
+order_hour,feature,Order hour (0–23)
+customer_tenure_days,feature,Customer tenure in days
+payment_confirmed,feature,Payment confirmation at order entry (0/1)
+channel,feature,Order intake channel
+payment_method,feature,Payment method
+priority,feature,Requested service priority
+cancelled_before_dispatch,target,Cancellation before dispatch
+order_id,identifier,Fictional order identifier
+order_time,time,Order entry timestamp
+split,partition,Chronological partition

@@ -1,0 +1,71 @@
+{
+  "model": "LGBMClassifier",
+  "features": [
+    "order_value_inr",
+    "promised_wait_hours",
+    "prior_cancel_fraction",
+    "stock_availability",
+    "distance_km",
+    "order_hour",
+    "customer_tenure_days",
+    "payment_confirmed",
+    "channel",
+    "payment_method",
+    "priority"
+  ],
+  "threshold": 0.19999999999999998,
+  "baseline_threshold": 0.24999999999999997,
+  "params": {
+    "num_leaves": 15,
+    "n_estimators": 150,
+    "learning_rate": 0.05,
+    "min_child_samples": 40
+  },
+  "test": {
+    "accuracy": 0.776,
+    "precision": 0.40437158469945356,
+    "recall": 0.556390977443609,
+    "f1": 0.46835443037974683,
+    "roc_auc": 0.7735153117802609,
+    "average_precision": 0.44185124960305,
+    "brier": 0.12371502039899072,
+    "log_loss": 0.39731616523472324,
+    "confusion": [
+      [
+        2540,
+        545
+      ],
+      [
+        295,
+        370
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.8109333333333333,
+    "precision": 0.46656534954407297,
+    "recall": 0.4616541353383459,
+    "f1": 0.46409674981103555,
+    "roc_auc": 0.7734938643204446,
+    "average_precision": 0.4490102941296561,
+    "brier": 0.12317759011743232,
+    "log_loss": 0.396776624745798,
+    "confusion": [
+      [
+        2734,
+        351
+      ],
+      [
+        358,
+        307
+      ]
+    ]
+  },
+  "runtime_seconds": 5.267724253999859,
+  "python": "3.13.5",
+  "lightgbm": "4.6.0",
+  "model_sha256": "1076402be518fdccd5ba955c03b1e6cb8eee29e6f6d6c89ca8e6622aa4f53369",
+  "dataset_manifest_sha256": "0eb4e5308b0d3ab69e41b5b544d41fc2be51dddd6b9c399555247e0439899e88",
+  "seed": 144,
+  "preprocessing": "Training-only median imputation and scaling for numeric features; most-frequent imputation and one-hot encoding for categorical features."
+}

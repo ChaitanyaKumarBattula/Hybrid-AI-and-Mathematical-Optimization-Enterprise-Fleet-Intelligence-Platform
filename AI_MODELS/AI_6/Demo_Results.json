@@ -1,0 +1,3377 @@
+[
+  {
+    "case": "01",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "NOTIFY_AND_MONITOR",
+    "action_description": "Notify customer and review the predicted delay; no automatic dispatch.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.2,
+      "elapsed_delay": 0.05555555555555555,
+      "deadline_pressure": 0.12820698587568055,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H01-09",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.9867430744214151,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.19,
+        0.05555555555555555,
+        0.10669313471851072,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0025000000000000022,
+        0.0,
+        0.010756925578584917,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H01-09",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.9867430744214151,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.19,
+        0.05555555555555555,
+        0.10669313471851072,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0025000000000000022,
+        0.0,
+        0.010756925578584917,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H01-09",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9867430744214151,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.19,
+          0.05555555555555555,
+          0.10669313471851072,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0,
+          0.010756925578584917,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-06",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9815483374903811,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.18,
+          0.08888888888888889,
+          0.14511031089491838,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.005000000000000001,
+          0.008451662509618915,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-02",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9800265781049387,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.14,
+          0.05555555555555555,
+          0.1381538296658033,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.015,
+          0.0,
+          0.004973421895061378,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-01",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9798126763549944,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.17,
+          0.07222222222222222,
+          0.14858163316569178,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0075,
+          0.002499999999999999,
+          0.010187323645005616,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-04",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9785776009425776,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.044444444444444446,
+          0.12369552109416912,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0175,
+          0.001666666666666666,
+          0.002255732390755716,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H01-09",
+      0.9867430744214151
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 1237.8781669995078,
+    "expected": "NOTIFY_AND_MONITOR",
+    "acceptance_pass": true
+  },
+  {
+    "case": "02",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_ALTERNATE_ROUTE",
+    "action_description": "Request a fresh route plan and human approval for the alternative.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3611111111111111,
+      "deadline_pressure": 1.0,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H02-11",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9941666666666666,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.0008333333333333304,
+        0.0,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H02-11",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9941666666666666,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.0008333333333333304,
+        0.0,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H02-11",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9941666666666666,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-09",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9916666666666667,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.82,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.007500000000000007,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-06",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9858333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.8,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.012499999999999983,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-03",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9833658308924159,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.85,
+          0.37222222222222223,
+          0.9700649951181651,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0,
+          0.001666666666666669,
+          0.014967502440917435,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-08",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9783333333333334,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.77,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01999999999999999,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H02-11",
+      0.9941666666666666
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 20,
+          "departure_hour": 17,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 103.39367389707323
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 106.97384000013699,
+    "expected": "REQUEST_ALTERNATE_ROUTE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "03",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "Best compatible similarity below configured review threshold.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3611111111111111,
+      "deadline_pressure": 1.0,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": {
+      "id": "H01-05",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.39004877315936903,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.28,
+        0.03888888888888889,
+        0.16176421298540475,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.1425,
+        0.048333333333333325,
+        0.4191178935072976,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H02-11",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9941666666666666,
+        "compatible": false,
+        "compatibility_reason": "Alternative road unavailable",
+        "vector": [
+          0.83,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-09",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9916666666666667,
+        "compatible": false,
+        "compatibility_reason": "Alternative road unavailable",
+        "vector": [
+          0.82,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.007500000000000007,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-06",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9858333333333333,
+        "compatible": false,
+        "compatibility_reason": "Alternative road unavailable",
+        "vector": [
+          0.8,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.012499999999999983,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-03",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9833658308924159,
+        "compatible": false,
+        "compatibility_reason": "Alternative road unavailable",
+        "vector": [
+          0.85,
+          0.37222222222222223,
+          0.9700649951181651,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0,
+          0.001666666666666669,
+          0.014967502440917435,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-08",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9783333333333334,
+        "compatible": false,
+        "compatibility_reason": "Alternative road unavailable",
+        "vector": [
+          0.77,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01999999999999999,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 12,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H01-05",
+      0.39004877315936903
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 20,
+          "departure_hour": 17,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 103.39367389707323
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 102.56820900031016,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "04",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_ALTERNATE_ROUTE",
+    "action_description": "Request a fresh route plan and human approval for the alternative.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3611111111111111,
+      "deadline_pressure": 1.0,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H02-11",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9941666666666666,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.0008333333333333304,
+        0.0,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H02-11",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9941666666666666,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.36666666666666664,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.0008333333333333304,
+        0.0,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H02-11",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9941666666666666,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-09",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9916666666666667,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.82,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.007500000000000007,
+          0.0008333333333333304,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-06",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9858333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.8,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.012499999999999983,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-03",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9833658308924159,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.85,
+          0.37222222222222223,
+          0.9700649951181651,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0,
+          0.001666666666666669,
+          0.014967502440917435,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-08",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9783333333333334,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.77,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01999999999999999,
+          0.001666666666666669,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 12,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H02-11",
+      0.9941666666666666
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 20,
+          "departure_hour": 17,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 103.39367389707323
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 101.39333000006445,
+    "expected": "REQUEST_ALTERNATE_ROUTE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "05",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "ARRANGE_INSPECTION",
+    "action_description": "Hold the vehicle for maintenance inspection; do not clear it for dispatch.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.25,
+      "elapsed_delay": 0.08333333333333333,
+      "deadline_pressure": 0.13736462772394348,
+      "breakdown_probability": 0.012581549851548137
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.1,
+      "deadline_pressure": 0.15,
+      "breakdown_probability": 0.5
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H03-12",
+      "resolution": "ARRANGE_INSPECTION",
+      "similarity": 0.9952092392603008,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.24,
+        0.1,
+        0.13320400057039358,
+        0.012581549851548137
+      ],
+      "weighted_distances": [
+        0.0025000000000000022,
+        0.0016666666666666679,
+        0.0006240940730324842,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H03-12",
+      "resolution": "ARRANGE_INSPECTION",
+      "similarity": 0.9952092392603008,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.24,
+        0.1,
+        0.13320400057039358,
+        0.012581549851548137
+      ],
+      "weighted_distances": [
+        0.0025000000000000022,
+        0.0016666666666666679,
+        0.0006240940730324842,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H03-12",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9952092392603008,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.24,
+          0.1,
+          0.13320400057039358,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0016666666666666679,
+          0.0006240940730324842,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-07",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9945096401662484,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.24,
+          0.10555555555555556,
+          0.14248554513413905,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0022222222222222227,
+          0.0007681376115293362,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-09",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9909993258681421,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.07777777777777778,
+          0.1143971705485946,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.000555555555555555,
+          0.0034451185763023306,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-10",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9907056628621828,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.24,
+          0.07777777777777778,
+          0.17895650493902154,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.000555555555555555,
+          0.00623878158226171,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-08",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9872332625313441,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.22,
+          0.06111111111111111,
+          0.11706785941438562,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0075,
+          0.0022222222222222222,
+          0.003044515246433679,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H03-12",
+      0.9952092392603008
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270417
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 50,
+          "engine_temp_c": 94,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.012581549851548137,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 99.8148359994957,
+    "expected": "ARRANGE_INSPECTION",
+    "acceptance_pass": true
+  },
+  {
+    "case": "06",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_SPARE_TRANSFER",
+    "action_description": "Request an inspected replacement vehicle and controlled cargo transfer.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3055555555555556,
+      "deadline_pressure": 0.3846209576270417,
+      "breakdown_probability": 0.9958626481646724
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.1,
+      "deadline_pressure": 0.15,
+      "breakdown_probability": 0.5
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H04-02",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "similarity": 0.9896907657873025,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.3277777777777778,
+        0.4052010375635431,
+        0.9958626481646724
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.00222222222222222,
+        0.0030870119904752107,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H04-02",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "similarity": 0.9896907657873025,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.83,
+        0.3277777777777778,
+        0.4052010375635431,
+        0.9958626481646724
+      ],
+      "weighted_distances": [
+        0.0050000000000000044,
+        0.00222222222222222,
+        0.0030870119904752107,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H04-02",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9896907657873025,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.3277777777777778,
+          0.4052010375635431,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.00222222222222222,
+          0.0030870119904752107,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-11",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9884605038448079,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.84,
+          0.3388888888888889,
+          0.3465798721479834,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0033333333333333327,
+          0.00570616282185874,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-04",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9829141990268186,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.87,
+          0.3,
+          0.4614892604112134,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.0005555555555555591,
+          0.011530245417625758,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-10",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9782868433040869,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.87,
+          0.3277777777777778,
+          0.4812271874516478,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.00222222222222222,
+          0.014490934473690913,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-07",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9778139253880856,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.89,
+          0.2722222222222222,
+          0.44363923281758144,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.010000000000000009,
+          0.0033333333333333383,
+          0.008852741278580963,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H04-02",
+      0.9896907657873025
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 110,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "fault_count": 6,
+          "weekly_km": 1900,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.9958626481646724,
+          "threshold": 0.3749999999999999,
+          "risk_flag": true
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 99.15275899948028,
+    "expected": "REQUEST_SPARE_TRANSFER",
+    "acceptance_pass": true
+  },
+  {
+    "case": "07",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "Best compatible similarity below configured review threshold.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3055555555555556,
+      "deadline_pressure": 0.38462095762704174,
+      "breakdown_probability": 0.9958626481646724
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.1,
+      "deadline_pressure": 0.15,
+      "breakdown_probability": 0.5
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": {
+      "id": "H03-03",
+      "resolution": "ARRANGE_INSPECTION",
+      "similarity": 0.3169414763593883,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.29,
+        0.08888888888888889,
+        0.18627890551115617,
+        0.012581549851548137
+      ],
+      "weighted_distances": [
+        0.14,
+        0.021666666666666667,
+        0.029751307817382833,
+        0.49164054915656213
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H04-02",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9896907657873025,
+        "compatible": false,
+        "compatibility_reason": "Spare vehicle unavailable",
+        "vector": [
+          0.83,
+          0.3277777777777778,
+          0.4052010375635431,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.00222222222222222,
+          0.0030870119904752025,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-11",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9884605038448079,
+        "compatible": false,
+        "compatibility_reason": "Spare vehicle unavailable",
+        "vector": [
+          0.84,
+          0.3388888888888889,
+          0.3465798721479834,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0033333333333333327,
+          0.0057061628218587485,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-04",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9829141990268186,
+        "compatible": false,
+        "compatibility_reason": "Spare vehicle unavailable",
+        "vector": [
+          0.87,
+          0.3,
+          0.4614892604112134,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.0005555555555555591,
+          0.01153024541762575,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-10",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9782868433040869,
+        "compatible": false,
+        "compatibility_reason": "Spare vehicle unavailable",
+        "vector": [
+          0.87,
+          0.3277777777777778,
+          0.4812271874516478,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.00222222222222222,
+          0.014490934473690905,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-07",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9778139253880856,
+        "compatible": false,
+        "compatibility_reason": "Spare vehicle unavailable",
+        "vector": [
+          0.89,
+          0.2722222222222222,
+          0.44363923281758144,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.010000000000000009,
+          0.0033333333333333383,
+          0.008852741278580956,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 12,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H03-03",
+      0.3169414763593883
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270417
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 110,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "fault_count": 6,
+          "weekly_km": 1900,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.9958626481646724,
+          "threshold": 0.3749999999999999,
+          "risk_flag": true
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 97.84427799968398,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "08",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "RESCHEDULE_LOADING",
+    "action_description": "Revise loading appointment and notify the shipment owner.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.25,
+      "elapsed_delay": 0.08333333333333333,
+      "deadline_pressure": 0.13736462772394348,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.4,
+      "elapsed_delay": 0.3,
+      "deadline_pressure": 0.2,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H05-09",
+      "resolution": "RESCHEDULE_LOADING",
+      "similarity": 0.9897057368193211,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.23,
+        0.08888888888888889,
+        0.1342266451538821,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.007999999999999997,
+        0.001666666666666669,
+        0.0006275965140122742,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H05-09",
+      "resolution": "RESCHEDULE_LOADING",
+      "similarity": 0.9897057368193211,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.23,
+        0.08888888888888889,
+        0.1342266451538821,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.007999999999999997,
+        0.001666666666666669,
+        0.0006275965140122742,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H05-09",
+        "resolution": "RESCHEDULE_LOADING",
+        "similarity": 0.9897057368193211,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.23,
+          0.08888888888888889,
+          0.1342266451538821,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.007999999999999997,
+          0.001666666666666669,
+          0.0006275965140122742,
+          0.0
+        ]
+      },
+      {
+        "id": "H05-12",
+        "resolution": "RESCHEDULE_LOADING",
+        "similarity": 0.9892464368990156,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.23,
+          0.07777777777777778,
+          0.13193014555235452,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.007999999999999997,
+          0.0016666666666666648,
+          0.001086896434317791,
+          0.0
+        ]
+      },
+      {
+        "id": "H05-04",
+        "resolution": "RESCHEDULE_LOADING",
+        "similarity": 0.9806063411481091,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.21,
+          0.08888888888888889,
+          0.12872966679782244,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.016000000000000004,
+          0.001666666666666669,
+          0.0017269921852242076,
+          0.0
+        ]
+      },
+      {
+        "id": "H05-08",
+        "resolution": "RESCHEDULE_LOADING",
+        "similarity": 0.980100938420143,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.24,
+          0.05555555555555555,
+          0.17519326895656193,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0040000000000000036,
+          0.008333333333333333,
+          0.00756572824652369,
+          0.0
+        ]
+      },
+      {
+        "id": "H05-10",
+        "resolution": "RESCHEDULE_LOADING",
+        "similarity": 0.971350614580431,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.21,
+          0.044444444444444446,
+          0.13245103395943206,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.016000000000000004,
+          0.011666666666666664,
+          0.0009827187529022842,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H05-09",
+      0.9897057368193211
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270417
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 97.72698500091792,
+    "expected": "RESCHEDULE_LOADING",
+    "acceptance_pass": true
+  },
+  {
+    "case": "09",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_EXTRA_STAFF",
+    "action_description": "Request additional warehouse staffing and obtain supervisor approval.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3611111111111111,
+      "deadline_pressure": 0.42735661958560184,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.4,
+      "elapsed_delay": 0.3,
+      "deadline_pressure": 0.2,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H06-03",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "similarity": 0.9746175218999191,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.88,
+        0.39444444444444443,
+        0.41044422908519756,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.01200000000000001,
+        0.009999999999999997,
+        0.0033824781000808546,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H06-03",
+      "resolution": "REQUEST_EXTRA_STAFF",
+      "similarity": 0.9746175218999191,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.88,
+        0.39444444444444443,
+        0.41044422908519756,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.01200000000000001,
+        0.009999999999999997,
+        0.0033824781000808546,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H06-03",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9746175218999191,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.88,
+          0.39444444444444443,
+          0.41044422908519756,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01200000000000001,
+          0.009999999999999997,
+          0.0033824781000808546,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-02",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9739730592657735,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.82,
+          0.35,
+          0.48082465659006746,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01200000000000001,
+          0.003333333333333338,
+          0.010693607400893125,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-12",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9676313347206191,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.3277777777777778,
+          0.35551329318869745,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.008000000000000007,
+          0.009999999999999997,
+          0.014368665279380877,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-04",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9671178905728662,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.81,
+          0.3611111111111111,
+          0.5117671667212709,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01599999999999997,
+          0.0,
+          0.016882109427133807,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-01",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9659799314040242,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.79,
+          0.37222222222222223,
+          0.46079029589881465,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.02399999999999998,
+          0.003333333333333338,
+          0.006686735262642563,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H06-03",
+      0.9746175218999191
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 100.2599530002044,
+    "expected": "REQUEST_EXTRA_STAFF",
+    "acceptance_pass": true
+  },
+  {
+    "case": "10",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "Best compatible similarity below configured review threshold.",
+    "query_vector": {
+      "severity": 0.85,
+      "elapsed_delay": 0.3611111111111111,
+      "deadline_pressure": 0.42735661958560184,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.4,
+      "elapsed_delay": 0.3,
+      "deadline_pressure": 0.2,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": {
+      "id": "H05-03",
+      "resolution": "RESCHEDULE_LOADING",
+      "similarity": 0.6546996447916652,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.3,
+        0.12222222222222222,
+        0.15918817687726122,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.22000000000000003,
+        0.07166666666666666,
+        0.053633688541668126,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H06-03",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9746175218999191,
+        "compatible": false,
+        "compatibility_reason": "Extra staffing unavailable",
+        "vector": [
+          0.88,
+          0.39444444444444443,
+          0.41044422908519756,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01200000000000001,
+          0.009999999999999997,
+          0.0033824781000808546,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-02",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9739730592657735,
+        "compatible": false,
+        "compatibility_reason": "Extra staffing unavailable",
+        "vector": [
+          0.82,
+          0.35,
+          0.48082465659006746,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01200000000000001,
+          0.003333333333333338,
+          0.010693607400893125,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-12",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9676313347206191,
+        "compatible": false,
+        "compatibility_reason": "Extra staffing unavailable",
+        "vector": [
+          0.83,
+          0.3277777777777778,
+          0.35551329318869745,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.008000000000000007,
+          0.009999999999999997,
+          0.014368665279380877,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-04",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9671178905728662,
+        "compatible": false,
+        "compatibility_reason": "Extra staffing unavailable",
+        "vector": [
+          0.81,
+          0.3611111111111111,
+          0.5117671667212709,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.01599999999999997,
+          0.0,
+          0.016882109427133807,
+          0.0
+        ]
+      },
+      {
+        "id": "H06-01",
+        "resolution": "REQUEST_EXTRA_STAFF",
+        "similarity": 0.9659799314040242,
+        "compatible": false,
+        "compatibility_reason": "Extra staffing unavailable",
+        "vector": [
+          0.79,
+          0.37222222222222223,
+          0.46079029589881465,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.02399999999999998,
+          0.003333333333333338,
+          0.006686735262642563,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 12,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H05-03",
+      0.6546996447916652
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 139.45041199986008,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "11",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "No compatible historical case for this incident and current resources.",
+    "query_vector": {
+      "severity": 0.2,
+      "elapsed_delay": 0.05555555555555555,
+      "deadline_pressure": 0.12820698587568055,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {},
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": null,
+    "top_cases": [],
+    "eligible_count": 0,
+    "incident_case_count": 0,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": null,
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 98.383875001673,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "12",
+    "status": "REJECTED",
+    "recommendation": "REJECTED",
+    "error": "Invalid elapsed_delay_minutes",
+    "expected": "REJECTED",
+    "acceptance_pass": true
+  },
+  {
+    "case": "13",
+    "status": "SAFETY_HOLD",
+    "recommendation": "SAFETY_HOLD",
+    "action_description": "Withhold from dispatch and refer for qualified human inspection.",
+    "reason": "Direct reported stop overrides all retrieved cases.",
+    "query_vector": {
+      "severity": 0.2,
+      "elapsed_delay": 0.05555555555555555,
+      "deadline_pressure": 0.12820698587568055,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": {
+      "id": "H01-09",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.9867430744214151,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.19,
+        0.05555555555555555,
+        0.10669313471851072,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0025000000000000022,
+        0.0,
+        0.010756925578584917,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H01-09",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9867430744214151,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.19,
+          0.05555555555555555,
+          0.10669313471851072,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0,
+          0.010756925578584917,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-06",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9815483374903811,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.18,
+          0.08888888888888889,
+          0.14511031089491838,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.005000000000000001,
+          0.008451662509618915,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-02",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9800265781049387,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.14,
+          0.05555555555555555,
+          0.1381538296658033,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.015,
+          0.0,
+          0.004973421895061378,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-01",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9798126763549944,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.17,
+          0.07222222222222222,
+          0.14858163316569178,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0075,
+          0.002499999999999999,
+          0.010187323645005616,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-04",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9785776009425776,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.044444444444444446,
+          0.12369552109416912,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0175,
+          0.001666666666666666,
+          0.002255732390755716,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H01-09",
+      0.9867430744214151
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.462095762704166
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 100.11822899832623,
+    "expected": "SAFETY_HOLD",
+    "acceptance_pass": true
+  },
+  {
+    "case": "14",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "No compatible historical case for this incident and current resources.",
+    "query_vector": {
+      "severity": 0.2,
+      "elapsed_delay": 0.05555555555555555,
+      "deadline_pressure": 0.12820698587568058,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": null,
+    "top_cases": [
+      {
+        "id": "H01-09",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9867430744214151,
+        "compatible": false,
+        "compatibility_reason": "Current road closed",
+        "vector": [
+          0.19,
+          0.05555555555555555,
+          0.10669313471851072,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0025000000000000022,
+          0.0,
+          0.01075692557858493,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-06",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9815483374903811,
+        "compatible": false,
+        "compatibility_reason": "Current road closed",
+        "vector": [
+          0.18,
+          0.08888888888888889,
+          0.14511031089491838,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0050000000000000044,
+          0.005000000000000001,
+          0.008451662509618901,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-02",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9800265781049387,
+        "compatible": false,
+        "compatibility_reason": "Current road closed",
+        "vector": [
+          0.14,
+          0.05555555555555555,
+          0.1381538296658033,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.015,
+          0.0,
+          0.004973421895061364,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-01",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9798126763549944,
+        "compatible": false,
+        "compatibility_reason": "Current road closed",
+        "vector": [
+          0.17,
+          0.07222222222222222,
+          0.14858163316569178,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0075,
+          0.002499999999999999,
+          0.010187323645005603,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-04",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.9785776009425776,
+        "compatible": false,
+        "compatibility_reason": "Current road closed",
+        "vector": [
+          0.27,
+          0.044444444444444446,
+          0.12369552109416912,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0175,
+          0.001666666666666666,
+          0.0022557323907557297,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 0,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": null,
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270417
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 98.73310499824584,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "15",
+    "status": "ESCALATED",
+    "recommendation": "ESCALATE",
+    "action_description": "Refer to the operations supervisor; no suitable historical resolution.",
+    "reason": "Best compatible similarity below configured review threshold.",
+    "query_vector": {
+      "severity": 0.05,
+      "elapsed_delay": 1.0,
+      "deadline_pressure": 1.0,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": null,
+    "best_compatible": {
+      "id": "H02-08",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.7258333333333333,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.77,
+        0.37222222222222223,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.18,
+        0.09416666666666666,
+        0.0,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H02-08",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.7258333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.77,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.18,
+          0.09416666666666666,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-06",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.7183333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.8,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.1875,
+          0.09416666666666666,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-09",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.7125,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.82,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.19249999999999998,
+          0.09499999999999999,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-11",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.71,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.19499999999999998,
+          0.09499999999999999,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-03",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.6908658308924159,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.85,
+          0.37222222222222223,
+          0.9700649951181651,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.19999999999999998,
+          0.09416666666666666,
+          0.014967502440917435,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H02-08",
+      0.7258333333333333
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 150,
+          "traffic_index": 0.99,
+          "historical_speed_kph": 20,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 536.8685529122605
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 99.3861429997196,
+    "expected": "ESCALATE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "16",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "NOTIFY_AND_MONITOR",
+    "action_description": "Notify customer and review the predicted delay; no automatic dispatch.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.5,
+      "elapsed_delay": 0.19444444444444445,
+      "deadline_pressure": 0.38462095762704157,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H01-05",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.8102382943458483,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.28,
+        0.03888888888888889,
+        0.16176421298540475,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.05499999999999999,
+        0.023333333333333334,
+        0.11142837232081841,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H01-05",
+      "resolution": "NOTIFY_AND_MONITOR",
+      "similarity": 0.8102382943458483,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.28,
+        0.03888888888888889,
+        0.16176421298540475,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.05499999999999999,
+        0.023333333333333334,
+        0.11142837232081841,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H01-05",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.8102382943458483,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.28,
+          0.03888888888888889,
+          0.16176421298540475,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.05499999999999999,
+          0.023333333333333334,
+          0.11142837232081841,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-11",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.8007160091598577,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.21,
+          0.05555555555555555,
+          0.17271964261342382,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.07250000000000001,
+          0.020833333333333332,
+          0.10595065750680888,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-04",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.7895372817335637,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.044444444444444446,
+          0.12369552109416912,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.057499999999999996,
+          0.0225,
+          0.13046271826643624,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-10",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.7855558312078208,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.18,
+          0.022222222222222223,
+          0.16739928670934975,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.08,
+          0.025833333333333333,
+          0.10861083545884591,
+          0.0
+        ]
+      },
+      {
+        "id": "H01-06",
+        "resolution": "NOTIFY_AND_MONITOR",
+        "similarity": 0.784411343300605,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.18,
+          0.08888888888888889,
+          0.14511031089491838,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.08,
+          0.01583333333333333,
+          0.1197553233660616,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H01-05",
+      0.8102382943458483
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270416
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 98.45853399929183,
+    "expected": "NOTIFY_AND_MONITOR",
+    "acceptance_pass": true
+  },
+  {
+    "case": "17",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_ALTERNATE_ROUTE",
+    "action_description": "Request a fresh route plan and human approval for the alternative.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.5,
+      "elapsed_delay": 0.19444444444444445,
+      "deadline_pressure": 1.0,
+      "breakdown_probability": 0.004487821293023102
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.15,
+      "deadline_pressure": 0.5,
+      "breakdown_probability": 0.1
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H02-08",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9058333333333333,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.77,
+        0.37222222222222223,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0675,
+        0.02666666666666667,
+        0.0,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H02-08",
+      "resolution": "REQUEST_ALTERNATE_ROUTE",
+      "similarity": 0.9058333333333333,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.77,
+        0.37222222222222223,
+        1.0,
+        0.004487821293023102
+      ],
+      "weighted_distances": [
+        0.0675,
+        0.02666666666666667,
+        0.0,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H02-08",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.9058333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.77,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0675,
+          0.02666666666666667,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-06",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.8983333333333333,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.8,
+          0.37222222222222223,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.07500000000000001,
+          0.02666666666666667,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-09",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.8941666666666667,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.82,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.07999999999999999,
+          0.02583333333333333,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-11",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.8916666666666667,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.36666666666666664,
+          1.0,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.08249999999999999,
+          0.02583333333333333,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "H02-03",
+        "resolution": "REQUEST_ALTERNATE_ROUTE",
+        "similarity": 0.8708658308924159,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.85,
+          0.37222222222222223,
+          0.9700649951181651,
+          0.004487821293023102
+        ],
+        "weighted_distances": [
+          0.0875,
+          0.02666666666666667,
+          0.014967502440917435,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H02-08",
+      0.9058333333333333
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 20,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 104.08473531254452
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 98.87495400107582,
+    "expected": "REQUEST_ALTERNATE_ROUTE",
+    "acceptance_pass": true
+  },
+  {
+    "case": "18",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "ARRANGE_INSPECTION",
+    "action_description": "Hold the vehicle for maintenance inspection; do not clear it for dispatch.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.5,
+      "elapsed_delay": 0.19444444444444445,
+      "deadline_pressure": 0.38462095762704174,
+      "breakdown_probability": 0.012581549851548137
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.1,
+      "deadline_pressure": 0.15,
+      "breakdown_probability": 0.5
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H03-03",
+      "resolution": "ARRANGE_INSPECTION",
+      "similarity": 0.9071931366270616,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.29,
+        0.08888888888888889,
+        0.18627890551115617,
+        0.012581549851548137
+      ],
+      "weighted_distances": [
+        0.052500000000000005,
+        0.010555555555555556,
+        0.029751307817382833,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H03-03",
+      "resolution": "ARRANGE_INSPECTION",
+      "similarity": 0.9071931366270616,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.29,
+        0.08888888888888889,
+        0.18627890551115617,
+        0.012581549851548137
+      ],
+      "weighted_distances": [
+        0.052500000000000005,
+        0.010555555555555556,
+        0.029751307817382833,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H03-03",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.9071931366270616,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.29,
+          0.08888888888888889,
+          0.18627890551115617,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.052500000000000005,
+          0.010555555555555556,
+          0.029751307817382833,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-01",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.898302411840549,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.31,
+          0.044444444444444446,
+          0.12330370323070218,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.0475,
+          0.015,
+          0.03919758815945094,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-02",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.8959053084198175,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.05,
+          0.17028597672212178,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.057499999999999996,
+          0.014444444444444444,
+          0.03215024713573799,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-10",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.8924836654301302,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.24,
+          0.07777777777777778,
+          0.17895650493902154,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.065,
+          0.011666666666666667,
+          0.030849667903203027,
+          0.0
+        ]
+      },
+      {
+        "id": "H03-09",
+        "resolution": "ARRANGE_INSPECTION",
+        "similarity": 0.8902997652715663,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.27,
+          0.07777777777777778,
+          0.1143971705485946,
+          0.012581549851548137
+        ],
+        "weighted_distances": [
+          0.057499999999999996,
+          0.011666666666666667,
+          0.04053356806176707,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H03-03",
+      0.9071931366270616
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270417
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 50,
+          "engine_temp_c": 94,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.012581549851548137,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 100.05148500022187,
+    "expected": "ARRANGE_INSPECTION",
+    "acceptance_pass": true
+  },
+  {
+    "case": "19",
+    "status": "RECOMMEND_REVIEW",
+    "recommendation": "REQUEST_SPARE_TRANSFER",
+    "action_description": "Request an inspected replacement vehicle and controlled cargo transfer.",
+    "reason": "Adapt highest-similarity compatible historical resolution; human review required.",
+    "query_vector": {
+      "severity": 0.5,
+      "elapsed_delay": 0.19444444444444445,
+      "deadline_pressure": 0.38462095762704157,
+      "breakdown_probability": 0.9958626481646724
+    },
+    "weights": {
+      "severity": 0.25,
+      "elapsed_delay": 0.1,
+      "deadline_pressure": 0.15,
+      "breakdown_probability": 0.5
+    },
+    "threshold": 0.78,
+    "selected_case": {
+      "id": "H04-09",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "similarity": 0.9145716149559191,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.79,
+        0.26666666666666666,
+        0.3465798721479834,
+        0.9958626481646724
+      ],
+      "weighted_distances": [
+        0.07250000000000001,
+        0.007222222222222222,
+        0.005706162821858723,
+        0.0
+      ]
+    },
+    "best_compatible": {
+      "id": "H04-09",
+      "resolution": "REQUEST_SPARE_TRANSFER",
+      "similarity": 0.9145716149559191,
+      "compatible": true,
+      "compatibility_reason": "Available for human review",
+      "vector": [
+        0.79,
+        0.26666666666666666,
+        0.3465798721479834,
+        0.9958626481646724
+      ],
+      "weighted_distances": [
+        0.07250000000000001,
+        0.007222222222222222,
+        0.005706162821858723,
+        0.0
+      ]
+    },
+    "top_cases": [
+      {
+        "id": "H04-09",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9145716149559191,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.79,
+          0.26666666666666666,
+          0.3465798721479834,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.07250000000000001,
+          0.007222222222222222,
+          0.005706162821858723,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-12",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9118560057990899,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.77,
+          0.3388888888888889,
+          0.4259512893368128,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.0675,
+          0.014444444444444447,
+          0.006199549756465686,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-05",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9074877633979715,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.78,
+          0.3111111111111111,
+          0.3123171580579632,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.07,
+          0.011666666666666667,
+          0.01084556993536176,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-02",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.9010796546761914,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.83,
+          0.3277777777777778,
+          0.4052010375635431,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.08249999999999999,
+          0.013333333333333334,
+          0.003087011990475227,
+          0.0
+        ]
+      },
+      {
+        "id": "H04-11",
+        "resolution": "REQUEST_SPARE_TRANSFER",
+        "similarity": 0.8948493927336968,
+        "compatible": true,
+        "compatibility_reason": "Available for human review",
+        "vector": [
+          0.84,
+          0.3388888888888889,
+          0.3465798721479834,
+          0.9958626481646724
+        ],
+        "weighted_distances": [
+          0.08499999999999999,
+          0.014444444444444447,
+          0.005706162821858723,
+          0.0
+        ]
+      }
+    ],
+    "eligible_count": 24,
+    "incident_case_count": 24,
+    "library_size": 72,
+    "reference_match": true,
+    "reference": [
+      "H04-09",
+      0.9145716149559191
+    ],
+    "model_evidence": {
+      "ML01": {
+        "inputs": {
+          "distance_km": 30,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.65,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "travel_minutes": 38.46209576270416
+        }
+      },
+      "ML05": {
+        "inputs": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 110,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "fault_count": 6,
+          "weekly_km": 1900,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.9958626481646724,
+          "threshold": 0.3749999999999999,
+          "risk_flag": true
+        }
+      }
+    },
+    "limitations": "Generated resolved-case narratives, not real incident outcomes. Similarity threshold and weights are manually configured. Predictions are advisory; no automatic recovery, dispatch, safety clearance, or automatic retention. Human review required.",
+    "end_to_end_ms": 117.39707999913662,
+    "expected": "REQUEST_SPARE_TRANSFER",
+    "acceptance_pass": true
+  }
+]

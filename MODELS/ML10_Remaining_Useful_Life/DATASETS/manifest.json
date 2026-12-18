@@ -1,0 +1,10 @@
+{
+  "provenance": "Programmatically generated independent asset histories; right censoring represents end of follow-up, not failure. Not commercial observations.",
+  "seed": 1010,
+  "files": {
+    "validation.csv": "710e2d44830ad2046c68e3690bd8a64151979752dc1ac86fcaf16d2701757482",
+    "raw.csv": "6cd289364e3d7d4e0227b56088ff4360f7c1d76c8b16b2df0ff220f8cf7af96f",
+    "test.csv": "a061f0f27e847764f56a711733b518fd8e3f0ab94a98e8f8d0ac8cea45ae30c0",
+    "train.csv": "e9002d9bd290ab4c4c48f308f22314ad726ad8b7bf2655254819901f279d6aa4"
+  }
+}

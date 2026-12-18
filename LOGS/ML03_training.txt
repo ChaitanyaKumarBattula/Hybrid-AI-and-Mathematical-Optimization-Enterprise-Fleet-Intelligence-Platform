@@ -1,0 +1,54 @@
+{
+  "model": "SARIMA",
+  "selected": {
+    "order": [
+      1,
+      0,
+      1
+    ],
+    "seasonal_order": [
+      0,
+      1,
+      1,
+      7
+    ],
+    "validation_mae": 16.047876453048783,
+    "aic": 12656.81282503227,
+    "converged": true,
+    "warnings": ""
+  },
+  "test": {
+    "mae": 13.783420683137647,
+    "rmse": 17.683680376630047,
+    "bias": 3.2249694444019164,
+    "mase": 0.6661268920189504,
+    "smape": 6.140618841030858
+  },
+  "weekly_naive": {
+    "mae": 18.615384615384617,
+    "rmse": 23.591766118106303,
+    "bias": 0.46153846153846156,
+    "mase": 0.8996466539509816,
+    "smape": 8.305904904999132
+  },
+  "interval_coverage": 0.9615384615384616,
+  "mean_interval_width": 74.21411956333355,
+  "rows": {
+    "train": 1461,
+    "validation": 182,
+    "test": 182
+  },
+  "evaluation_protocol": "Nonoverlapping seven-day forecasts, then update state with observed week; no parameter refit during test. Deployment refit on all records after evaluation.",
+  "provenance": "Generated operational history, no commercial validation.",
+  "warnings": [],
+  "seconds": 9.457922531999884,
+  "versions": {
+    "python": "3.13.5",
+    "statsmodels": "0.14.6"
+  },
+  "dataset_manifest_sha256": "e3d13618363968a38eea80a5d60ff2f357a9ddfb40b3595f77f443f676ca1d2e",
+  "artifacts": {
+    "evaluation.pkl": "1e2fc26e9bc515d7f855bd01709149f0d019bdaee641a0f6c8d65fdc60c07d38",
+    "model.pkl": "fe0650400c88d4d9dfde1b0eb1c9fbb3cec12a1c4a6a77da3bab1a039c809904"
+  }
+}

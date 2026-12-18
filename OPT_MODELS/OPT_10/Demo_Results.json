@@ -1,0 +1,793 @@
+{
+  "01": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1015.0,
+    "reserve": 3,
+    "reservation_cost": 540,
+    "expected_recourse_cost": 475.0,
+    "reference_cost": 1015.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 3,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1200
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1737.5
+      },
+      {
+        "reserve": 1,
+        "cost": 1180.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1097.5
+      },
+      {
+        "reserve": 3,
+        "cost": 1015.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1107.5
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "02": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1180.0,
+    "reserve": 3,
+    "reservation_cost": 540,
+    "expected_recourse_cost": 640.0,
+    "reference_cost": 1180.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.1,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 20,
+        "probability": 0.4,
+        "owned": 3,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1200
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 2240.0
+      },
+      {
+        "reserve": 1,
+        "cost": 1450.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1315.0
+      },
+      {
+        "reserve": 3,
+        "cost": 1180.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1220.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1260.0
+      }
+    ]
+  },
+  "03": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 730.0,
+    "reserve": 1,
+    "reservation_cost": 180,
+    "expected_recourse_cost": 550.0,
+    "reference_cost": 730.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.6,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.3,
+        "owned": 1,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1000
+      },
+      {
+        "demand": 20,
+        "probability": 0.1,
+        "owned": 1,
+        "outsourced": 4,
+        "shortage": 0,
+        "recourse_cost": 1900
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1055.0
+      },
+      {
+        "reserve": 1,
+        "cost": 730.0
+      },
+      {
+        "reserve": 2,
+        "cost": 770.0
+      },
+      {
+        "reserve": 3,
+        "cost": 810.0
+      },
+      {
+        "reserve": 4,
+        "cost": 955.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1100.0
+      }
+    ]
+  },
+  "04": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1200.0,
+    "reserve": 5,
+    "reservation_cost": 900,
+    "expected_recourse_cost": 300.0,
+    "reference_cost": 1200.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 5,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 500
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 2975.0
+      },
+      {
+        "reserve": 1,
+        "cost": 2080.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1660.0
+      },
+      {
+        "reserve": 3,
+        "cost": 1240.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1220.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "05": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 540.0,
+    "reserve": 1,
+    "reservation_cost": 180,
+    "expected_recourse_cost": 360.0,
+    "reference_cost": 540.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 1,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 360
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 4,
+        "shortage": 0,
+        "recourse_cost": 620
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 857.5
+      },
+      {
+        "reserve": 1,
+        "cost": 540.0
+      },
+      {
+        "reserve": 2,
+        "cost": 697.5
+      },
+      {
+        "reserve": 3,
+        "cost": 855.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1027.5
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "06": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1600.0,
+    "reserve": 1,
+    "reservation_cost": 600,
+    "expected_recourse_cost": 1000.0,
+    "reference_cost": 1600.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 1,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1000
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 4,
+        "shortage": 0,
+        "recourse_cost": 1900
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1737.5
+      },
+      {
+        "reserve": 1,
+        "cost": 1600.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1937.5
+      },
+      {
+        "reserve": 3,
+        "cost": 2275.0
+      },
+      {
+        "reserve": 4,
+        "cost": 2787.5
+      },
+      {
+        "reserve": 5,
+        "cost": 3300.0
+      }
+    ]
+  },
+  "07": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1200.0,
+    "reserve": 5,
+    "reservation_cost": 900,
+    "expected_recourse_cost": 300.0,
+    "reference_cost": 1200.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 5,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 500
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 6000.0
+      },
+      {
+        "reserve": 1,
+        "cost": 4280.0
+      },
+      {
+        "reserve": 2,
+        "cost": 3035.0
+      },
+      {
+        "reserve": 3,
+        "cost": 1790.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1495.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "08": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1737.5,
+    "reserve": 0,
+    "reservation_cost": 0,
+    "expected_recourse_cost": 1737.5,
+    "reference_cost": 1737.5,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 0,
+        "outsourced": 1,
+        "shortage": 0,
+        "recourse_cost": 450
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 0,
+        "outsourced": 3,
+        "shortage": 0,
+        "recourse_cost": 1350
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 0,
+        "outsourced": 4,
+        "shortage": 4,
+        "recourse_cost": 3800
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1737.5
+      }
+    ]
+  },
+  "09": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 0.0,
+    "reserve": 0,
+    "reservation_cost": 0,
+    "expected_recourse_cost": 0.0,
+    "reference_cost": 0.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 0,
+        "probability": 0.25,
+        "owned": 0,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 0
+      },
+      {
+        "demand": 0,
+        "probability": 0.5,
+        "owned": 0,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 0
+      },
+      {
+        "demand": 0,
+        "probability": 0.25,
+        "owned": 0,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 0
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 0.0
+      },
+      {
+        "reserve": 1,
+        "cost": 180.0
+      },
+      {
+        "reserve": 2,
+        "cost": 360.0
+      },
+      {
+        "reserve": 3,
+        "cost": 540.0
+      },
+      {
+        "reserve": 4,
+        "cost": 720.0
+      },
+      {
+        "reserve": 5,
+        "cost": 900.0
+      }
+    ]
+  },
+  "10": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1400,
+    "reserve": 5,
+    "reservation_cost": 900,
+    "expected_recourse_cost": 500,
+    "reference_cost": 1400,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 20,
+        "probability": 1,
+        "owned": 5,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 500
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 3800
+      },
+      {
+        "reserve": 1,
+        "cost": 2080
+      },
+      {
+        "reserve": 2,
+        "cost": 1910
+      },
+      {
+        "reserve": 3,
+        "cost": 1740
+      },
+      {
+        "reserve": 4,
+        "cost": 1570
+      },
+      {
+        "reserve": 5,
+        "cost": 1400
+      }
+    ]
+  },
+  "11": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1015.0,
+    "reserve": 3,
+    "reservation_cost": 540,
+    "expected_recourse_cost": 475.0,
+    "reference_cost": 1015.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.25,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 20,
+        "probability": 0.25,
+        "owned": 3,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1200
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 1,
+        "cost": 1180.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1097.5
+      },
+      {
+        "reserve": 3,
+        "cost": 1015.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1107.5
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "12": {
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "reference_cost": null
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Probabilities must sum to one"
+  },
+  "14": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 840.0,
+    "reserve": 3,
+    "reservation_cost": 540,
+    "expected_recourse_cost": 300.0,
+    "reference_cost": 840.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 12,
+        "probability": 0.25,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 12,
+        "probability": 0.5,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 12,
+        "probability": 0.25,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1350.0
+      },
+      {
+        "reserve": 1,
+        "cost": 1180.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1010.0
+      },
+      {
+        "reserve": 3,
+        "cost": 840.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1020.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  },
+  "15": {
+    "status": "OPTIMAL_REVIEW",
+    "certificate": true,
+    "total_cost": 1050.0,
+    "reserve": 3,
+    "reservation_cost": 540,
+    "expected_recourse_cost": 510.0,
+    "reference_cost": 1050.0,
+    "mip_gap": 0.0,
+    "allocation": [
+      {
+        "demand": 4,
+        "probability": 0.2,
+        "owned": 1,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 100
+      },
+      {
+        "demand": 8,
+        "probability": 0.2,
+        "owned": 2,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 200
+      },
+      {
+        "demand": 12,
+        "probability": 0.2,
+        "owned": 3,
+        "outsourced": 0,
+        "shortage": 0,
+        "recourse_cost": 300
+      },
+      {
+        "demand": 16,
+        "probability": 0.2,
+        "owned": 3,
+        "outsourced": 1,
+        "shortage": 0,
+        "recourse_cost": 750
+      },
+      {
+        "demand": 20,
+        "probability": 0.2,
+        "owned": 3,
+        "outsourced": 2,
+        "shortage": 0,
+        "recourse_cost": 1200
+      }
+    ],
+    "reservation_alternatives": [
+      {
+        "reserve": 0,
+        "cost": 1660.0
+      },
+      {
+        "reserve": 1,
+        "cost": 1180.0
+      },
+      {
+        "reserve": 2,
+        "cost": 1080.0
+      },
+      {
+        "reserve": 3,
+        "cost": 1050.0
+      },
+      {
+        "reserve": 4,
+        "cost": 1090.0
+      },
+      {
+        "reserve": 5,
+        "cost": 1200.0
+      }
+    ]
+  }
+}

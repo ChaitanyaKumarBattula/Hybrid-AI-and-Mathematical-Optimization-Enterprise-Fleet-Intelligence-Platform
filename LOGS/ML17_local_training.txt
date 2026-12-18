@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "train": 8400,
+    "validation": 1800,
+    "test": 1800
+  },
+  "trials": [
+    {
+      "support": 0.02,
+      "itemsets": 78,
+      "rules": 12,
+      "stable": 12,
+      "stable_fraction": 1.0,
+      "fp_seconds": 0.1084143199996106,
+      "apriori_seconds": 0.05184070300038002
+    },
+    {
+      "support": 0.04,
+      "itemsets": 28,
+      "rules": 12,
+      "stable": 12,
+      "stable_fraction": 1.0,
+      "fp_seconds": 0.019699401000252692,
+      "apriori_seconds": 0.04408613799932937
+    },
+    {
+      "support": 0.06,
+      "itemsets": 18,
+      "rules": 12,
+      "stable": 12,
+      "stable_fraction": 1.0,
+      "fp_seconds": 0.01897855199968035,
+      "apriori_seconds": 0.044940324999515724
+    }
+  ],
+  "selected_support": 0.06,
+  "rules": 12,
+  "itemsets": 18,
+  "test_stable": 12,
+  "test_stability": 1.0,
+  "test_coverage": 1.0,
+  "learning": [
+    {
+      "records": 1000,
+      "itemsets": 18,
+      "rules": 12
+    },
+    {
+      "records": 3000,
+      "itemsets": 18,
+      "rules": 12
+    },
+    {
+      "records": 6000,
+      "itemsets": 18,
+      "rules": 12
+    },
+    {
+      "records": 8400,
+      "itemsets": 18,
+      "rules": 12
+    }
+  ],
+  "runtime_seconds": 0.3956716590000724,
+  "artifact_bytes": 5052,
+  "artifact_sha256": "4febb05d920afa452bf5cc52906087efc4cb58aadd43f278ca80424d9004ef1f"
+}

@@ -1,0 +1,2 @@
+# ML20 — Vehicle Fault Diagnosis
+Discrete Bayesian network, fixed domain-inspired DAG and smoothed conditional probabilities. Exact marginalisation of missing binary evidence. Programmatically generated diagnostic snapshots, not field data. Advisory only. Run root options 82–85. `engine.py generate` recreates data; `train --source local` fits; `verify --source local` checks artifact and metrics. No added dependencies.

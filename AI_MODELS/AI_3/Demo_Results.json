@@ -1,0 +1,2360 @@
+{
+  "01": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "01",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "02": {
+    "score": 82.25298444430032,
+    "priority": "CRITICAL",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.8541666666666666,
+      "late_risk": 0.9915036559104919,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0,
+        "medium": 0.29166666666666674,
+        "high": 0.7083333333333333
+      },
+      "late_risk": {
+        "low": 0,
+        "medium": 0.016992688179016113,
+        "high": 0.9830073118209839
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.003964960575103761,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.00099124014377594,
+        "consequent": 50.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.22936837275822963,
+        "consequent": 60.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.057342093189557394,
+        "consequent": 65.0
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.00962918996810913,
+        "consequent": 67.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.002407297492027282,
+        "consequent": 72.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.5570374766985575,
+        "consequent": 90.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.13925936917463932,
+        "consequent": 95.5
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 35,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.9915036559104919,
+          "threshold": 0.35,
+          "late_risk_flag": true
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "02",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "03": {
+    "score": 72.8824162085851,
+    "priority": "HIGH",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.7083333333333333,
+      "late_risk": 0.9774749875068665,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0,
+        "medium": 0.5833333333333335,
+        "high": 0.4166666666666665
+      },
+      "late_risk": {
+        "low": 0,
+        "medium": 0.04505002498626709,
+        "high": 0.9549499750137329
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.021023344993591316,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.005255836248397827,
+        "consequent": 50.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.4456433216730755,
+        "consequent": 60.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.11141083041826884,
+        "consequent": 65.0
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.015016674995422358,
+        "consequent": 67.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0037541687488555887,
+        "consequent": 72.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3183166583379109,
+        "consequent": 90.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0795791645844777,
+        "consequent": 95.5
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 22,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 70,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.9774749875068665,
+          "threshold": 0.35,
+          "late_risk_flag": true
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.95,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.29833350826514243,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "03",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "04": {
+    "score": 29.048683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 1.0
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0,
+        "medium": 0.0,
+        "high": 1.0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "high"
+        },
+        "strength": 0.49004389252513647,
+        "consequent": 17.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "high"
+        },
+        "strength": 0.00995610747486353,
+        "consequent": 32.5
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "high"
+        },
+        "strength": 0.49004389252513647,
+        "consequent": 40.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "high"
+        },
+        "strength": 0.00995610747486353,
+        "consequent": 55.00000000000001
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 50000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.08854883919917779,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "04",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "05": {
+    "score": 27.548683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 1,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 0,
+        "high": 1
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "high",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 15.0
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "high",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 20.0
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "high",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 37.5
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "high",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 42.5
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 52.5
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 57.49999999999999
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "05",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "06": {
+    "score": 78.72589445114136,
+    "priority": "CRITICAL",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.8125,
+      "late_risk": 0.9665848612785339,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0,
+        "medium": 0.375,
+        "high": 0.625
+      },
+      "late_risk": {
+        "low": 0,
+        "medium": 0.06683027744293213,
+        "high": 0.9331697225570679
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.02004908323287964,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.005012270808219909,
+        "consequent": 50.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.27995091676712036,
+        "consequent": 60.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.06998772919178008,
+        "consequent": 65.0
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.033415138721466064,
+        "consequent": 67.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.008353784680366514,
+        "consequent": 72.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.46658486127853394,
+        "consequent": 90.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.11664621531963346,
+        "consequent": 95.5
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 45,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.9665848612785339,
+          "threshold": 0.35,
+          "late_risk_flag": true
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "urgent"
+        },
+        "output": {
+          "probability": 0.04737264474284348,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "06",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "07": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [
+      "Verify address and appointment before dispatch"
+    ],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.7,
+          "address_quality": 0.1,
+          "appointment_confirmed": 0,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.9137787407992177,
+          "threshold": 0.29999999999999993,
+          "risk_flag": true
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "07",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "08": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [
+      "Contact customer about cancellation exposure"
+    ],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 110,
+          "prior_cancel_fraction": 0.9,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.7466402097662276,
+          "threshold": 0.19999999999999998,
+          "risk_flag": true
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "08",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "09": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "HOLD",
+    "holds": [
+      "Confirm stock availability"
+    ],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 0,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.09178177161393153,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "09",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "10": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "HOLD",
+    "holds": [
+      "Review payment status"
+    ],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 0,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.16657844796745866,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "10",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "11": {
+    "score": 95.2695006132126,
+    "priority": "CRITICAL",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.8958333333333334,
+      "late_risk": 0.9985666871070862,
+      "importance": 1,
+      "value": 1.0
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0,
+        "medium": 0.20833333333333326,
+        "high": 0.7916666666666667
+      },
+      "late_risk": {
+        "low": 0,
+        "medium": 0.0028666257858276367,
+        "high": 0.9971333742141724
+      },
+      "importance": {
+        "low": 0,
+        "medium": 0,
+        "high": 1
+      },
+      "value": {
+        "low": 0,
+        "medium": 0.0,
+        "high": 1.0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "high"
+        },
+        "strength": 0.0005972137053807575,
+        "consequent": 62.5
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "high",
+          "importance": "high",
+          "value": "high"
+        },
+        "strength": 0.2077361196279525,
+        "consequent": 77.5
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "medium",
+          "importance": "high",
+          "value": "high"
+        },
+        "strength": 0.0022694120804468794,
+        "consequent": 85.0
+      },
+      {
+        "antecedent": {
+          "urgency": "high",
+          "late_risk": "high",
+          "importance": "high",
+          "value": "high"
+        },
+        "strength": 0.7893972545862199,
+        "consequent": 100
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.95,
+          "historical_speed_kph": 22,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 25,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.9985666871070862,
+          "threshold": 0.35,
+          "late_risk_flag": true
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.95,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.29833350826514243,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 50000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "urgent"
+        },
+        "output": {
+          "probability": 0.11638384055568686,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "11",
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  },
+  "12": {
+    "rejected": "Invalid traffic_index; expected 0 to 1"
+  },
+  "13": {
+    "score": 20.048683224245906,
+    "priority": "LOW",
+    "status": "REVIEW",
+    "holds": [],
+    "advice": [],
+    "fuzzy_inputs": {
+      "urgency": 0.25,
+      "late_risk": 0.00995610747486353,
+      "importance": 0.5,
+      "value": 0.1
+    },
+    "memberships": {
+      "urgency": {
+        "low": 0.5,
+        "medium": 0.5,
+        "high": 0
+      },
+      "late_risk": {
+        "low": 0.9800877850502729,
+        "medium": 0.01991221494972706,
+        "high": 0
+      },
+      "importance": {
+        "low": 0,
+        "medium": 1.0,
+        "high": 0
+      },
+      "value": {
+        "low": 0.8,
+        "medium": 0.19999999999999996,
+        "high": 0
+      }
+    },
+    "active_rules": [
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 7.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 12.5
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 22.499999999999996
+      },
+      {
+        "antecedent": {
+          "urgency": "low",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 27.500000000000004
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.3920351140201092,
+        "consequent": 30.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "low",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.09800877850502727,
+        "consequent": 35.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "low"
+        },
+        "strength": 0.007964885979890824,
+        "consequent": 45.0
+      },
+      {
+        "antecedent": {
+          "urgency": "medium",
+          "late_risk": "medium",
+          "importance": "medium",
+          "value": "medium"
+        },
+        "strength": 0.0019912214949727052,
+        "consequent": 50.0
+      }
+    ],
+    "model_evidence": {
+      "ML02": {
+        "purpose": "Late-delivery risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "departure_hour": 9,
+          "load_fraction": 0.6,
+          "available_minutes": 180,
+          "stops_before": 1,
+          "loading_delay_minutes": 15,
+          "vehicle_type": "truck",
+          "weather": "clear",
+          "road_type": "urban"
+        },
+        "output": {
+          "probability": 0.00995610747486353,
+          "threshold": 0.35,
+          "late_risk_flag": false
+        }
+      },
+      "ML09": {
+        "purpose": "First-attempt failure risk",
+        "features": {
+          "distance_km": 60,
+          "traffic_index": 0.3,
+          "departure_hour": 9,
+          "weather": "clear",
+          "road_type": "urban",
+          "vehicle_type": "truck",
+          "prior_failed_fraction": 0.1,
+          "address_quality": 0.95,
+          "appointment_confirmed": 1,
+          "delivery_channel": "residential",
+          "parcel_weight_kg": 5
+        },
+        "output": {
+          "probability": 0.22469638271017042,
+          "threshold": 0.29999999999999993,
+          "risk_flag": false
+        }
+      },
+      "ML14": {
+        "purpose": "Cancellation risk",
+        "features": {
+          "order_value_inr": 5000,
+          "promised_wait_hours": 24,
+          "prior_cancel_fraction": 0.1,
+          "stock_availability": 1,
+          "distance_km": 60,
+          "order_hour": 8,
+          "customer_tenure_days": 365,
+          "payment_confirmed": 1,
+          "channel": "app",
+          "payment_method": "prepaid",
+          "priority": "standard"
+        },
+        "output": {
+          "probability": 0.04323470207378539,
+          "threshold": 0.19999999999999998,
+          "risk_flag": false
+        }
+      },
+      "ML08": {
+        "purpose": "Customer segment (context only)",
+        "features": {
+          "orders_90d": 20,
+          "recency_days": 5,
+          "mean_order_value_inr": 5000,
+          "mean_weight_kg": 5,
+          "urgent_fraction": 0.2,
+          "return_fraction": 0.05
+        },
+        "output": {
+          "cluster": 1,
+          "note": "Cluster identifiers are not ordered scores"
+        }
+      }
+    },
+    "case": "13",
+    "ranking": [
+      {
+        "shipment": "S05",
+        "score": 95.2695006132126,
+        "priority": "CRITICAL",
+        "status": "REVIEW",
+        "holds": []
+      },
+      {
+        "shipment": "S02",
+        "score": 82.25298444430032,
+        "priority": "CRITICAL",
+        "status": "REVIEW",
+        "holds": []
+      },
+      {
+        "shipment": "S03",
+        "score": 78.72589445114136,
+        "priority": "CRITICAL",
+        "status": "REVIEW",
+        "holds": []
+      },
+      {
+        "shipment": "S01",
+        "score": 20.048683224245906,
+        "priority": "LOW",
+        "status": "REVIEW",
+        "holds": []
+      },
+      {
+        "shipment": "S04",
+        "score": 20.048683224245906,
+        "priority": "LOW",
+        "status": "HOLD",
+        "holds": [
+          "Confirm stock availability"
+        ]
+      }
+    ],
+    "limitations": "Generated independent datasets; not calibrated joint probabilities. Only ML02 directly feeds fuzzy score. ML09 and ML14 trigger mitigation advice; ML08 is context only, not an ordinal importance score. Illustrative policy and weights; no dispatch execution. Stock and payment holds override ranking eligibility."
+  }
+}

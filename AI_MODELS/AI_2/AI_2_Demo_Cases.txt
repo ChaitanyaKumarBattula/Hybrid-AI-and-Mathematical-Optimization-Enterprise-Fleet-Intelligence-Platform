@@ -1,0 +1,69 @@
+FLEET INTELLIGENCE — AI_2 DEMONSTRATION CATALOGUE
+Artificial Intelligence > Fleet Operational Decisions > AI_2 Hybrid. Select a case, retain presets, Execute Hybrid AI.
+Case 12 is intentionally invalid; browser validation may prevent submission. Correct it by reloading a valid case.
+Programmatically generated observations; no real vehicle safety assessment.
+
+01 — Routine inspection
+Normal observations; baseline for comparisons.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: GREEN; rules: 
+
+02 — High utilisation
+High weekly mileage and heavy load.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 1900, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.95, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: BLUE; rules: R08
+
+03 — Aging fleet
+Older vehicle and high mileage.
+Inputs: {"age_years": 11, "odometer_km": 340000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: BLUE; rules: R08
+
+04 — Service overdue
+Policy service interval exceeded.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 100, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R04
+
+05 — Thermal warning
+Elevated temperature and warning light.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 105, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 1, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R03, R07, R10
+
+06 — Vibration warning
+High vibration and fault history.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 5.4, "battery_voltage": 12.7, "fault_count": 6, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R10
+
+07 — Battery concern
+Low resting battery voltage.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 11.4, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R10
+
+08 — Fuel anomaly
+Abnormally high last-trip fuel use.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 65, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: BLUE; rules: R08
+
+09 — Multiple deterioration signals
+Age, service, thermal and vibration concerns.
+Inputs: {"age_years": 11, "odometer_km": 340000, "days_since_service": 110, "engine_temp_c": 105, "vibration_mm_s": 5.4, "battery_voltage": 11.4, "fault_count": 6, "weekly_km": 1900, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R04, R05, R07, R08, R10
+
+10 — Reported power loss
+Explicit observed operational stop signal.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 1, "inspection_hold": 0}
+Observed: RED; rules: R02
+
+11 — Inspection hold
+Human inspection hold overrides predictions.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 1}
+Observed: RED; rules: R01
+
+13 — Extreme fuel reading
+Policy review even when LOF does not flag the reading.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 12.7, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 105, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: AMBER; rules: R11
+
+12 — Invalid sensor reading
+Out-of-domain voltage must be rejected.
+Inputs: {"age_years": 4, "odometer_km": 95000, "days_since_service": 20, "engine_temp_c": 88, "vibration_mm_s": 1.5, "battery_voltage": 0, "fault_count": 0, "weekly_km": 600, "vehicle_type": "truck", "brake_events_per_100km": 3, "idle_fraction": 0.15, "rpm_variation": 100, "fuel_rate_lph": 8, "fuel_per_100km": 28, "distance_km": 80, "traffic_index": 0.3, "historical_speed_kph": 55, "load_fraction": 0.6, "gradient_pct": 1, "warning_light": 0, "power_loss": 0, "inspection_hold": 0}
+Observed: REJECTED; Invalid battery_voltage; outside shared model range

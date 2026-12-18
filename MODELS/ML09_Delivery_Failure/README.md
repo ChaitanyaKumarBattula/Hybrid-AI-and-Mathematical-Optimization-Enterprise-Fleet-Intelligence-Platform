@@ -1,0 +1,3 @@
+# First-attempt delivery failure prediction — CatBoost
+By CHAITANYA KUMAR BATTULA — AI-assisted engineering.
+Use the shared root environment. From this directory run `../../.venv/Scripts/python.exe engine.py train --source local` (Windows CMD uses backslashes), or root options 38–41. The included data is sufficient for training; regeneration uses ML02 records. Supplied and local models are separate. `predict(model, dataframe)` applies the feature adapter; `load_model('supplied')` returns model and threshold metadata. The notebook contains executed results and native SHAP diagnostics. Generated operational records are not commercial evidence. The threshold is selected on validation F1; high false alert burden limits deployment readiness.

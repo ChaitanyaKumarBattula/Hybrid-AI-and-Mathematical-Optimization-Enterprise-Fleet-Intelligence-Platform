@@ -1,0 +1,6008 @@
+[
+  {
+    "case": "01",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "GREEN",
+    "recommendation": "No policy alert; routine review",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Routine inspection"
+  },
+  {
+    "case": "02",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 1900,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.95,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "BLUE",
+    "recommendation": "Monitor advisory signals",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 1900,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.007771797301103938,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 1900
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9980143047004688
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9903744397206665
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9833391546632347
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9748515359857693
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9685733917026068
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9551042227436569
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9491290583085977
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9434979428267942
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9379457642253938
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.924171143189222
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9074361531270135
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.8902190647930973
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.8781781669072656
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8713014519434205
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.8576544891602021
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8492711458669094
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8261686457560566
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.813118289854879
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.804406039627784
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.7951754260687217
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.7845734097629765
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.7809365751608657
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.7737242448232292
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.767398066436949
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.7580577925000341
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.7482015655573736
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7384406791560919
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7253646308037118
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7222133584796562
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7135702290571055
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.6985129577064169
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.6724228668246607
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.6664045265034947
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.6436818443205216
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.6241297756223533
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6114628101043625
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6022340850598078
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.599037309889238
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.5698574924959189
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.5594355360482826
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.552256341047248
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.5493530101381421
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.5457918303933051
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.5388185245081273
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5330514063757283
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5291940391038855
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5185079258846661
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.4922963807130127
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.4767851882362944
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.47314838571778545
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.4658453279904595
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.46146333715010296
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.4503975229528936
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.44068207362146206
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.44068207362146206
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.4322442741933796
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.430083844942133
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.42617130297764355
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.4192466932858021
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.41480500820128463
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.4007918587936999
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.3769847002650031
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.3769847002650031
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.34388715081792526
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.34388715081792526
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.34388715081792526
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.34388715081792526
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3149272656948891
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3149272656948891
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.2954332903098554
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.2954332903098554
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.2954332903098554
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.2954332903098554
+            }
+          ],
+          "median_survival_days": 240,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.95,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.1752346852051725,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": true
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "High utilisation"
+  },
+  {
+    "case": "03",
+    "inputs": {
+      "age_years": 11,
+      "odometer_km": 340000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "BLUE",
+    "recommendation": "Monitor advisory signals",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.01783556825154049,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9958414134173067
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9918270088136816
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9795343281933375
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.957942611336761
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9512707721986242
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9341241103022463
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9213456879570231
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9075518891626321
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.8925725752743311
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.864702632660716
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.8354318059162428
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.8147726326338655
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.7926314402787861
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.7573203902701771
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.7406871754072931
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.7137403200542304
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.6917520198634115
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.6683244371276066
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.6464224095682216
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.6198744461207194
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.5693794287724869
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.5432296239608856
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.5257334988917198
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.5062082868280305
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.4994792299298744
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.4843272541939098
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.4658781870677107
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.4420424796350364
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.40325237896575145
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.40079157437521307
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.38647018063297284
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.37861230630684223
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.362521956281181
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.3208529405818961
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.3150544084941964
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.3005296277773446
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.2826395411693689
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.2751871902253863
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.2660444524097759
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.2660444524097759
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.2573437965678137
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.24350756395051643
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.2431922166138877
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.2400677388854766
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.23938636544648553
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.23835434434717104
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.22735092921582636
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.20923147092297575
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.20923147092297575
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.20738046594016843
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.20738046594016843
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.17687973815677283
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.15881463387449313
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.1579542904146905
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.1579542904146905
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.15220676501975394
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.15220676501975394
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.15154603726681756
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.15024755301604933
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.13278768826222406
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.13278768826222406
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.12153052019538275
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.12153052019538275
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.0811082821470616
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.07533724103253613
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.07533724103253613
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.07533724103253613
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.07533724103253613
+            }
+          ],
+          "median_survival_days": 125,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 11,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.1444104444318208,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": true
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Aging fleet"
+  },
+  {
+    "case": "04",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 100,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 100,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.015542236005724915,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 100,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 1,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9042419828258771,
+            "engine": 0.038251909928013965,
+            "battery": 0.036036235786173466,
+            "cooling": 0.021469871459935435
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Service overdue"
+  },
+  {
+    "case": "05",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 105,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 1,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.0221033698167504,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 105,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4711326686572872,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": true
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9979472374075345
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.992787233845731
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9862168984007064
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9769082348830961
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9642531630597327
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9598100853387169
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9529752005996409
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9398703474468878
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9329648926776081
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9255317504226247
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9088413355228857
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.885563477805007
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.8725492674866439
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8676828362507161
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.8476747104680397
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8360563077340087
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8149911435317265
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.7931893471614745
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.7807258855858591
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.7539650341790461
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.7409888462421123
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.7302684035328678
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.7153974533302181
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.6945151456621818
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.6832311124802248
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.6698449257799863
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.6617717598663931
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.6528825951847231
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.644531861996574
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.6384237200789389
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.6186350698372625
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.5936704568010086
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.586340457526102
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.5715741516415843
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.5509753438642754
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.52747035545683
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.522460168503524
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.5146187502570571
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.5032359553038979
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.4725594452289785
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.4668762506717179
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.464272304862878
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.4484156747149848
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.43145555097580374
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.40817272337747307
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.40817272337747307
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.38918270384135584
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.3774826003434732
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.34856477344116105
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.34426803062609207
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.3429639096826494
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.330166064262247
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.3147257873399562
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.30925802053373275
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.30925802053373275
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.30824305135338476
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.3001888959577425
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.2983795779422565
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.2933441064030681
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.29107515342802415
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.29107515342802415
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.28083844868340674
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.27060438187078034
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.24323278979257826
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.24228430481680951
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.24133581984104077
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.24133581984104077
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.24133581984104077
+            }
+          ],
+          "median_survival_days": 200,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 1,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 1,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.464803170750513,
+            "engine": 0.0925735729873718,
+            "battery": 0.01206645907034441,
+            "cooling": 0.4305567971917707
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Thermal warning"
+  },
+  {
+    "case": "06",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 5.4,
+      "battery_voltage": 12.7,
+      "fault_count": 6,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 12.7,
+          "fault_count": 6,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.23106312998358453,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4239084767031945,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9932292268814465
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9857898083898178
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9799585528023655
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9703259446882276
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9467979287507275
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9397368229007833
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9346532845051789
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9242929448540361
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9211723517029102
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9040072444746209
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.8838254836511781
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.8679956477402473
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.8447535510931062
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8328330662966882
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.823182935111844
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8079776899797566
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.7808789522567744
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.7702534368476767
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.7498465996251032
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.7426689619515581
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.7346352169234884
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.7269684767769476
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.7026384048104727
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.6923794408819638
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.6807743546937187
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.6669834216739866
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.6528448461211708
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.6417924058848749
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.6301943891538121
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.6198087022565285
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.6117480686822584
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.5715778812733053
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.567999808085625
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.5575621962256937
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.5452959936000533
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.5359806830136121
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.5284876203691675
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.5265368987341471
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.5167900284570685
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.5073040801459704
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.49685850421053096
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.4955440500872464
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.49406563603534487
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.48074166367086657
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.4517311919271236
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.4457554317938763
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.44459912716743316
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.4198919924214101
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.4131520675374088
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.4057166616387482
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.4038468757932961
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.4013260594754356
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.3992547048974955
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.39116130774998353
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.3897293342678385
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.3812885239660501
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.37912809471480347
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.3547878412689991
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.35257738873728695
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.35257738873728695
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.35257738873728695
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.320677709319914
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.320677709319914
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.3009913085962492
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.29961857596824854
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.29961857596824854
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.29961857596824854
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.2812623296631962
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.2812623296631962
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.2812623296631962
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.2812623296631962
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.2812623296631962
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.2812623296631962
+            }
+          ],
+          "median_survival_days": 205,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 1,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.651581313017264,
+            "engine": 0.304439426342922,
+            "battery": 0.01863270411203891,
+            "cooling": 0.025346556527775194
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Vibration warning"
+  },
+  {
+    "case": "07",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 11.4,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 11.4,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.02450592053265362,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 11.4,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4528202233743664,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 11.4,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9990629797543656
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9928661645277982
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9868607924599719
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9782775727800727
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9664889891580245
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9537002686725984
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9484180631779583
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9444048209995759
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9370354386389494
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9265254735412308
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9131494415848943
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.8996728570378938
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.8824943443409561
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8757761915620842
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.8700494425547588
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8638038459357119
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8480082084317506
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8388091916494337
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8234114176526259
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.8141001728588954
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8062604914182828
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.7990868245895751
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.7844556158376005
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.7778912270467274
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.7708773689579732
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.7612451650802687
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7527362704393964
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7439600201054762
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7340319901301057
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7227134353602512
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7044857736457565
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.6841705587847097
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.6742917137580479
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.6617301097150391
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.6408693858986942
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6192318436577046
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6167294334095276
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.6128234977315453
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.5976905277961703
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.5801334012535673
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.5744264895241286
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.569954854653257
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.5686519825254822
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.5601921130563247
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5568073893557752
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5559408778076327
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.549420718369101
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5396264033370722
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5263667093536751
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5133084267626385
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.5124355021625046
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5091464645140643
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.49243275507156287
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.47603415916326
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.47603415916326
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.47443551300057574
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.4735324885453766
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.46888605898649827
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.45975099676294473
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.4545278929484507
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.4407674289514106
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.4115800498313962
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.4115800498313962
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.3871957803286466
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.38582304770064596
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.38582304770064596
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.38582304770064596
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3684155500184017
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3684155500184017
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.36256419875518336
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.36256419875518336
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.36256419875518336
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.36256419875518336
+            }
+          ],
+          "median_survival_days": 265,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 1,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.5140417404804387,
+            "engine": 0.013108810727386967,
+            "battery": 0.46385200434016627,
+            "cooling": 0.008997444452008075
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Battery concern"
+  },
+  {
+    "case": "08",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 65,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "BLUE",
+    "recommendation": "Monitor advisory signals",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 65,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.3122562812425616,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": true
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Fuel anomaly"
+  },
+  {
+    "case": "09",
+    "inputs": {
+      "age_years": 11,
+      "odometer_km": 340000,
+      "days_since_service": 110,
+      "engine_temp_c": 105,
+      "vibration_mm_s": 5.4,
+      "battery_voltage": 11.4,
+      "fault_count": 6,
+      "weekly_km": 1900,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": true,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 110,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "fault_count": 6,
+          "weekly_km": 1900,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.9958626481646724,
+          "threshold": 0.3749999999999999,
+          "risk_flag": true
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.5131694470109468,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": true
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 11,
+          "odometer_km": 340000,
+          "days_since_service": 110,
+          "engine_temp_c": 105,
+          "vibration_mm_s": 5.4,
+          "battery_voltage": 11.4,
+          "weekly_km": 1900
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9775551044739084
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9262973241237583
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.8633598638197025
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.8219695415895698
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.7418590808760964
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.6628890838135314
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.6003531752349255
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.5319836966014572
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.45964790631635893
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.4202024114215523
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.36417328977514934
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.34057868012631287
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.2888340829237181
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.2516090247067552
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.225203358678167
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.20343056698936812
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.1897907332192913
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.17601738086866334
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.13886482183235926
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.13245337801563686
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.12311085613341127
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.09346077820110765
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.08876269723174685
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.07810593674248521
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.07620387552822447
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.05788685922943412
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.05273626819962293
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.05080260651160023
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.046630807271553616
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.045279761300479233
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.03668720620500542
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.035138997681920144
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.031795907865671456
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.025825554292834674
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.02366292154093837
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.018990400984522492
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.018990400984522492
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.016841500284532216
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.01655383470223486
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.01655383470223486
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.01655383470223486
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.01655383470223486
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.014615850206110828
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.014615850206110828
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.01425626822823913
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.01425626822823913
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.013054883874429135
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.013054883874429135
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.013054883874429135
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.01207108757813284
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.01207108757813284
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.007910686575626573
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.006831940642011483
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.006831940642011483
+            }
+          ],
+          "median_survival_days": 45,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 11,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.1444104444318208,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": true
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 1,
+          "high_temperature": 1,
+          "high_vibration": 1,
+          "low_voltage": 1,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "engine",
+          "probabilities": {
+            "normal": 0.07776543981983612,
+            "engine": 0.49075317881781455,
+            "battery": 0.12893473856896592,
+            "cooling": 0.3025466427933834
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Multiple deterioration signals"
+  },
+  {
+    "case": "10",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 1,
+      "inspection_hold": 0
+    },
+    "decision": "RED",
+    "recommendation": "Withhold in simulation; human review required",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": true,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 1
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9053468459079983,
+            "engine": 0.058913027345770135,
+            "battery": 0.013837028728974589,
+            "cooling": 0.021903098017256983
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Reported power loss"
+  },
+  {
+    "case": "11",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 1
+    },
+    "decision": "RED",
+    "recommendation": "Withhold in simulation; human review required",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": true,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 28,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.048841905944523,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Inspection hold"
+  },
+  {
+    "case": "13",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 12.7,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 105,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "AMBER",
+    "recommendation": "Maintenance inspection requested",
+    "rules": [
+      {
+        "id": "R01",
+        "level": "RED",
+        "triggered": false,
+        "description": "Human inspection hold is active"
+      },
+      {
+        "id": "R02",
+        "level": "RED",
+        "triggered": false,
+        "description": "Reported power loss"
+      },
+      {
+        "id": "R03",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Reported warning light"
+      },
+      {
+        "id": "R04",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative service interval reached"
+      },
+      {
+        "id": "R05",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML05 exceeds its saved validation threshold"
+      },
+      {
+        "id": "R06",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "ML10 median survival at most 30 days"
+      },
+      {
+        "id": "R07",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML06 experimental telemetry anomaly"
+      },
+      {
+        "id": "R08",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML16 advisory fuel anomaly"
+      },
+      {
+        "id": "R09",
+        "level": "BLUE",
+        "triggered": false,
+        "description": "ML20 advisory fault posterior above policy cutoff"
+      },
+      {
+        "id": "R10",
+        "level": "AMBER",
+        "triggered": false,
+        "description": "Illustrative sensor review threshold reached"
+      },
+      {
+        "id": "R11",
+        "level": "AMBER",
+        "triggered": true,
+        "description": "Illustrative extreme fuel reading review, independent of LOF"
+      }
+    ],
+    "policy": {
+      "service_interval_days": 90,
+      "thermal_indicator_c": 100,
+      "vibration_indicator_mm_s": 4.5,
+      "low_voltage_indicator_v": 11.8,
+      "short_survival_days": 30,
+      "fault_posterior_review": 0.6,
+      "fuel_review_l_per_100km": 80
+    },
+    "model_evidence": {
+      "ML05": {
+        "purpose": "7-day breakdown probability",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "fault_count": 0,
+          "weekly_km": 600,
+          "vehicle_type": "truck"
+        },
+        "output": {
+          "probability": 0.004487821293023102,
+          "threshold": 0.3749999999999999,
+          "risk_flag": false
+        }
+      },
+      "ML06": {
+        "purpose": "Telemetry anomaly (experimental)",
+        "features": {
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "brake_events_per_100km": 3,
+          "idle_fraction": 0.15,
+          "rpm_variation": 100,
+          "fuel_rate_lph": 8
+        },
+        "output": {
+          "anomaly_score": 0.4066299522860149,
+          "threshold": 0.45912949448816914,
+          "anomaly_flag": false
+        }
+      },
+      "ML10": {
+        "purpose": "Survival estimate",
+        "features": {
+          "age_years": 4,
+          "odometer_km": 95000,
+          "days_since_service": 20,
+          "engine_temp_c": 88,
+          "vibration_mm_s": 1.5,
+          "battery_voltage": 12.7,
+          "weekly_km": 600
+        },
+        "output": {
+          "survival_curve": [
+            {
+              "day": 0,
+              "survival_probability": 1.0
+            },
+            {
+              "day": 5,
+              "survival_probability": 0.9987374589210324
+            },
+            {
+              "day": 10,
+              "survival_probability": 0.9921420401057571
+            },
+            {
+              "day": 15,
+              "survival_probability": 0.9854554271431488
+            },
+            {
+              "day": 20,
+              "survival_probability": 0.9811444681616613
+            },
+            {
+              "day": 25,
+              "survival_probability": 0.9753263915369003
+            },
+            {
+              "day": 30,
+              "survival_probability": 0.9683588793125263
+            },
+            {
+              "day": 35,
+              "survival_probability": 0.9641303711844684
+            },
+            {
+              "day": 40,
+              "survival_probability": 0.9600270697122596
+            },
+            {
+              "day": 45,
+              "survival_probability": 0.9550395660702172
+            },
+            {
+              "day": 50,
+              "survival_probability": 0.9456030261368765
+            },
+            {
+              "day": 55,
+              "survival_probability": 0.9307326922343363
+            },
+            {
+              "day": 60,
+              "survival_probability": 0.9166095987363495
+            },
+            {
+              "day": 65,
+              "survival_probability": 0.9020117080284188
+            },
+            {
+              "day": 70,
+              "survival_probability": 0.8981061757495646
+            },
+            {
+              "day": 75,
+              "survival_probability": 0.889467772647727
+            },
+            {
+              "day": 80,
+              "survival_probability": 0.8842454213759892
+            },
+            {
+              "day": 85,
+              "survival_probability": 0.8655823124153228
+            },
+            {
+              "day": 90,
+              "survival_probability": 0.8561162693312651
+            },
+            {
+              "day": 95,
+              "survival_probability": 0.8457955736329158
+            },
+            {
+              "day": 100,
+              "survival_probability": 0.836488016802425
+            },
+            {
+              "day": 105,
+              "survival_probability": 0.8305366591579261
+            },
+            {
+              "day": 110,
+              "survival_probability": 0.8238236779574343
+            },
+            {
+              "day": 115,
+              "survival_probability": 0.8132990940982593
+            },
+            {
+              "day": 120,
+              "survival_probability": 0.8067624839838262
+            },
+            {
+              "day": 125,
+              "survival_probability": 0.8019228993267471
+            },
+            {
+              "day": 130,
+              "survival_probability": 0.793866032853658
+            },
+            {
+              "day": 135,
+              "survival_probability": 0.7837296554735446
+            },
+            {
+              "day": 140,
+              "survival_probability": 0.7773594957704865
+            },
+            {
+              "day": 145,
+              "survival_probability": 0.7736002315288403
+            },
+            {
+              "day": 150,
+              "survival_probability": 0.7631294017563519
+            },
+            {
+              "day": 155,
+              "survival_probability": 0.7520123597655402
+            },
+            {
+              "day": 160,
+              "survival_probability": 0.7310195193827069
+            },
+            {
+              "day": 165,
+              "survival_probability": 0.7226077346399414
+            },
+            {
+              "day": 170,
+              "survival_probability": 0.70583017063604
+            },
+            {
+              "day": 175,
+              "survival_probability": 0.688701831003172
+            },
+            {
+              "day": 180,
+              "survival_probability": 0.6710703395986344
+            },
+            {
+              "day": 185,
+              "survival_probability": 0.6641886558551815
+            },
+            {
+              "day": 190,
+              "survival_probability": 0.662486660658241
+            },
+            {
+              "day": 195,
+              "survival_probability": 0.6356339831836967
+            },
+            {
+              "day": 200,
+              "survival_probability": 0.6253669077463361
+            },
+            {
+              "day": 205,
+              "survival_probability": 0.6171482325478257
+            },
+            {
+              "day": 210,
+              "survival_probability": 0.6147265525486328
+            },
+            {
+              "day": 215,
+              "survival_probability": 0.6127386381882202
+            },
+            {
+              "day": 220,
+              "survival_probability": 0.6048565441021484
+            },
+            {
+              "day": 225,
+              "survival_probability": 0.5988211786905545
+            },
+            {
+              "day": 230,
+              "survival_probability": 0.5982992991563257
+            },
+            {
+              "day": 235,
+              "survival_probability": 0.5915653744198747
+            },
+            {
+              "day": 240,
+              "survival_probability": 0.5785370458514055
+            },
+            {
+              "day": 245,
+              "survival_probability": 0.5645424710253103
+            },
+            {
+              "day": 250,
+              "survival_probability": 0.5521377532577296
+            },
+            {
+              "day": 255,
+              "survival_probability": 0.549797448581761
+            },
+            {
+              "day": 260,
+              "survival_probability": 0.5490314758830852
+            },
+            {
+              "day": 265,
+              "survival_probability": 0.5385531249796934
+            },
+            {
+              "day": 270,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 275,
+              "survival_probability": 0.5235521280472267
+            },
+            {
+              "day": 280,
+              "survival_probability": 0.5175880825334581
+            },
+            {
+              "day": 285,
+              "survival_probability": 0.5154276532822116
+            },
+            {
+              "day": 290,
+              "survival_probability": 0.5074809614294132
+            },
+            {
+              "day": 295,
+              "survival_probability": 0.49834589920585953
+            },
+            {
+              "day": 300,
+              "survival_probability": 0.49390421412134206
+            },
+            {
+              "day": 305,
+              "survival_probability": 0.48797643760533016
+            },
+            {
+              "day": 310,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 315,
+              "survival_probability": 0.45249681447269857
+            },
+            {
+              "day": 320,
+              "survival_probability": 0.4321421668880436
+            },
+            {
+              "day": 325,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 330,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 335,
+              "survival_probability": 0.43076943426004294
+            },
+            {
+              "day": 340,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 345,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 350,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 355,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 360,
+              "survival_probability": 0.3889840671180007
+            },
+            {
+              "day": 365,
+              "survival_probability": 0.3889840671180007
+            }
+          ],
+          "median_survival_days": 295,
+          "note": "Null median means not reached within model horizon"
+        }
+      },
+      "ML16": {
+        "purpose": "Trip fuel anomaly (advisory)",
+        "features": {
+          "fuel_per_100km": 105,
+          "distance_km": 80,
+          "traffic_index": 0.3,
+          "historical_speed_kph": 55,
+          "load_fraction": 0.6,
+          "vehicle_age_years": 4,
+          "gradient_pct": 1,
+          "truck": 1
+        },
+        "output": {
+          "anomaly_score": 1.1242919118989418,
+          "threshold": 1.1393212919954379,
+          "anomaly_flag": false
+        }
+      },
+      "ML20": {
+        "purpose": "Fault posterior (advisory)",
+        "features": {
+          "overdue_service": 0,
+          "high_temperature": 0,
+          "high_vibration": 0,
+          "low_voltage": 0,
+          "warning_light": 0,
+          "power_loss": 0
+        },
+        "output": {
+          "most_likely_fault": "normal",
+          "probabilities": {
+            "normal": 0.9583749237592016,
+            "engine": 0.015373729148128096,
+            "battery": 0.014995710962880326,
+            "cooling": 0.011255636129789937
+          }
+        }
+      }
+    },
+    "limitations": "Generated independent model datasets; shared snapshot is a designed compatibility fixture, not linked fleet records. Survival median is not guaranteed remaining life. Thresholds are illustrative, not manufacturer limits. Advisory models never independently authorise or prohibit real dispatch. No real safety certification or maintenance action.",
+    "title": "Extreme fuel reading"
+  },
+  {
+    "case": "12",
+    "title": "Invalid sensor reading",
+    "inputs": {
+      "age_years": 4,
+      "odometer_km": 95000,
+      "days_since_service": 20,
+      "engine_temp_c": 88,
+      "vibration_mm_s": 1.5,
+      "battery_voltage": 0,
+      "fault_count": 0,
+      "weekly_km": 600,
+      "vehicle_type": "truck",
+      "brake_events_per_100km": 3,
+      "idle_fraction": 0.15,
+      "rpm_variation": 100,
+      "fuel_rate_lph": 8,
+      "fuel_per_100km": 28,
+      "distance_km": 80,
+      "traffic_index": 0.3,
+      "historical_speed_kph": 55,
+      "load_fraction": 0.6,
+      "gradient_pct": 1,
+      "warning_light": 0,
+      "power_loss": 0,
+      "inspection_hold": 0
+    },
+    "decision": "REJECTED",
+    "error": "Invalid battery_voltage; outside shared model range"
+  }
+]

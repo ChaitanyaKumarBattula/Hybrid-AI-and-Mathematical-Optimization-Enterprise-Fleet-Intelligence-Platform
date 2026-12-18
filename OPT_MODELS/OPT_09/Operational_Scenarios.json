@@ -1,0 +1,1418 @@
+{
+  "01": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "02": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 180,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "03": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.95,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.95,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.95,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.95,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "04": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": false
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": false
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": false
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "05": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": 225,
+    "carbon_limit": null
+  },
+  "06": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": 65
+  },
+  "07": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": 1,
+    "carbon_limit": null
+  },
+  "08": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "09": {
+    "shipments": [],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "10": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": false
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": false
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": false
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "11": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 0,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "12": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "13": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": -1,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "14": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 0,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 0,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 0,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 0,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  },
+  "15": {
+    "shipments": [
+      {
+        "id": "J1",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 30,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 18,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 25,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J2",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 36.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 21.599999999999998,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 30.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J3",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 24.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 14.4,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 20.0,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "J4",
+        "options": [
+          {
+            "id": "economy",
+            "distance": 33.0,
+            "traffic": 0.75,
+            "vehicle_type": "light_truck",
+            "fee": 60,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "express",
+            "distance": 19.8,
+            "traffic": 0.05,
+            "vehicle_type": "light_truck",
+            "fee": 950,
+            "emission_factor": 2.68,
+            "available": true
+          },
+          {
+            "id": "low_carbon",
+            "distance": 27.500000000000004,
+            "traffic": 0.85,
+            "vehicle_type": "truck",
+            "fee": 350,
+            "emission_factor": 1.4,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "fuel_price": 90,
+    "time_limit": null,
+    "carbon_limit": null
+  }
+}

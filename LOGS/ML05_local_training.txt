@@ -1,0 +1,75 @@
+{
+  "model": "Logistic Regression",
+  "source": "local",
+  "selected_C": 0.1,
+  "validation_brier": 0.1182982486605094,
+  "threshold": 0.3749999999999999,
+  "test": {
+    "accuracy": 0.82575,
+    "precision": 0.6759259259259259,
+    "recall": 0.6323387872954764,
+    "f1": 0.6534062655395325,
+    "roc_auc": 0.8671855065482325,
+    "average_precision": 0.716105458188745,
+    "brier": 0.12276572858635439,
+    "confusion_matrix": [
+      [
+        2646,
+        315
+      ],
+      [
+        382,
+        657
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.74025,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "average_precision": 0.25975,
+    "brier": 0.19462042367346943,
+    "confusion_matrix": [
+      [
+        2961,
+        0
+      ],
+      [
+        1039,
+        0
+      ]
+    ]
+  },
+  "records": [
+    17500,
+    3500,
+    4000
+  ],
+  "prevalence": {
+    "train": 0.21137142857142857,
+    "validation": 0.232,
+    "test": 0.25975
+  },
+  "seconds": 0.7105229369999506,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "workers_limit": 2,
+  "artifact_sha256": "4dad210b34bf1e4e642f6d5b293d96511ac76fef9ef18c73547c5d23fef49f0b",
+  "dataset_manifest_sha256": "961167bb58f9c2886b0b7683643d1230e01236fdbc5001acaa74e034feccc787",
+  "artifact_bytes": 2216,
+  "features": [
+    "age_years",
+    "odometer_km",
+    "days_since_service",
+    "engine_temp_c",
+    "vibration_mm_s",
+    "battery_voltage",
+    "fault_count",
+    "weekly_km",
+    "vehicle_type"
+  ],
+  "target": "breakdown_next_7d",
+  "provenance": "Generated operational data; no commercial validation."
+}

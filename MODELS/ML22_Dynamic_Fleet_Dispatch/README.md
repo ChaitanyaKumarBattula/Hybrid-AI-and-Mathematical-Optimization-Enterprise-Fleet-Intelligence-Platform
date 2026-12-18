@@ -1,0 +1,2 @@
+# ML22 — Dynamic Fleet Dispatch
+Tabular Q-learning; 78 states, 4 actions, 24 shifts. Programmatically generated environment, independent validation/test/stress scenarios. See executed notebook and RESULTS. Run root menu 90–93. Rewards are illustrative utility points, not commercial savings. Model remains experimental; stress baseline is stronger. No GPU or paid service. Local training writes SAVED_MODELS/ML22/local, not supplied.

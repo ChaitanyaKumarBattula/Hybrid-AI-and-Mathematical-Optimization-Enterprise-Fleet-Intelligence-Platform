@@ -1,0 +1,32 @@
+{
+  "model": "KMeans",
+  "features": [
+    "orders_90d",
+    "recency_days",
+    "mean_order_value_inr",
+    "mean_weight_kg",
+    "urgent_fraction",
+    "return_fraction"
+  ],
+  "k": 4,
+  "test": {
+    "silhouette": 0.35579707535238264,
+    "davies_bouldin": 1.1009353260264956,
+    "calinski_harabasz": 1153.9824735483028,
+    "reference_ari": 0.6312841341488006,
+    "min_cluster_fraction": 0.10844444444444444,
+    "mean_squared_distance": 2.377522594938011
+  },
+  "baseline_unscaled": {
+    "silhouette_common_space": 0.30460342901503695,
+    "reference_ari": 0.8794704316118006
+  },
+  "validation_selection": "maximum validation silhouette subject to >=5% smallest cluster; reference labels not used",
+  "runtime_seconds": 2.235584775999996,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "model_sha256": "7c2e529bedb4f562f148a0b666b5af2065c3b7a9d88d4f0bff45677cd4899882",
+  "dataset_manifest_sha256": "4ac4dab7da0dc65ee2a3d938be7d37649250862d47f56f0cb2b6079e56666f98",
+  "seed": 48,
+  "stability_mean_ari": 0.9983302476030069
+}

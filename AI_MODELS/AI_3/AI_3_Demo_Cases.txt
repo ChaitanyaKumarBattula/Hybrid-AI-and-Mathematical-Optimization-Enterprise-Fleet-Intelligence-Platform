@@ -1,0 +1,68 @@
+FLEET INTELLIGENCE — AI_3 DEMONSTRATION CATALOGUE
+Generated operational scenarios; predictions are not field measurements.
+Select Artificial Intelligence > Intelligent Shipment Prioritisation > scenario > Execute Hybrid AI. Reload restores defaults. Case 12 may be blocked by browser validation.
+
+01 — Routine shipment
+Ordinary shipment with ample time.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | REVIEW | Holds: [] | Advice: []
+
+02 — Tight deadline
+Short available time.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 35, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 82.25/100 | CRITICAL | REVIEW | Holds: [] | Advice: []
+
+03 — Congested journey
+Slow road and high traffic.
+Inputs: {"distance_km": 60, "traffic_index": 0.95, "historical_speed_kph": 22, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 70, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 72.88/100 | HIGH | REVIEW | Holds: [] | Advice: []
+
+04 — High-value order
+High declared order value.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 50000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 29.05/100 | LOW | REVIEW | Holds: [] | Advice: []
+
+05 — Contract customer
+Explicit business importance, not cluster number.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 1}
+Observed: 27.55/100 | LOW | REVIEW | Holds: [] | Advice: []
+
+06 — Urgent order
+Urgent service commitment.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 45, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "urgent", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 78.73/100 | CRITICAL | REVIEW | Holds: [] | Advice: []
+
+07 — Address uncertainty
+Poor address and no appointment.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.7, "address_quality": 0.1, "appointment_confirmed": 0, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | REVIEW | Holds: [] | Advice: ['Verify address and appointment before dispatch']
+
+08 — Cancellation exposure
+Long wait and cancellation history.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 110, "prior_cancel_fraction": 0.9, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | REVIEW | Holds: [] | Advice: ['Contact customer about cancellation exposure']
+
+09 — Unavailable stock
+Hold independently of fuzzy score.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 0, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | HOLD | Holds: ['Confirm stock availability'] | Advice: []
+
+10 — Payment pending
+Hold for payment review.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 0, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | HOLD | Holds: ['Review payment status'] | Advice: []
+
+11 — Multiple pressures
+Urgency, congestion and important customer.
+Inputs: {"distance_km": 60, "traffic_index": 0.95, "historical_speed_kph": 22, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 25, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 50000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "urgent", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 1}
+Observed: 95.27/100 | CRITICAL | REVIEW | Holds: [] | Advice: []
+
+12 — Invalid observation
+Reject invalid traffic fraction.
+Inputs: {"distance_km": 60, "traffic_index": 1.5, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: REJECTED: Invalid traffic_index; expected 0 to 1
+
+13 — Competing shipments
+Rank five shipments; blocked shipment remains on hold.
+Inputs: {"distance_km": 60, "traffic_index": 0.3, "historical_speed_kph": 55, "departure_hour": 9, "load_fraction": 0.6, "available_minutes": 180, "stops_before": 1, "loading_delay_minutes": 15, "vehicle_type": "truck", "weather": "clear", "road_type": "urban", "prior_failed_fraction": 0.1, "address_quality": 0.95, "appointment_confirmed": 1, "delivery_channel": "residential", "parcel_weight_kg": 5, "order_value_inr": 5000, "promised_wait_hours": 24, "prior_cancel_fraction": 0.1, "stock_availability": 1, "order_hour": 8, "customer_tenure_days": 365, "payment_confirmed": 1, "channel": "app", "payment_method": "prepaid", "priority": "standard", "orders_90d": 20, "recency_days": 5, "mean_order_value_inr": 5000, "mean_weight_kg": 5, "urgent_fraction": 0.2, "return_fraction": 0.05, "customer_importance": 0.5}
+Observed: 20.05/100 | LOW | REVIEW | Holds: [] | Advice: []

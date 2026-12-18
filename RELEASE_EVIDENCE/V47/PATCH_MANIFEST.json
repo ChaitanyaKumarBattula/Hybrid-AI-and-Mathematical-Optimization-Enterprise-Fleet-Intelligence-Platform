@@ -1,0 +1,42 @@
+{
+  "baseline": "V46 Full Cumulative",
+  "release": "V47 Operational Modules",
+  "files": [
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/main.py",
+      "operation": "replace",
+      "previous_sha256": "e024e1840787a3a466811bf7b82a96c51b2658f8cf541d443b7f42b6484f6379",
+      "sha256": "9db5b35dc6f3c531f581ca2b6b32bfae7aa5bb8104da2922bd7bc49d907533ba"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/operations.py",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "c1e17b27c33f65c8720c91f35af8e6a309b31e8c94a1521592bc5cd5300b8964"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/operations.html",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "5ba9fd8a52e9f38afb9c250c0314a0065377832550081b910ca76de959a3dccd"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/static/operations.js",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "d23ce37fd316a39f54c69ab87658b083c5baf33732113aef74d7c8c022048699"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_operations.py",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "d6eab0404641e2fa496c4ab5a29e0e4db8791debadaf30204ac1d5d4d0b9f7c0"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_ai.py",
+      "operation": "replace",
+      "previous_sha256": "4c868831e4b0b687decbb6d62a6672b74a0790cd01d630881b5bf75e00bc49a7",
+      "sha256": "abfef1faebcd063d8a39c7379f3b944ecda7412dacf204636c72f17449a442cb"
+    }
+  ]
+}

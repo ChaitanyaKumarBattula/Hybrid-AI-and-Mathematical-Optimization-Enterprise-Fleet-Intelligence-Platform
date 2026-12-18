@@ -1,0 +1,12 @@
+{
+  "dataset_hash": "7123ebfe1bbf79cda1305cfc25fb27c3c108017fcc64b4841526291c55efb7bd",
+  "artifact_hash": "f2808592bb6f1ed14c407444c22390437d75376ec599474ba61ac2031271c29a",
+  "test": {
+    "mae": 0.518340911519514,
+    "rmse": 0.6555540306859711,
+    "precision_at_2": 0.6557239057239057,
+    "recall_at_2": 0.8961840628507298,
+    "ndcg_at_2": 0.8983289534288222,
+    "ranking_users": 594
+  }
+}

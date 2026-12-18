@@ -1,0 +1,362 @@
+{
+  "01": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "02": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.1
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.4
+      }
+    ]
+  },
+  "03": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.6
+      },
+      {
+        "demand": 12,
+        "probability": 0.3
+      },
+      {
+        "demand": 20,
+        "probability": 0.1
+      }
+    ]
+  },
+  "04": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 900,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "05": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 130,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "06": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 600,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "07": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 0,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "08": {
+    "reserve_limit": 0,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "09": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 0,
+        "probability": 0.25
+      },
+      {
+        "demand": 0,
+        "probability": 0.5
+      },
+      {
+        "demand": 0,
+        "probability": 0.25
+      }
+    ]
+  },
+  "10": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 20,
+        "probability": 1
+      }
+    ]
+  },
+  "11": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": true,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "12": {
+    "reserve_limit": 1,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 1,
+    "shortage_penalty": 500,
+    "hard_service": true,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "13": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.9
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 20,
+        "probability": 0.25
+      }
+    ]
+  },
+  "14": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 12,
+        "probability": 0.25
+      },
+      {
+        "demand": 12,
+        "probability": 0.5
+      },
+      {
+        "demand": 12,
+        "probability": 0.25
+      }
+    ]
+  },
+  "15": {
+    "reserve_limit": 5,
+    "truck_capacity": 4,
+    "reserve_cost": 180,
+    "dispatch_cost": 100,
+    "outsource_cost": 450,
+    "outsource_limit": 4,
+    "shortage_penalty": 500,
+    "hard_service": false,
+    "scenarios": [
+      {
+        "demand": 4,
+        "probability": 0.2
+      },
+      {
+        "demand": 8,
+        "probability": 0.2
+      },
+      {
+        "demand": 12,
+        "probability": 0.2
+      },
+      {
+        "demand": 16,
+        "probability": 0.2
+      },
+      {
+        "demand": 20,
+        "probability": 0.2
+      }
+    ]
+  }
+}

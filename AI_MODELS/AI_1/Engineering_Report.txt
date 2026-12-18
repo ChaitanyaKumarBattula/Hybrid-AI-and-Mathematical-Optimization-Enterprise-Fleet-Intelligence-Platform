@@ -1,0 +1,25 @@
+FLEET INTELLIGENCE
+Enterprise Logistics Intelligence & Fleet Optimisation Platform
+By CHAITANYA KUMAR BATTULA
+AI_1 — HYBRID INTELLIGENT ROUTE PLANNING
+
+1. Business problem
+Choose a permissible directed route minimising predicted travel time. Reject closed roads and gross vehicle weight violations. Report deadline feasibility, fuel and congestion evidence; do not execute real dispatch.
+
+2. Model orchestration
+ML01 Random Forest: positive predicted minutes per legal road leg; the only search cost.
+ML04 Gradient Boosting: predicted litres per legal leg; sum along chosen route as advisory evidence.
+ML12 SVM: classify congestion from generated upstream occupancy, flow, incidents, weather and speed. Display as advisory; do not equate class with continuous traffic index.
+The three artifacts are checksum verified using the existing model registry and evaluated in batches. No training. Exact feature schemas are checked before inference. All road coordinates and characteristics are programmatically generated, seed 42 for grid traffic. ML01 and ML04 share trip feature definitions; ML12's upstream observations are generated separately from the same traffic scenario.
+
+3. Search theory
+Minimise sum of positive predicted edge times. A* uses f=g+h. h=alpha times Euclidean distance to destination, where alpha is the minimum predicted minutes per kilometre among legal edges. This is admissible and consistent for the frozen graph with geometric edge lengths. Dijkstra uses h=0. An independent SciPy directed sparse graph shortest-path calculation provides an additional oracle. A failed reference check aborts the recommendation.
+
+4. Results
+See Demo_Cases.txt and Demo_Results.json for complete observed values. 11 valid cases matched the independent cost reference; negative-distance input rejected. Normal route A-D-E-F took 32.118 predicted minutes. Peak traffic selected A-B-C-F, 42.579 minutes. Heavy truck excluded the 8-tonne bridge and used A-G-H-F. Large network: 10,000 nodes, 39,600 directed edges, A* expanded 9,986 versus Dijkstra 10,000; no meaningful search speedup is claimed. 1,000-node network: 992 versus 1,000 expansions. These are measured algorithm results, not actual journey times.
+
+5. Reproducibility
+Execute the workbench, select a case, optionally adjust common inputs, click Execute Hybrid AI. Download actual JSON. Engine fixture() reproduces road data. Notebook analyses saved execution evidence. WEB_APP/tests/test_hybrid1.py verifies scenario outcomes. WEB_APP/tests: 87 passed in development environment; one inherited LightGBM warning and XGBoost cleanup warning.
+
+6. Limitations and remaining work
+Trip-trained models are applied to road legs within accepted input bounds, but segment-level transfer and aggregation are not validated on field data. Forecasts are frozen at departure; no time-dependent edge updates. Fuel and congestion evidence do not affect route objective. No live traffic, geographic map, risk certification or actual fleet operation. Only AI_1 is upgraded; other 11 remain preliminary V24 demos. Browser click-through and Windows/Python 3.12 execution remain pending. No new dependencies. Corrected Project_RUN.cmd retained. The original 144-case catalogue is a planning reference; AI_1 uses adapted hybrid fixtures and actual model-predicted costs, not the original fixed minute targets.

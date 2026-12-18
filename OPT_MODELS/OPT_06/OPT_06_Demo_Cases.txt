@@ -1,0 +1,17 @@
+V42_OPT_06 | Generated operational scenarios
+Select case, reload, execute.
+01 Normal distribution: OPTIMAL_REVIEW | cost INR 585.0 | delivered 13
+02 Surplus supply: OPTIMAL_REVIEW | cost INR 585.0 | delivered 13
+03 Insufficient supply: INFEASIBLE | cost INR N/A | delivered 8
+04 Hub lane closed: OPTIMAL_REVIEW | cost INR 722.0 | delivered 13
+05 Customer isolated: INFEASIBLE | cost INR N/A | delivered 7
+06 Bottleneck capacity: OPTIMAL_REVIEW | cost INR 659.0 | delivered 13
+07 Tariff increase: OPTIMAL_REVIEW | cost INR 722.0 | delivered 13
+08 Demand redistribution: OPTIMAL_REVIEW | cost INR 600.0 | delivered 13
+09 Supplier outage: INFEASIBLE | cost INR N/A | delivered 7
+10 Zero demand: OPTIMAL_REVIEW | cost INR 0.0 | delivered 0
+11 Equal tariffs: OPTIMAL_REVIEW | cost INR 390.0 | delivered 13
+12 Residual rerouting: OPTIMAL_REVIEW | cost INR 4.0 | delivered 2
+13 Invalid tariff: REJECTED | cost INR N/A | delivered N/A
+14 ML fuel surcharge: OPTIMAL_REVIEW | cost INR 5115.855849553381 | delivered 13
+15 Higher fuel price: OPTIMAL_REVIEW | cost INR 6626.141132737842 | delivered 13

@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated fictional customer summaries for a 90-day observation window. Four overlapping behavioural profiles, stochastic orders and missing values; no real customer transactions. Independent customer partitions from one distribution, not future-period validation. Not linked to earlier trip IDs.",
+  "seed": 48,
+  "files": {
+    "test.csv": "6b5e7c1044c62e707451afed771f72113e200ca24e4bd2172cd4f0af12ee133a",
+    "operational_records.csv": "6b4d02c3435253403753f4fcadcb6b8af967e31bb8eb5128d43648a7c93e6392",
+    "train.csv": "99da1c268a25cd8424d840ba1932601e274441491941b3134eda9bb3b762c14b",
+    "validation.csv": "10bbc3e7b8f057eec8a7179b0e933abbc50c8ff815f82b92470f5acc5067581b",
+    "DATA_DICTIONARY.csv": "4f32c4ff2c7610fbfde4df676ea24427b2d65c20d030118347407e28bafc9bed"
+  }
+}

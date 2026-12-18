@@ -1,0 +1,2966 @@
+{
+  "01": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3214.162721,
+        "minutes": 235.811841,
+        "carbon": 90.350623,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741476,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3546.605842,
+        "minutes": 185.236252,
+        "carbon": 73.747818,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741476,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3965.156856,
+        "minutes": 138.684641,
+        "carbon": 59.709115,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4389.581377,
+        "minutes": 130.867713,
+        "carbon": 49.962566,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.022365566822415,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4506.688262,
+        "minutes": 103.124275,
+        "carbon": 49.332495,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587434,
+            "fuel": 5.376249732982479,
+            "cost": 1433.862475968423,
+            "carbon": 14.408349284393044
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 27,
+    "reference_count": 5,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741476,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362565,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829568,
+          "fuel": 7.188643631401731,
+          "cost": 1596.977926826156,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093796,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587434,
+          "fuel": 5.376249732982479,
+          "cost": 1433.862475968423,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.022365566822415,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "02": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 5970.313712,
+        "minutes": 138.684641,
+        "carbon": 59.709115,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 2001.695718576547,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 2243.955853652312,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 1724.6621397590438,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 6163.376524,
+        "minutes": 103.124275,
+        "carbon": 49.332495,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 2001.695718576547,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 2243.955853652312,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587434,
+            "fuel": 5.376249732982479,
+            "cost": 1917.724951936846,
+            "carbon": 14.408349284393044
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 27,
+    "reference_count": 2,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741478,
+          "fuel": 11.081076062699852,
+          "cost": 2054.5936912859734,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 2001.695718576547,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 2899.6678365457756,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362568,
+          "fuel": 13.383720064174062,
+          "cost": 2469.069611551331,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829568,
+          "fuel": 7.188643631401731,
+          "cost": 2243.955853652312,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093795,
+          "fuel": 16.73649022905245,
+          "cost": 3362.568241229441,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 1724.6621397590438,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587434,
+          "fuel": 5.376249732982479,
+          "cost": 1917.724951936846,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.022365566822415,
+          "fuel": 10.741728788554711,
+          "cost": 2283.511181939848,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "03": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3239.604572,
+        "minutes": 282.0447,
+        "carbon": 91.108225,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 95.62950374766753,
+            "fuel": 11.173992332370547,
+            "cost": 1065.6593099133493,
+            "carbon": 29.946299450753067
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 107.30093494020592,
+            "fuel": 13.495944304459341,
+            "cost": 1274.6349874013406,
+            "carbon": 36.169130735951036
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 79.11426121477967,
+            "fuel": 9.325669717556632,
+            "cost": 899.3102745800969,
+            "carbon": 24.992794843051776
+          }
+        ]
+      },
+      {
+        "cost": 3629.55555,
+        "minutes": 243.034879,
+        "carbon": 76.217876,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 95.62950374766753,
+            "fuel": 11.173992332370547,
+            "cost": 1065.6593099133493,
+            "carbon": 29.946299450753067
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 68.29111363659379,
+            "fuel": 7.939844058124279,
+            "cost": 1664.5859652311851,
+            "carbon": 21.27878207577307
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 79.11426121477967,
+            "fuel": 9.325669717556632,
+            "cost": 899.3102745800969,
+            "carbon": 24.992794843051776
+          }
+        ]
+      },
+      {
+        "cost": 3704.743284,
+        "minutes": 237.35083,
+        "carbon": 78.4568,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 50.93563340306209,
+            "fuel": 6.453311354112458,
+            "cost": 1530.7980218701211,
+            "carbon": 17.294874429021387
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 107.30093494020592,
+            "fuel": 13.495944304459341,
+            "cost": 1274.6349874013406,
+            "carbon": 36.169130735951036
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 79.11426121477967,
+            "fuel": 9.325669717556632,
+            "cost": 899.3102745800969,
+            "carbon": 24.992794843051776
+          }
+        ]
+      },
+      {
+        "cost": 4055.107238,
+        "minutes": 226.855183,
+        "carbon": 66.389601,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 95.62950374766753,
+            "fuel": 11.173992332370547,
+            "cost": 1065.6593099133493,
+            "carbon": 29.946299450753067
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 68.29111363659379,
+            "fuel": 7.939844058124279,
+            "cost": 1664.5859652311851,
+            "carbon": 21.27878207577307
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 62.93456606530558,
+            "fuel": 10.831799587022243,
+            "cost": 1324.8619628320018,
+            "carbon": 15.16451942183114
+          }
+        ]
+      },
+      {
+        "cost": 4094.694262,
+        "minutes": 198.341008,
+        "carbon": 63.566451,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 50.93563340306209,
+            "fuel": 6.453311354112458,
+            "cost": 1530.7980218701211,
+            "carbon": 17.294874429021387
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 68.29111363659379,
+            "fuel": 7.939844058124279,
+            "cost": 1664.5859652311851,
+            "carbon": 21.27878207577307
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 79.11426121477967,
+            "fuel": 9.325669717556632,
+            "cost": 899.3102745800969,
+            "carbon": 24.992794843051776
+          }
+        ]
+      },
+      {
+        "cost": 4520.24595,
+        "minutes": 182.161313,
+        "carbon": 53.738176,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 50.93563340306209,
+            "fuel": 6.453311354112458,
+            "cost": 1530.7980218701211,
+            "carbon": 17.294874429021387
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 68.29111363659379,
+            "fuel": 7.939844058124279,
+            "cost": 1664.5859652311851,
+            "carbon": 21.27878207577307
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 62.93456606530558,
+            "fuel": 10.831799587022243,
+            "cost": 1324.8619628320018,
+            "carbon": 15.16451942183114
+          }
+        ]
+      },
+      {
+        "cost": 4691.602077,
+        "minutes": 161.370036,
+        "carbon": 54.838817,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 50.93563340306209,
+            "fuel": 6.453311354112458,
+            "cost": 1530.7980218701211,
+            "carbon": 17.294874429021387
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 68.29111363659379,
+            "fuel": 7.939844058124279,
+            "cost": 1664.5859652311851,
+            "carbon": 21.27878207577307
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 42.143288793108404,
+            "fuel": 6.069089887705725,
+            "cost": 1496.2180898935153,
+            "carbon": 16.265160899051345
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 27,
+    "reference_count": 7,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 95.62950374766753,
+          "fuel": 11.173992332370547,
+          "cost": 1065.6593099133493,
+          "carbon": 29.946299450753067
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 50.93563340306209,
+          "fuel": 6.453311354112458,
+          "cost": 1530.7980218701211,
+          "carbon": 17.294874429021387
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 83.79727608174433,
+          "fuel": 14.28359519039989,
+          "cost": 1635.52356713599,
+          "carbon": 19.997033266559843
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 107.30093494020592,
+          "fuel": 13.495944304459341,
+          "cost": 1274.6349874013406,
+          "carbon": 36.169130735951036
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 68.29111363659379,
+          "fuel": 7.939844058124279,
+          "cost": 1664.5859652311851,
+          "carbon": 21.27878207577307
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 95.62950374766753,
+          "fuel": 16.876827884950163,
+          "cost": 1868.9145096455147,
+          "carbon": 23.627559038930226
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 79.11426121477967,
+          "fuel": 9.325669717556632,
+          "cost": 899.3102745800969,
+          "carbon": 24.992794843051776
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 42.143288793108404,
+          "fuel": 6.069089887705725,
+          "cost": 1496.2180898935153,
+          "carbon": 16.265160899051345
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 62.93456606530558,
+          "fuel": 10.831799587022243,
+          "cost": 1324.8619628320018,
+          "carbon": 15.16451942183114
+        }
+      ]
+    ]
+  },
+  "04": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3214.162721,
+        "minutes": 235.811841,
+        "carbon": 90.350623,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3638.587242,
+        "minutes": 227.994912,
+        "carbon": 80.604074,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 3781.699794,
+        "minutes": 224.823521,
+        "carbon": 80.484089,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3805.912036,
+        "minutes": 233.005184,
+        "carbon": 77.91334,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4206.124315,
+        "minutes": 217.006592,
+        "carbon": 70.73754,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4230.336557,
+        "minutes": 225.188256,
+        "carbon": 68.16679,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4373.449109,
+        "minutes": 222.016865,
+        "carbon": 68.046806,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4797.87363,
+        "minutes": 214.199936,
+        "carbon": 58.300256,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      }
+    ],
+    "feasible_count": 8,
+    "epsilon_runs": 8,
+    "reference_count": 8,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741475,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362565,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093796,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682241,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "05": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3546.605842,
+        "minutes": 185.236252,
+        "carbon": 73.747818,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3965.156856,
+        "minutes": 138.684641,
+        "carbon": 59.709115,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4389.581377,
+        "minutes": 130.867713,
+        "carbon": 49.962566,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4506.688262,
+        "minutes": 103.124275,
+        "carbon": 49.332495,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587427,
+            "fuel": 5.376249732982479,
+            "cost": 1433.862475968423,
+            "carbon": 14.408349284393044
+          }
+        ]
+      }
+    ],
+    "feasible_count": 23,
+    "epsilon_runs": 23,
+    "reference_count": 4,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741475,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362568,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829567,
+          "fuel": 7.188643631401731,
+          "cost": 1596.977926826156,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093795,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587427,
+          "fuel": 5.376249732982479,
+          "cost": 1433.862475968423,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682243,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "06": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3965.156856,
+        "minutes": 138.684641,
+        "carbon": 59.709115,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4389.581377,
+        "minutes": 130.867713,
+        "carbon": 49.962566,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4506.688262,
+        "minutes": 103.124275,
+        "carbon": 49.332495,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587427,
+            "fuel": 5.376249732982479,
+            "cost": 1433.862475968423,
+            "carbon": 14.408349284393044
+          }
+        ]
+      }
+    ],
+    "feasible_count": 13,
+    "epsilon_runs": 13,
+    "reference_count": 3,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741478,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362565,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829567,
+          "fuel": 7.188643631401731,
+          "cost": 1596.977926826156,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093795,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587427,
+          "fuel": 5.376249732982479,
+          "cost": 1433.862475968423,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682243,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "07": {
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "frontier": [],
+    "feasible_count": 0,
+    "epsilon_runs": 0
+  },
+  "08": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 1057.296846,
+        "minutes": 80.935629,
+        "carbon": 29.697284,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          }
+        ]
+      },
+      {
+        "cost": 1475.847859,
+        "minutes": 34.384018,
+        "carbon": 15.658581,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          }
+        ]
+      }
+    ],
+    "feasible_count": 3,
+    "epsilon_runs": 3,
+    "reference_count": 2,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741475,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ]
+    ]
+  },
+  "09": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 0,
+        "minutes": 0,
+        "carbon": 0,
+        "allocation": []
+      }
+    ],
+    "feasible_count": 1,
+    "epsilon_runs": 1,
+    "reference_count": 1,
+    "alternatives": []
+  },
+  "10": {
+    "status": "INFEASIBLE",
+    "certificate": true,
+    "frontier": [],
+    "feasible_count": 0,
+    "epsilon_runs": 0
+  },
+  "11": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 180.0,
+        "minutes": 235.811841,
+        "carbon": 90.350623,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741476,
+            "fuel": 11.081076062699852,
+            "cost": 60.0,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 60.0,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 470.0,
+        "minutes": 224.823521,
+        "carbon": 80.484089,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 60.0,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 470.0,
+        "minutes": 233.005184,
+        "carbon": 77.91334,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741476,
+            "fuel": 11.081076062699852,
+            "cost": 60.0,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 350.0,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 760.0,
+        "minutes": 217.006592,
+        "carbon": 70.73754,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362565,
+            "fuel": 13.383720064174062,
+            "cost": 60.0,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 350.0,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 760.0,
+        "minutes": 222.016865,
+        "carbon": 68.046806,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 350.0,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 1050.0,
+        "minutes": 214.199936,
+        "carbon": 58.300256,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 350.0,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 350.0,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 1070.0,
+        "minutes": 185.236252,
+        "carbon": 73.747818,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741476,
+            "fuel": 11.081076062699852,
+            "cost": 60.0,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 1360.0,
+        "minutes": 174.247933,
+        "carbon": 63.881284,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 1360.0,
+        "minutes": 186.453573,
+        "carbon": 63.874637,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 950.0,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 350.0,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 1650.0,
+        "minutes": 166.431004,
+        "carbon": 54.134735,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 350.0,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 350.0,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 1650.0,
+        "minutes": 178.636645,
+        "carbon": 54.128087,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 950.0,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093796,
+            "fuel": 16.73649022905245,
+            "cost": 350.0,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 350.0,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 1960.0,
+        "minutes": 138.684641,
+        "carbon": 59.709115,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 950.0,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 60.0,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 2250.0,
+        "minutes": 130.867713,
+        "carbon": 49.962566,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 950.0,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 350.0,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 2850.0,
+        "minutes": 103.124275,
+        "carbon": 49.332495,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 950.0,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829567,
+            "fuel": 7.188643631401731,
+            "cost": 950.0,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587427,
+            "fuel": 5.376249732982479,
+            "cost": 950.0,
+            "carbon": 14.408349284393044
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 27,
+    "reference_count": 14,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741476,
+          "fuel": 11.081076062699852,
+          "cost": 60.0,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 950.0,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 350.0,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362565,
+          "fuel": 13.383720064174062,
+          "cost": 60.0,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829567,
+          "fuel": 7.188643631401731,
+          "cost": 950.0,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093796,
+          "fuel": 16.73649022905245,
+          "cost": 350.0,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 60.0,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587427,
+          "fuel": 5.376249732982479,
+          "cost": 950.0,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682241,
+          "fuel": 10.741728788554711,
+          "cost": 350.0,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "12": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3214.162721,
+        "minutes": 235.811841,
+        "carbon": 90.350623,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362569,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3638.587242,
+        "minutes": 227.994912,
+        "carbon": 80.604074,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362569,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 3781.699794,
+        "minutes": 224.823521,
+        "carbon": 80.484089,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362569,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 3805.912036,
+        "minutes": 233.005184,
+        "carbon": 77.91334,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093795,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4206.124315,
+        "minutes": 217.006592,
+        "carbon": 70.73754,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362569,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4230.336557,
+        "minutes": 225.188256,
+        "carbon": 68.16679,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741475,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093795,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      },
+      {
+        "cost": 4373.449109,
+        "minutes": 222.016865,
+        "carbon": 68.046806,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093795,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          }
+        ]
+      },
+      {
+        "cost": 4797.87363,
+        "minutes": 214.199936,
+        "carbon": 58.300256,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "low_carbon",
+            "minutes": 69.94730893342302,
+            "fuel": 14.164821314143197,
+            "cost": 1624.8339182728878,
+            "carbon": 19.830749839800475
+          },
+          {
+            "shipment": "J2",
+            "alternative": "low_carbon",
+            "minutes": 87.23026145093795,
+            "fuel": 16.73649022905245,
+            "cost": 1856.2841206147205,
+            "carbon": 23.43108632067343
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682243,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 8,
+    "reference_count": 8,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741475,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 80.93562859741475,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362569,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 90.03691795362569,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093795,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682243,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ]
+    ]
+  },
+  "13": {
+    "status": "REJECTED",
+    "error": "Invalid numerical input",
+    "frontier": []
+  },
+  "14": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 3214.162721,
+        "minutes": 235.811841,
+        "carbon": 0.0,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741478,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362568,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 0.0
+          }
+        ]
+      },
+      {
+        "cost": 3546.605842,
+        "minutes": 185.236252,
+        "carbon": 0.0,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741478,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 0.0
+          }
+        ]
+      },
+      {
+        "cost": 3965.156856,
+        "minutes": 138.684641,
+        "carbon": 0.0,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.384017506652164,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 0.0
+          }
+        ]
+      },
+      {
+        "cost": 4389.581377,
+        "minutes": 130.867713,
+        "carbon": 0.0,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.384017506652164,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 0.0
+          }
+        ]
+      },
+      {
+        "cost": 4506.688262,
+        "minutes": 103.124275,
+        "carbon": 0.0,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.384017506652164,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 0.0
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587427,
+            "fuel": 5.376249732982479,
+            "cost": 1433.862475968423,
+            "carbon": 0.0
+          }
+        ]
+      }
+    ],
+    "feasible_count": 27,
+    "epsilon_runs": 27,
+    "reference_count": 5,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741478,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.384017506652164,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 0.0
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362568,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829568,
+          "fuel": 7.188643631401731,
+          "cost": 1596.977926826156,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093796,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 0.0
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587427,
+          "fuel": 5.376249732982479,
+          "cost": 1433.862475968423,
+          "carbon": 0.0
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682241,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 0.0
+        }
+      ]
+    ]
+  },
+  "15": {
+    "status": "PARETO_REVIEW",
+    "certificate": true,
+    "frontier": [
+      {
+        "cost": 4358.390625,
+        "minutes": 321.618814,
+        "carbon": 122.636521,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741478,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "economy",
+            "minutes": 90.03691795362568,
+            "fuel": 13.383720064174062,
+            "cost": 1264.5348057756655,
+            "carbon": 35.86836977198649
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          },
+          {
+            "shipment": "J4",
+            "alternative": "economy",
+            "minutes": 85.80697331412316,
+            "fuel": 12.046976702459817,
+            "cost": 1144.2279032213835,
+            "carbon": 32.28589756259231
+          }
+        ]
+      },
+      {
+        "cost": 4690.833746,
+        "minutes": 271.043226,
+        "carbon": 106.033716,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741478,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          },
+          {
+            "shipment": "J4",
+            "alternative": "economy",
+            "minutes": 85.80697331412316,
+            "fuel": 12.046976702459817,
+            "cost": 1144.2279032213835,
+            "carbon": 32.28589756259231
+          }
+        ]
+      },
+      {
+        "cost": 5070.604329,
+        "minutes": 223.07393,
+        "carbon": 90.840218,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "economy",
+            "minutes": 80.93562859741478,
+            "fuel": 11.081076062699852,
+            "cost": 1057.2968456429867,
+            "carbon": 29.697283848035603
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          },
+          {
+            "shipment": "J4",
+            "alternative": "express",
+            "minutes": 37.837677132287986,
+            "fuel": 6.377760962074069,
+            "cost": 1523.9984865866663,
+            "carbon": 17.092399378358504
+          }
+        ]
+      },
+      {
+        "cost": 5489.155343,
+        "minutes": 176.522318,
+        "carbon": 76.801515,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "economy",
+            "minutes": 64.83929431184815,
+            "fuel": 9.248122998661355,
+            "cost": 892.3310698795219,
+            "carbon": 24.784969636412434
+          },
+          {
+            "shipment": "J4",
+            "alternative": "express",
+            "minutes": 37.837677132287986,
+            "fuel": 6.377760962074069,
+            "cost": 1523.9984865866663,
+            "carbon": 17.092399378358504
+          }
+        ]
+      },
+      {
+        "cost": 5913.579864,
+        "minutes": 168.70539,
+        "carbon": 67.054965,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "low_carbon",
+            "minutes": 57.02236556682241,
+            "fuel": 10.741728788554711,
+            "cost": 1316.755590969924,
+            "carbon": 15.038420303976595
+          },
+          {
+            "shipment": "J4",
+            "alternative": "express",
+            "minutes": 37.837677132287986,
+            "fuel": 6.377760962074069,
+            "cost": 1523.9984865866663,
+            "carbon": 17.092399378358504
+          }
+        ]
+      },
+      {
+        "cost": 6030.686749,
+        "minutes": 140.961952,
+        "carbon": 66.424894,
+        "allocation": [
+          {
+            "shipment": "J1",
+            "alternative": "express",
+            "minutes": 34.38401750665216,
+            "fuel": 5.842753992091928,
+            "cost": 1475.8478592882734,
+            "carbon": 15.658580698806368
+          },
+          {
+            "shipment": "J2",
+            "alternative": "express",
+            "minutes": 39.46132954829568,
+            "fuel": 7.188643631401731,
+            "cost": 1596.977926826156,
+            "carbon": 19.26556493215664
+          },
+          {
+            "shipment": "J3",
+            "alternative": "express",
+            "minutes": 29.278927516587434,
+            "fuel": 5.376249732982479,
+            "cost": 1433.862475968423,
+            "carbon": 14.408349284393044
+          },
+          {
+            "shipment": "J4",
+            "alternative": "express",
+            "minutes": 37.837677132287986,
+            "fuel": 6.377760962074069,
+            "cost": 1523.9984865866663,
+            "carbon": 17.092399378358504
+          }
+        ]
+      }
+    ],
+    "feasible_count": 81,
+    "epsilon_runs": 81,
+    "reference_count": 6,
+    "alternatives": [
+      [
+        {
+          "shipment": "J1",
+          "alternative": "economy",
+          "minutes": 80.93562859741478,
+          "fuel": 11.081076062699852,
+          "cost": 1057.2968456429867,
+          "carbon": 29.697283848035603
+        },
+        {
+          "shipment": "J1",
+          "alternative": "express",
+          "minutes": 34.38401750665216,
+          "fuel": 5.842753992091928,
+          "cost": 1475.8478592882734,
+          "carbon": 15.658580698806368
+        },
+        {
+          "shipment": "J1",
+          "alternative": "low_carbon",
+          "minutes": 69.94730893342302,
+          "fuel": 14.164821314143197,
+          "cost": 1624.8339182728878,
+          "carbon": 19.830749839800475
+        }
+      ],
+      [
+        {
+          "shipment": "J2",
+          "alternative": "economy",
+          "minutes": 90.03691795362568,
+          "fuel": 13.383720064174062,
+          "cost": 1264.5348057756655,
+          "carbon": 35.86836977198649
+        },
+        {
+          "shipment": "J2",
+          "alternative": "express",
+          "minutes": 39.46132954829568,
+          "fuel": 7.188643631401731,
+          "cost": 1596.977926826156,
+          "carbon": 19.26556493215664
+        },
+        {
+          "shipment": "J2",
+          "alternative": "low_carbon",
+          "minutes": 87.23026145093796,
+          "fuel": 16.73649022905245,
+          "cost": 1856.2841206147205,
+          "carbon": 23.43108632067343
+        }
+      ],
+      [
+        {
+          "shipment": "J3",
+          "alternative": "economy",
+          "minutes": 64.83929431184815,
+          "fuel": 9.248122998661355,
+          "cost": 892.3310698795219,
+          "carbon": 24.784969636412434
+        },
+        {
+          "shipment": "J3",
+          "alternative": "express",
+          "minutes": 29.278927516587434,
+          "fuel": 5.376249732982479,
+          "cost": 1433.862475968423,
+          "carbon": 14.408349284393044
+        },
+        {
+          "shipment": "J3",
+          "alternative": "low_carbon",
+          "minutes": 57.02236556682241,
+          "fuel": 10.741728788554711,
+          "cost": 1316.755590969924,
+          "carbon": 15.038420303976595
+        }
+      ],
+      [
+        {
+          "shipment": "J4",
+          "alternative": "economy",
+          "minutes": 85.80697331412316,
+          "fuel": 12.046976702459817,
+          "cost": 1144.2279032213835,
+          "carbon": 32.28589756259231
+        },
+        {
+          "shipment": "J4",
+          "alternative": "express",
+          "minutes": 37.837677132287986,
+          "fuel": 6.377760962074069,
+          "cost": 1523.9984865866663,
+          "carbon": 17.092399378358504
+        },
+        {
+          "shipment": "J4",
+          "alternative": "low_carbon",
+          "minutes": 77.37523499387689,
+          "fuel": 15.814322128508557,
+          "cost": 1773.2889915657702,
+          "carbon": 22.14005097991198
+        }
+      ]
+    ]
+  }
+}

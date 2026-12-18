@@ -1,0 +1,13 @@
+FLEET INTELLIGENCE — V46 cumulative candidate
+By CHAITANYA KUMAR BATTULA
+
+Full project: 22 ML models, 12 hybrid AI algorithms, 10 optimisation capabilities.
+Reconstructed from V36 cumulative and V37–V46 patches; no individual patches required.
+Stop the existing server with Ctrl+C. Back up the existing project, local models, logs and .venv.
+Recommended: extract into a separate fresh folder; run Setup.cmd once (Python 3.12 and Chrome required), then Project_RUN.cmd.
+Alternatively copy the extracted project contents over the existing D:\Fleet_Optimisation_Platform folder after backup; retain its .venv in place. Avoid overwriting any custom local data without backup. No Setup rerun is required if the existing environment meets requirements.txt.
+The ZIP excludes the virtual environment and Python/pytest caches. No retraining is required for the supplied models.
+Close server by restoring the CMD window and pressing Ctrl+C. Closing Chrome alone does not stop it.
+See RELEASE_EVIDENCE for original patch manifests, test evidence and consolidation checks.
+The seven inherited hybrid test files with stale V45 release assertions were updated to V46; no algorithm changes were made.
+This is a candidate, not production-certified. Operational data is generated; operational modules and Windows/browser testing remain pending.

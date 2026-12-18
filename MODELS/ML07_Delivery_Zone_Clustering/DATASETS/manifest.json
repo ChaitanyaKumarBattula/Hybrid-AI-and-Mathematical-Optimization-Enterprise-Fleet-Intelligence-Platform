@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated fictional delivery locations around six designed geographic centers in the Bengaluru area; no actual customer addresses. Background points may fall inside density regions. Independent draws from the same distribution, not geographic transfer validation.",
+  "seed": 47,
+  "files": {
+    "test.csv": "b4bceb406fa5d06476f61b7d928fcd69e84708339664cfd027941fc29bbaf71b",
+    "operational_records.csv": "a095e5a1a79fd9fd53fbd79ef964afc632c3a57b6b6ddf879b691122522021b0",
+    "train.csv": "e2149becc7c8ebc155e514a2e24f07f66a9d3c3f90a5cf4a4e05cce12a9a239a",
+    "validation.csv": "bbe161919bed4ddd2272e73d226f6d99f056075ff07133b38ab01344393265f1",
+    "DATA_DICTIONARY.csv": "df7dd7aea7df9cff955ed7de85da2dc4e44e5c0e947da7bb2d53938f88bb14dd"
+  }
+}

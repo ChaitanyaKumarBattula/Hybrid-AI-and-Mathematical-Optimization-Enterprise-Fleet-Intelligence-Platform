@@ -1,0 +1,71 @@
+{
+  "model": "Local Outlier Factor (novelty=True)",
+  "source": "local",
+  "features": [
+    "fuel_per_100km",
+    "distance_km",
+    "traffic_index",
+    "historical_speed_kph",
+    "load_fraction",
+    "vehicle_age_years",
+    "gradient_pct",
+    "truck"
+  ],
+  "threshold": 1.1393212919954379,
+  "baseline_threshold": 1.8552488180927733,
+  "neighbors": 30,
+  "validation_ap": 0.49011403081783705,
+  "test": {
+    "roc_auc": 0.8233521028576477,
+    "average_precision": 0.5706863683384429,
+    "precision": 0.5,
+    "recall": 0.5960264900662252,
+    "f1": 0.5438066465256798,
+    "false_alarm_rate": 0.06671608598962195,
+    "confusion_matrix": [
+      [
+        1259,
+        90
+      ],
+      [
+        61,
+        90
+      ]
+    ]
+  },
+  "baseline": {
+    "roc_auc": 0.6641858821103687,
+    "average_precision": 0.44008124433199247,
+    "precision": 0.30869565217391304,
+    "recall": 0.47019867549668876,
+    "f1": 0.37270341207349084,
+    "false_alarm_rate": 0.1178650852483321,
+    "confusion_matrix": [
+      [
+        1190,
+        159
+      ],
+      [
+        80,
+        71
+      ]
+    ]
+  },
+  "records": [
+    7000,
+    1500,
+    1500
+  ],
+  "prevalence": [
+    0.05671428571428572,
+    0.064,
+    0.10066666666666667
+  ],
+  "seconds": 7.847767460999876,
+  "artifact_sha256": "5d8e9d320dacc1d0d6e139016234424a46a9a53f315d8580717e11600cabb7e4",
+  "artifact_bytes": 2402031,
+  "dataset_manifest_sha256": "df80b9a05a3ebf1d13ed84f73a74f23e2c3e16ff9b28cbd6802e97decd0601f8",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "provenance": "Generated records; advisory only; training includes injected events without using labels; validation labels select parameters and threshold. Scores are not probabilities."
+}

@@ -1,0 +1,13 @@
+variable,definition,role
+fuel_per_100km,Observed fuel litres per 100 km,input
+distance_km,Trip distance in km,input
+traffic_index,Expected congestion index,input
+historical_speed_kph,Historical road speed in km/h,input
+load_fraction,Load fraction,input
+vehicle_age_years,Vehicle age in years,input
+gradient_pct,Road gradient percent,input
+truck,Truck indicator,input
+injected_event,Controlled injected event,evaluation
+event_type,Injected event category,evaluation
+trip_id,ML04 trip key,identifier
+departure_time,Departure timestamp,time

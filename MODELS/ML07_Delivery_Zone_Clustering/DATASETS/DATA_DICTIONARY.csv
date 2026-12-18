@@ -1,0 +1,6 @@
+field,role,description
+latitude,feature,Latitude degrees
+longitude,feature,Longitude degrees
+reference_zone,evaluation only,Generator reference zone; -1 background
+location_id,identifier,Unique fictional stop
+split,partition,Independent draw partition

@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated weekly fleet inspection observations and Bernoulli breakdown outcomes; not actual maintenance records. 500 fictional vehicles over 50 weeks; vehicle attributes persist. Outcome generation uses latent vehicle effects and a final-period risk shift. Same fleet across chronological splits; no external or unseen-fleet validation. Vehicle IDs are not linked to earlier trip records.",
+  "seed": 42,
+  "files": {
+    "DATA_DICTIONARY.csv": "67b5bf8c42be181dcd72db199a8f72475897a836169a5f445c10134ddb38605d",
+    "operational_records.csv": "a43641c375ba0f71fd28b1050a98681ae527125d48eae18283daf4df1100a246",
+    "test.csv": "18217872e65e4398a52d43dfd212303b1435e7512d3c95875528b19ec056b851",
+    "train.csv": "e29f8fc4a89efda5129348a0ca9643ef94c3d1487ffd951c80c392bb1956db36",
+    "validation.csv": "1bdcf4ac3cbf0fc6a10b66a8f30126c0e437b64ef50cd1cffa54a9401b78ada9"
+  }
+}

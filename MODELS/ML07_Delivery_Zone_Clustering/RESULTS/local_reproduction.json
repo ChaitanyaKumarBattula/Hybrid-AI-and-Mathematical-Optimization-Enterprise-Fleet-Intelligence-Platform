@@ -1,0 +1,33 @@
+{
+  "model": "DBSCAN",
+  "features": [
+    "latitude",
+    "longitude"
+  ],
+  "eps_km": 0.55,
+  "min_samples": 10,
+  "test": {
+    "ari": 0.8673139683015468,
+    "clusters": 6,
+    "coverage": 0.8573333333333333,
+    "noise_precision": 0.5420560747663551,
+    "noise_recall": 0.9666666666666667,
+    "silhouette_nonnoise": 0.8488099975664177
+  },
+  "baseline_kmeans": {
+    "ari": 0.8904230543543895,
+    "clusters": 6,
+    "coverage": 1.0,
+    "noise_precision": 0.0,
+    "noise_recall": 0.0,
+    "silhouette_nonnoise": 0.7464883672399547
+  },
+  "validation_selection": "maximize non-noise silhouette with >=80% coverage and >=2 clusters; reference labels not used for selection",
+  "runtime_seconds": 1.7027225179999732,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "model_sha256": "2917123875c58718dc12b8aaa5797285007956b64ca7b8bf1bb0380ab76369c8",
+  "dataset_manifest_sha256": "8fbd44a6aceef7a5fcb210cc1bec1a4c9c51fee01c5604e207f9f85ec95099fa",
+  "assignment": "nearest training core within eps; otherwise -1; not incremental DBSCAN",
+  "seed": 47
+}

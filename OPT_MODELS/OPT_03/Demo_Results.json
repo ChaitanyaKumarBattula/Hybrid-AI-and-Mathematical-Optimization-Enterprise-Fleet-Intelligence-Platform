@@ -1,0 +1,417 @@
+{
+  "01": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.8889576484586,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "02": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 6,
+        "minutes": 52.88895764845859,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 26
+  },
+  "03": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 14,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "04": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.8889576484586,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 22
+  },
+  "05": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2454.1947212612467,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 99.47693720501124,
+        "fuel_litres": 10.753551144654125,
+        "distance_km": 28.401501362462596,
+        "cost": 1308.6376193684223
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 72.25954109214582,
+        "fuel_litres": 10.337080510907255,
+        "distance_km": 17.93498799259765,
+        "cost": 1145.5571018928247
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2454.1947212612467,
+    "mip_gap": 0.0,
+    "total_minutes": 171.73647829715708,
+    "total_fuel": 21.09063165556138,
+    "route_count": 30
+  },
+  "06": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 0
+  },
+  "07": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 16,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "08": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 16,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "09": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 556.0378722607229,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 340.81801634955116
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.8889576484586,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 215.2198559111718
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 556.0378722607229,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "10": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 471.3125706002239,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          1,
+          0
+        ],
+        "mask": 1,
+        "capacity_tonnes": 2,
+        "minutes": 31.40440334822378,
+        "fuel_litres": 3.800762391433287,
+        "distance_km": 10.770329614269007,
+        "cost": 471.3125706002239
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 471.3125706002239,
+    "mip_gap": 0.0,
+    "total_minutes": 31.40440334822378,
+    "total_fuel": 3.800762391433287,
+    "route_count": 2
+  },
+  "11": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "allocation": [],
+    "certificate": true,
+    "enumeration_cost": 0.0,
+    "mip_gap": 0.0,
+    "total_minutes": 0.0,
+    "total_fuel": 0.0,
+    "route_count": 0
+  },
+  "12": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2014.6379721226447,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.48260026890569,
+        "fuel_litres": 6.470821021025358,
+        "distance_km": 17.93498799259765,
+        "cost": 797.5937478034541
+      },
+      {
+        "vehicle": 3,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2014.6379721226447,
+    "mip_gap": 0.0,
+    "total_minutes": 123.67797314638781,
+    "total_fuel": 16.20666777624357,
+    "route_count": 44
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numeric input"
+  },
+  "14": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.8889576484586,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 28
+  },
+  "15": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 3067.759376540534,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          5,
+          2,
+          6,
+          0
+        ],
+        "mask": 50,
+        "capacity_tonnes": 5,
+        "minutes": 76.93491120604445,
+        "fuel_litres": 10.066967785391164,
+        "distance_km": 27.213142551833275,
+        "cost": 1232.584811307204
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          0
+        ],
+        "mask": 1,
+        "capacity_tonnes": 2,
+        "minutes": 31.507538349063434,
+        "fuel_litres": 5.432070950476793,
+        "distance_km": 10.770329614269007,
+        "cost": 618.1303409141394
+      },
+      {
+        "vehicle": 3,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748213,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 3067.759376540534,
+    "mip_gap": 0.0,
+    "total_minutes": 179.63782243259,
+    "total_fuel": 25.23488549108617,
+    "route_count": 284
+  }
+}

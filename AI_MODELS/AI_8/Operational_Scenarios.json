@@ -1,0 +1,977 @@
+[
+  {
+    "case": "01",
+    "title": "Normal multi-stop delivery",
+    "description": "Five stops and depot return.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "02",
+    "title": "Fuel priority",
+    "description": "Increase fuel objective weight.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 20,
+      "time_weight": 0.01,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "03",
+    "title": "Time priority",
+    "description": "Increase time objective weight.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 0.01,
+      "time_weight": 3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "04",
+    "title": "Directed road closure",
+    "description": "Close one directed connection.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "S1>S2",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "05",
+    "title": "Peak traffic",
+    "description": "Higher traffic and lower historical speed.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.95
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.95
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.95
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.95
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.95
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 900,
+      "historical_speed_kph": 28,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.95,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "06",
+    "title": "Short shift",
+    "description": "No feasible tour within a ten-minute shift.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 10,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "INFEASIBLE_PROVEN"
+  },
+  {
+    "case": "07",
+    "title": "Payload exceeded",
+    "description": "Operationally infeasible starting payload.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "INFEASIBLE_PROVEN"
+  },
+  {
+    "case": "08",
+    "title": "Isolated stop",
+    "description": "Close every connection into one required stop.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "Depot>S3,S1>S3,S2>S3,S4>S3,S5>S3",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "INFEASIBLE_PROVEN"
+  },
+  {
+    "case": "09",
+    "title": "Invalid coordinate",
+    "description": "Reject coordinates outside the supported region.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": -1,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "REJECTED"
+  },
+  {
+    "case": "10",
+    "title": "Single stop",
+    "description": "Boundary case with return to depot.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "11",
+    "title": "Nine stops",
+    "description": "Larger heuristic search; no exact reference.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        },
+        {
+          "id": "S6",
+          "x_km": 30,
+          "y_km": 7,
+          "payload_kg": 170,
+          "service_minutes": 8,
+          "traffic_index": 0.45
+        },
+        {
+          "id": "S7",
+          "x_km": 34,
+          "y_km": 22,
+          "payload_kg": 140,
+          "service_minutes": 8,
+          "traffic_index": 0.6
+        },
+        {
+          "id": "S8",
+          "x_km": 22,
+          "y_km": 32,
+          "payload_kg": 100,
+          "service_minutes": 8,
+          "traffic_index": 0.3
+        },
+        {
+          "id": "S9",
+          "x_km": 5,
+          "y_km": 34,
+          "payload_kg": 130,
+          "service_minutes": 8,
+          "traffic_index": 0.55
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 900,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "12",
+    "title": "Asymmetric traffic",
+    "description": "Change one stop congestion observation.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.98
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "13",
+    "title": "Vehicle unavailable",
+    "description": "Prove operational infeasibility.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": false,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "INFEASIBLE_PROVEN"
+  },
+  {
+    "case": "14",
+    "title": "Vehicle age comparison",
+    "description": "Change fuel model age observation only.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 12,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "FEASIBLE_REVIEW"
+  },
+  {
+    "case": "15",
+    "title": "No return road",
+    "description": "Close all inbound depot connections.",
+    "inputs": {
+      "stops": [
+        {
+          "id": "S1",
+          "x_km": 8,
+          "y_km": 6,
+          "payload_kg": 180,
+          "service_minutes": 8,
+          "traffic_index": 0.25
+        },
+        {
+          "id": "S2",
+          "x_km": 16,
+          "y_km": 4,
+          "payload_kg": 220,
+          "service_minutes": 8,
+          "traffic_index": 0.65
+        },
+        {
+          "id": "S3",
+          "x_km": 22,
+          "y_km": 15,
+          "payload_kg": 160,
+          "service_minutes": 8,
+          "traffic_index": 0.4
+        },
+        {
+          "id": "S4",
+          "x_km": 10,
+          "y_km": 23,
+          "payload_kg": 210,
+          "service_minutes": 8,
+          "traffic_index": 0.7
+        },
+        {
+          "id": "S5",
+          "x_km": 3,
+          "y_km": 16,
+          "payload_kg": 150,
+          "service_minutes": 8,
+          "traffic_index": 0.35
+        }
+      ],
+      "vehicle_type": "light_truck",
+      "capacity_kg": 3500,
+      "vehicle_age_years": 5,
+      "vehicle_available": true,
+      "shift_minutes": 480,
+      "historical_speed_kph": 55,
+      "departure_hour": 9,
+      "weather": "clear",
+      "road_type": "urban",
+      "gradient_pct": 2,
+      "depot_traffic": 0.3,
+      "blocked_arcs": "S1>Depot,S2>Depot,S3>Depot,S4>Depot,S5>Depot",
+      "fuel_weight": 3,
+      "time_weight": 0.3,
+      "seed": 32
+    },
+    "expected": "INFEASIBLE_PROVEN"
+  }
+]

@@ -1,0 +1,12 @@
+field,role,unit_or_domain,description
+trip_id,identifier,unique string,Trip identifier excluded from model
+departure_time,identifier,ISO local timestamp,Chronological partition key excluded from model
+distance_km,feature,km,Planned journey length
+traffic_index,feature,0 to 1,Predeparture congestion index
+historical_speed_kph,feature,km/h,Prior expected road speed not actual trip speed
+departure_hour,feature,0 to 23,Departure hour
+load_fraction,feature,0 to 1,Capacity fraction
+vehicle_type,feature,van/truck/light_truck,Vehicle class
+weather,feature,clear/rain/fog,Known weather condition
+road_type,feature,urban/highway/rural,Road classification
+travel_minutes,target,minutes,Generated journey duration

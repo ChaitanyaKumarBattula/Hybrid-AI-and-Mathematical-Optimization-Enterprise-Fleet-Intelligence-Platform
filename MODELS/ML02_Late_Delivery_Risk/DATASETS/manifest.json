@@ -1,0 +1,13 @@
+{
+  "origin": "Programmatically generated schedule and delivery outcomes based on ML01 generated trip records; no commercial observations.",
+  "base_sha256": "1334bb0828dd80fe81efaf7682a15d0cf36acab7de5e8902a33946642d637008",
+  "seed": 202,
+  "rows": 20000,
+  "split": "Chronological 70/15/15",
+  "files": {
+    "test.csv": "1eec663d175c18607d83ad7a50dc366faf6526df626d61c3600ab799e95108bb",
+    "operational_records.csv": "71a172a0ec0c2a5817766b9937f9db3fc4aebcb6f00a6847f1f29e3a06cfe70f",
+    "train.csv": "1e3cc9d37a80f2c27ba08895843df4cbf2b4013745143218eb4fd0532d9e3943",
+    "validation.csv": "19d1734bb9dcfbefb8bb836a4a2db11e50287c1de8bce0354b85344d64b77e79"
+  }
+}

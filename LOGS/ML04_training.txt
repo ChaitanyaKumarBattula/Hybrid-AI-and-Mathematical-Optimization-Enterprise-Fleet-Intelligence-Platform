@@ -1,0 +1,52 @@
+{
+  "model": "Gradient Boosting Regressor",
+  "source": "supplied",
+  "selected": {
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.15,
+    "min_samples_leaf": 15
+  },
+  "validation_mae": 1.60087718898017,
+  "test": {
+    "mae": 1.5759516680067005,
+    "rmse": 2.3562282680130355,
+    "r2": 0.9803389508596442,
+    "bias_pred_minus_actual": -0.2890715640378278,
+    "p90_absolute_error": 3.8429130364268365
+  },
+  "baseline": {
+    "mae": 9.936514920353233,
+    "rmse": 12.644033226986075,
+    "r2": 0.4338347346231284,
+    "bias_pred_minus_actual": -9.936248237549666,
+    "p90_absolute_error": 20.548234558469836
+  },
+  "records": [
+    14000,
+    3000,
+    3000
+  ],
+  "seconds": 11.066266023000026,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "workers_limit": 2,
+  "artifact_sha256": "cacf5e22ccc6c1c621a197e4314efff7ff92b8bf84330910a9cc05a441592c4b",
+  "dataset_manifest_sha256": "ee0910ae55fccf4b7725c286f6cdfeb916f59c493bd4df5a95dd1b14d8825e93",
+  "artifact_bytes": 29341,
+  "features": [
+    "distance_km",
+    "traffic_index",
+    "historical_speed_kph",
+    "departure_hour",
+    "load_fraction",
+    "vehicle_age_years",
+    "gradient_pct",
+    "vehicle_type",
+    "weather",
+    "road_type"
+  ],
+  "target": "fuel_litres",
+  "units": "litres",
+  "provenance": "Generated operational data; no commercial validation."
+}

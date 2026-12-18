@@ -1,0 +1,17 @@
+V43_OPT_07 | Generated operational scenarios
+Select case, reload, execute.
+01 Normal cargo: OPTIMAL_REVIEW | value INR 170 | weight 10 | volume 9
+02 Tight weight: OPTIMAL_REVIEW | value INR 110 | weight 5 | volume 6
+03 Tight volume: OPTIMAL_REVIEW | value INR 135 | weight 8 | volume 5
+04 Mandatory shipment: OPTIMAL_REVIEW | value INR 170 | weight 10 | volume 9
+05 Mandatory overload: INFEASIBLE | value INR N/A | weight N/A | volume N/A
+06 Zero capacities: OPTIMAL_REVIEW | value INR 0 | weight 0 | volume 0
+07 Empty catalogue: OPTIMAL_REVIEW | value INR 0 | weight 0 | volume 0
+08 Single shipment: OPTIMAL_REVIEW | value INR 90 | weight 6 | volume 3
+09 High-value bulky item: OPTIMAL_REVIEW | value INR 200 | weight 5 | volume 10
+10 Unavailable shipment: OPTIMAL_REVIEW | value INR 170 | weight 10 | volume 9
+11 Equal values: OPTIMAL_REVIEW | value INR 100 | weight 5 | volume 6
+12 Greedy counterexample: OPTIMAL_REVIEW | value INR 20 | weight 10 | volume 10
+13 Invalid weight: REJECTED | value INR N/A | weight N/A | volume N/A
+14 Fractional volume: OPTIMAL_REVIEW | value INR 170 | weight 10 | volume 8.5
+15 Expanded catalogue: OPTIMAL_REVIEW | value INR 325 | weight 10 | volume 8

@@ -1,0 +1,4 @@
+field,type,meaning
+date,date,Daily order arrival date
+depot_id,category,Fictional depot identifier
+orders,integer,Daily order count allocated from ML03 totals

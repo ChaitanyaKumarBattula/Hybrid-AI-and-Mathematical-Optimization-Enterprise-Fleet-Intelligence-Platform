@@ -1,0 +1,22 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{
+  "accuracy": 0.776,
+  "precision": 0.40437158469945356,
+  "recall": 0.556390977443609,
+  "f1": 0.46835443037974683,
+  "roc_auc": 0.7735153117802609,
+  "average_precision": 0.44185124960305,
+  "brier": 0.12371502039899072,
+  "log_loss": 0.39731616523472324,
+  "confusion": [
+    [
+      2540,
+      545
+    ],
+    [
+      295,
+      370
+    ]
+  ]
+}

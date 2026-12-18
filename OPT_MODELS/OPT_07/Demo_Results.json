@@ -1,0 +1,716 @@
+{
+  "01": {
+    "reference_value": 170,
+    "reference_feasible_subsets": 14,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 170,
+    "weight_used": 10,
+    "volume_used": 9,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "02": {
+    "reference_value": 110,
+    "reference_feasible_subsets": 6,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 110,
+    "weight_used": 5,
+    "volume_used": 6,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "03": {
+    "reference_value": 135,
+    "reference_feasible_subsets": 6,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 135,
+    "weight_used": 8,
+    "volume_used": 5,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "04": {
+    "reference_value": 170,
+    "reference_feasible_subsets": 4,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 170,
+    "weight_used": 10,
+    "volume_used": 9,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": true,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "05": {
+    "reference_value": null,
+    "reference_feasible_subsets": 0,
+    "certificate": true,
+    "status": "INFEASIBLE"
+  },
+  "06": {
+    "reference_value": 0,
+    "reference_feasible_subsets": 1,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 0,
+    "weight_used": 0,
+    "volume_used": 0,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "07": {
+    "reference_value": 0,
+    "reference_feasible_subsets": 1,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 0,
+    "weight_used": 0,
+    "volume_used": 0,
+    "allocation": [],
+    "mip_gap": 0
+  },
+  "08": {
+    "reference_value": 90,
+    "reference_feasible_subsets": 2,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 90,
+    "weight_used": 6,
+    "volume_used": 3,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "09": {
+    "reference_value": 200,
+    "reference_feasible_subsets": 12,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 200,
+    "weight_used": 5,
+    "volume_used": 10,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 10,
+        "value": 200,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "10": {
+    "reference_value": 170,
+    "reference_feasible_subsets": 11,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 170,
+    "weight_used": 10,
+    "volume_used": 9,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": false,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "11": {
+    "reference_value": 100,
+    "reference_feasible_subsets": 14,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 100,
+    "weight_used": 5,
+    "volume_used": 6,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "12": {
+    "reference_value": 20,
+    "reference_feasible_subsets": 5,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 20,
+    "weight_used": 10,
+    "volume_used": 10,
+    "allocation": [
+      {
+        "id": "A",
+        "weight": 6,
+        "volume": 6,
+        "value": 13,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "B",
+        "weight": 5,
+        "volume": 5,
+        "value": 10,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "C",
+        "weight": 5,
+        "volume": 5,
+        "value": 10,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numerical input"
+  },
+  "14": {
+    "reference_value": 170,
+    "reference_feasible_subsets": 14,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 170,
+    "weight_used": 10,
+    "volume_used": 8.5,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 5.5,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "15": {
+    "reference_value": 325,
+    "reference_feasible_subsets": 290,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_value": 325,
+    "weight_used": 10,
+    "volume_used": 8,
+    "allocation": [
+      {
+        "id": "J1",
+        "weight": 6,
+        "volume": 3,
+        "value": 90,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J2",
+        "weight": 4,
+        "volume": 6,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J3",
+        "weight": 3,
+        "volume": 4,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J4",
+        "weight": 2,
+        "volume": 2,
+        "value": 45,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J5",
+        "weight": 5,
+        "volume": 5,
+        "value": 100,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J6",
+        "weight": 3,
+        "volume": 1,
+        "value": 50,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J7",
+        "weight": 4,
+        "volume": 2,
+        "value": 55,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J8",
+        "weight": 1,
+        "volume": 3,
+        "value": 60,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J9",
+        "weight": 2,
+        "volume": 1,
+        "value": 65,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J10",
+        "weight": 3,
+        "volume": 2,
+        "value": 70,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      },
+      {
+        "id": "J11",
+        "weight": 4,
+        "volume": 3,
+        "value": 75,
+        "mandatory": false,
+        "available": true,
+        "selected": false
+      },
+      {
+        "id": "J12",
+        "weight": 1,
+        "volume": 1,
+        "value": 80,
+        "mandatory": false,
+        "available": true,
+        "selected": true
+      }
+    ],
+    "mip_gap": 0.0
+  }
+}

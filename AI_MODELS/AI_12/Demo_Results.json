@@ -1,0 +1,2945 @@
+{
+  "01": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "reserve_spare",
+    "worst_event": "depot",
+    "worst_loss": 193.61285096556546,
+    "reference_loss": 193.61285096556546,
+    "reference_match": true,
+    "search": {
+      "nodes": 91,
+      "leaves": 41,
+      "cutoffs": 19
+    },
+    "exhaustive_leaves": 69,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 197.0600224010136,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 117.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 197.0600224010136,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 197.0600224010136
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 175.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 175.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 112.75628892369731,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 112.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 193.61285096556546,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 63.36696579717617,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 63.36696579717617
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 135.21496383142699,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 135.21496383142699
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 95.58373683947448,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 95.58373683947448
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 193.61285096556546,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 193.61285096556546
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 130.67576461772666,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 135.21496383142699
+              },
+              {
+                "response": "continue",
+                "worst_loss": 130.67576461772666
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 209.0600224010136,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 57.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 57.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 209.0600224010136,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 209.0600224010136
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 187.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 187.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 124.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "02": {
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "prebook_diversion",
+    "worst_event": "closure",
+    "worst_loss": 93.29548813739765,
+    "reference_loss": 93.29548813739765,
+    "reference_match": true,
+    "search": {
+      "nodes": 27,
+      "leaves": 11,
+      "cutoffs": 5
+    },
+    "exhaustive_leaves": 14,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 117.29548813739765,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 117.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 135.21496383142699,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 135.21496383142699,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 135.21496383142699
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 93.29548813739765,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "03": {
+    "travel_minutes": 29.825428520513057,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "reserve_spare",
+    "worst_event": "breakdown",
+    "worst_loss": 95.5837368394745,
+    "reference_loss": 95.5837368394745,
+    "reference_match": true,
+    "search": {
+      "nodes": 26,
+      "leaves": 10,
+      "cutoffs": 5
+    },
+    "exhaustive_leaves": 14,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 197.0600224010137,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 197.0600224010137,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 197.0600224010137
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 95.5837368394745,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 95.5837368394745,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 95.5837368394745
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 209.0600224010137,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 209.0600224010137,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 209.0600224010137
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "04": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "standard",
+    "worst_event": "depot",
+    "worst_loss": 175.69337527153613,
+    "reference_loss": 175.69337527153613,
+    "reference_match": true,
+    "search": {
+      "nodes": 27,
+      "leaves": 11,
+      "cutoffs": 7
+    },
+    "exhaustive_leaves": 14,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 175.69337527153613,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 175.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 175.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 193.61285096556546,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 193.61285096556546,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 193.61285096556546
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 187.69337527153613,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 187.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 187.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "05": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "prebook_diversion",
+    "worst_event": "congestion",
+    "worst_loss": 93.29548813739765,
+    "reference_loss": 93.29548813739765,
+    "reference_match": true,
+    "search": {
+      "nodes": 34,
+      "leaves": 15,
+      "cutoffs": 7
+    },
+    "exhaustive_leaves": 20,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "congestion",
+        "events": [
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 112.75628892369731,
+        "worst_event": "congestion",
+        "events": [
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 112.75628892369731,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 112.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 130.67576461772666,
+        "worst_event": "congestion",
+        "events": [
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 130.67576461772666,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 135.21496383142699
+              },
+              {
+                "response": "continue",
+                "worst_loss": 130.67576461772666
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 93.29548813739765,
+        "worst_event": "congestion",
+        "events": [
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 124.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "06": {
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "HOLD_REVIEW",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 51,
+      "leaves": 21,
+      "cutoffs": 12
+    },
+    "exhaustive_leaves": 45,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 240.0,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.44749010314683,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.44749010314683
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 117.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 175.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 175.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 112.75628892369731,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 117.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 112.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 252.0,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 57.44749010314683,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 57.44749010314683
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 187.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 187.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 93.29548813739765,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 93.29548813739765
+              },
+              {
+                "response": "continue",
+                "worst_loss": 124.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "07": {
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "HOLD_REVIEW",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 39,
+      "leaves": 15,
+      "cutoffs": 10
+    },
+    "exhaustive_leaves": 41,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 240.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.44749010314683,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.44749010314683
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 197.0600224010136,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 197.0600224010136
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 175.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 175.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 112.75628892369731,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 112.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 258.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 63.36696579717618,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 63.36696579717618
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 95.58373683947448,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 95.58373683947448
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 193.61285096556546,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 193.61285096556546
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 130.67576461772666,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 130.67576461772666
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "08": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "HOLD_REVIEW",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 62,
+      "leaves": 26,
+      "cutoffs": 17
+    },
+    "exhaustive_leaves": 69,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 240.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 275.7717736989368
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 362.06002240101367
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 340.69337527153607
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 275.7717736989368
+              },
+              {
+                "response": "continue",
+                "worst_loss": 262.23257448523646
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 258.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 63.36696579717617,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 63.36696579717617
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 293.6912493929661
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 140.0600224010136,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 140.0600224010136
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 358.6128509655654
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 293.6912493929661
+              },
+              {
+                "response": "continue",
+                "worst_loss": 280.1520501792658
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 252.0,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 57.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 57.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 143.7717736989368,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 143.7717736989368
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 374.06002240101367
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 352.69337527153607
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 143.7717736989368,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 143.7717736989368
+              },
+              {
+                "response": "continue",
+                "worst_loss": 274.23257448523646
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "09": {
+    "travel_minutes": 29.825428520513057,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "HOLD_REVIEW",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 54,
+      "leaves": 21,
+      "cutoffs": 16
+    },
+    "exhaustive_leaves": 69,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 240.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 183.97541933617688,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 183.97541933617688
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 290.45539967868524
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 356.3671410189982
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 321.1477009662177
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 290.45539967868524
+              },
+              {
+                "response": "continue",
+                "worst_loss": 272.06340754168184
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 258.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 201.89489503020621,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 201.89489503020621
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 308.3748753727146
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 254.89085545745903,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 254.89085545745903
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 339.06717666024707
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 258.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 308.3748753727146
+              },
+              {
+                "response": "continue",
+                "worst_loss": 289.9828832357112
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 252.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 195.97541933617688,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 195.97541933617688
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 266.45539967868524
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 368.3671410189982
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 333.1477009662177
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 252.0,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 266.45539967868524
+              },
+              {
+                "response": "continue",
+                "worst_loss": 284.06340754168184
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "10": {
+    "travel_minutes": 29.825428520513057,
+    "fuel_litres": 8.12516571048027,
+    "breakdown_probability": 0.02425606867605354,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "reserve_spare",
+    "worst_event": "depot",
+    "worst_loss": 194.83755541324385,
+    "reference_loss": 194.83755541324385,
+    "reference_match": true,
+    "search": {
+      "nodes": 91,
+      "leaves": 41,
+      "cutoffs": 19
+    },
+    "exhaustive_leaves": 69,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 198.17151573122723,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 46.8034420017552,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 46.8034420017552
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 118.86602485699534,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 118.86602485699534
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 198.17151573122723,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 198.17151573122723
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 177.09224413434242,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 177.09224413434242
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 114.24099171489928,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 118.86602485699534
+              },
+              {
+                "response": "continue",
+                "worst_loss": 114.24099171489928
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 194.83755541324385,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 64.54875328065664,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 64.54875328065664
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 136.61133613589678,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 136.61133613589678
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 96.69523016968807,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 96.69523016968807
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 194.83755541324385,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 194.83755541324385
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 131.9863029938007,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 136.61133613589678
+              },
+              {
+                "response": "continue",
+                "worst_loss": 131.9863029938007
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 210.1715157312273,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 58.8034420017552,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 58.8034420017552
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 94.86602485699534,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 94.86602485699534
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 210.1715157312273,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 210.1715157312273
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 189.09224413434242,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 189.09224413434242
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 94.86602485699534,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 94.86602485699534
+              },
+              {
+                "response": "continue",
+                "worst_loss": 126.24099171489928
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "11": {
+    "error": "Invalid distance_km; expected 0.1 to 150"
+  },
+  "12": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "SAFETY_HOLD",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 21,
+      "leaves": 9,
+      "cutoffs": 4
+    },
+    "exhaustive_leaves": 9,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "13": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "standard",
+    "worst_event": "none",
+    "worst_loss": 45.447490103146826,
+    "reference_loss": 45.447490103146826,
+    "reference_match": true,
+    "search": {
+      "nodes": 23,
+      "leaves": 7,
+      "cutoffs": 7
+    },
+    "exhaustive_leaves": 7,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 45.447490103146826,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 63.36696579717617,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 63.36696579717617,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 63.36696579717617
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 57.447490103146826,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 57.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 57.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "14": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.0076689815210147045,
+    "status": "HOLD_REVIEW",
+    "strategy": "hold",
+    "worst_event": "none",
+    "worst_loss": 240.0,
+    "reference_loss": 240.0,
+    "reference_match": true,
+    "search": {
+      "nodes": 30,
+      "leaves": 12,
+      "cutoffs": 7
+    },
+    "exhaustive_leaves": 23,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 240.0,
+        "worst_event": "closure",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 45.447490103146826,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 45.447490103146826
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 175.69337527153613,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 175.69337527153613
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 112.75628892369731,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 112.75628892369731
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "15": {
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "breakdown_probability": 0.9300054755118156,
+    "status": "CONTINGENCY_REVIEW",
+    "strategy": "standard",
+    "worst_event": "breakdown",
+    "worst_loss": 203.9775461059446,
+    "reference_loss": 203.9775461059446,
+    "reference_match": true,
+    "search": {
+      "nodes": 87,
+      "leaves": 39,
+      "cutoffs": 20
+    },
+    "exhaustive_leaves": 69,
+    "strategies": [
+      {
+        "strategy": "hold",
+        "worst_loss": 240.0,
+        "worst_event": "none",
+        "events": [
+          {
+            "event": "none",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "hold",
+            "worst_loss": 240.0,
+            "responses": [
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "standard",
+        "worst_loss": 203.9775461059446,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 73.11758492287085,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 73.11758492287085
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 144.96558295712168,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 144.96558295712168
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 203.9775461059446,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 203.9775461059446
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 203.36347009126015,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 203.36347009126015
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 140.42638374342135,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 144.96558295712168
+              },
+              {
+                "response": "continue",
+                "worst_loss": 140.42638374342135
+              },
+              {
+                "response": "hold",
+                "worst_loss": 240.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "reserve_spare",
+        "worst_loss": 211.5984125983861,
+        "worst_event": "depot",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 81.3525274299968,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 81.3525274299968
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 153.20052546424762,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 153.20052546424762
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 102.5012605444055,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 102.5012605444055
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 211.5984125983861,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 211.5984125983861
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "continue",
+            "worst_loss": 148.6613262505473,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 153.20052546424762
+              },
+              {
+                "response": "continue",
+                "worst_loss": 148.6613262505473
+              },
+              {
+                "response": "hold",
+                "worst_loss": 258.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "strategy": "prebook_diversion",
+        "worst_loss": 215.9775461059446,
+        "worst_event": "breakdown",
+        "events": [
+          {
+            "event": "none",
+            "response": "continue",
+            "worst_loss": 85.11758492287085,
+            "responses": [
+              {
+                "response": "continue",
+                "worst_loss": 85.11758492287085
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "closure",
+            "response": "divert",
+            "worst_loss": 120.96558295712168,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 120.96558295712168
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "breakdown",
+            "response": "transfer",
+            "worst_loss": 215.9775461059446,
+            "responses": [
+              {
+                "response": "transfer",
+                "worst_loss": 215.9775461059446
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "depot",
+            "response": "wait_depot",
+            "worst_loss": 215.36347009126015,
+            "responses": [
+              {
+                "response": "wait_depot",
+                "worst_loss": 215.36347009126015
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          },
+          {
+            "event": "congestion",
+            "response": "divert",
+            "worst_loss": 120.96558295712168,
+            "responses": [
+              {
+                "response": "divert",
+                "worst_loss": 120.96558295712168
+              },
+              {
+                "response": "continue",
+                "worst_loss": 152.42638374342135
+              },
+              {
+                "response": "hold",
+                "worst_loss": 252.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

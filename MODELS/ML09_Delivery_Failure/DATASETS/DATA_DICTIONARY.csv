@@ -1,0 +1,16 @@
+field,role,description
+distance_km,feature,Trip distance km
+traffic_index,feature,Pre-dispatch congestion index
+departure_hour,feature,Departure hour 0–23
+weather,feature,Forecast weather category
+road_type,feature,Road category
+vehicle_type,feature,Vehicle category
+prior_failed_fraction,feature,Historical failure fraction available before dispatch
+address_quality,feature,Address completeness score 0–1
+appointment_confirmed,feature,Appointment confirmed before dispatch 0/1
+delivery_channel,feature,Delivery destination channel
+parcel_weight_kg,feature,Parcel weight kg
+first_attempt_failed,target,"Failed first delivery attempt, regardless of lateness"
+trip_id,identifier,Linked ML02 trip identifier
+departure_time,time,Chronological departure
+split,partition,Partition

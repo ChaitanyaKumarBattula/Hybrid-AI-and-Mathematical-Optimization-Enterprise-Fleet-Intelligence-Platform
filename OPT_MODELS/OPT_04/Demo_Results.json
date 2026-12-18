@@ -1,0 +1,786 @@
+{
+  "01": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 93.47048975090586,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.253769174531719,
+            "service_start": 13.253769174531719,
+            "waiting": 0.0,
+            "departure": 18.25376917453172,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 2,
+            "arrival": 29.41846789755275,
+            "service_start": 70,
+            "waiting": 40.581532102447255,
+            "departure": 75,
+            "earliest": 70,
+            "latest": 120
+          }
+        ],
+        "waiting_minutes": 40.581532102447255,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 164.66586262838797,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "02": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 139.63518847392686,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.253769174531717,
+            "service_start": 100,
+            "waiting": 86.74623082546829,
+            "departure": 105,
+            "earliest": 100,
+            "latest": 140
+          },
+          {
+            "customer": 2,
+            "arrival": 116.16469872302102,
+            "service_start": 116.16469872302102,
+            "waiting": 0.0,
+            "departure": 121.16469872302102,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 86.74623082546829,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 210.83056135140896,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "03": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 118.25376917453171,
+        "schedule": [
+          {
+            "customer": 2,
+            "arrival": 18.470489750905852,
+            "service_start": 18.470489750905852,
+            "waiting": 0.0,
+            "departure": 23.470489750905852,
+            "earliest": 0,
+            "latest": 40
+          },
+          {
+            "customer": 1,
+            "arrival": 34.635188473926874,
+            "service_start": 100,
+            "waiting": 65.36481152607313,
+            "departure": 105,
+            "earliest": 100,
+            "latest": 150
+          }
+        ],
+        "waiting_minutes": 65.36481152607313,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 189.44914205201383,
+    "total_fuel": 18.69695979987268,
+    "route_count": 27
+  },
+  "04": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 16,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "05": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2454.1947212612467,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 99.47693720501124,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 30.34134914253051,
+            "service_start": 30.34134914253051,
+            "waiting": 0.0,
+            "departure": 35.34134914253051,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 56.338053441002096,
+            "service_start": 56.338053441002096,
+            "waiting": 0.0,
+            "departure": 61.338053441002096,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 10.753551144654125,
+        "distance_km": 28.401501362462596,
+        "cost": 1308.6376193684223
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 72.25954109214582,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 20.958942238353632,
+            "service_start": 20.958942238353632,
+            "waiting": 0.0,
+            "departure": 25.958942238353632,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 2,
+            "arrival": 38.63345756458579,
+            "service_start": 38.63345756458579,
+            "waiting": 0.0,
+            "departure": 43.63345756458579,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 10.337080510907255,
+        "distance_km": 17.93498799259765,
+        "cost": 1145.5571018928247
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2454.1947212612467,
+    "mip_gap": 0.0,
+    "total_minutes": 171.73647829715708,
+    "total_fuel": 21.09063165556138,
+    "route_count": 30
+  },
+  "06": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 0
+  },
+  "07": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 16,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "08": {
+    "status": "INFEASIBLE",
+    "enumeration_cost": null,
+    "route_count": 16,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "09": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 556.0378722607229,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 340.81801634955116
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.8889576484586,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.253769174531719,
+            "service_start": 13.253769174531719,
+            "waiting": 0.0,
+            "departure": 18.25376917453172,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 2,
+            "arrival": 29.418467897552745,
+            "service_start": 29.418467897552745,
+            "waiting": 0.0,
+            "departure": 34.418467897552745,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 215.2198559111718
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 556.0378722607229,
+    "mip_gap": 0.0,
+    "total_minutes": 124.08433052594071,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "10": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 471.3125706002239,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          1,
+          0
+        ],
+        "mask": 1,
+        "capacity_tonnes": 2,
+        "minutes": 31.40440334822378,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.20220167411189,
+            "service_start": 13.20220167411189,
+            "waiting": 0.0,
+            "departure": 18.20220167411189,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 3.800762391433287,
+        "distance_km": 10.770329614269007,
+        "cost": 471.3125706002239
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 471.3125706002239,
+    "mip_gap": 0.0,
+    "total_minutes": 31.40440334822378,
+    "total_fuel": 3.800762391433287,
+    "route_count": 2
+  },
+  "11": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "allocation": [],
+    "certificate": true,
+    "enumeration_cost": 0.0,
+    "mip_gap": 0.0,
+    "total_minutes": 0.0,
+    "total_fuel": 0.0,
+    "route_count": 0
+  },
+  "12": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2014.6379721226447,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 52.48260026890569,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.20220167411189,
+            "service_start": 13.20220167411189,
+            "waiting": 0.0,
+            "departure": 18.20220167411189,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 2,
+            "arrival": 29.35569812594251,
+            "service_start": 29.35569812594251,
+            "waiting": 0.0,
+            "departure": 34.35569812594251,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 6.470821021025358,
+        "distance_km": 17.93498799259765,
+        "cost": 797.5937478034541
+      },
+      {
+        "vehicle": 3,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2014.6379721226447,
+    "mip_gap": 0.0,
+    "total_minutes": 123.67797314638781,
+    "total_fuel": 16.20666777624357,
+    "route_count": 44
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid time window"
+  },
+  "14": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 2238.764254249264,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096224,
+            "service_start": 19.514747585096224,
+            "waiting": 0.0,
+            "departure": 24.514747585096224,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "mask": 3,
+        "capacity_tonnes": 5,
+        "minutes": 139.63518847392686,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.253769174531717,
+            "service_start": 100,
+            "waiting": 86.74623082546829,
+            "departure": 105,
+            "earliest": 100,
+            "latest": 100
+          },
+          {
+            "customer": 2,
+            "arrival": 116.16469872302102,
+            "service_start": 116.16469872302102,
+            "waiting": 0.0,
+            "departure": 121.16469872302102,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 86.74623082546829,
+        "fuel_litres": 8.961113044654466,
+        "distance_km": 17.93498799259765,
+        "cost": 1021.7200299300737
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 2238.764254249264,
+    "mip_gap": 0.0,
+    "total_minutes": 210.83056135140896,
+    "total_fuel": 18.69695979987268,
+    "route_count": 30
+  },
+  "15": {
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 3067.759376540534,
+    "allocation": [
+      {
+        "vehicle": 1,
+        "route": [
+          0,
+          5,
+          2,
+          6,
+          0
+        ],
+        "mask": 50,
+        "capacity_tonnes": 5,
+        "minutes": 76.93491120604445,
+        "schedule": [
+          {
+            "customer": 5,
+            "arrival": 14.155212120155332,
+            "service_start": 14.155212120155332,
+            "waiting": 0.0,
+            "departure": 19.155212120155333,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 2,
+            "arrival": 33.31042424031067,
+            "service_start": 33.31042424031067,
+            "waiting": 0.0,
+            "departure": 38.31042424031067,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 6,
+            "arrival": 49.51462507575708,
+            "service_start": 49.51462507575708,
+            "waiting": 0.0,
+            "departure": 54.51462507575708,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 10.066967785391164,
+        "distance_km": 27.213142551833275,
+        "cost": 1232.584811307204
+      },
+      {
+        "vehicle": 2,
+        "route": [
+          0,
+          1,
+          0
+        ],
+        "mask": 1,
+        "capacity_tonnes": 2,
+        "minutes": 31.507538349063438,
+        "schedule": [
+          {
+            "customer": 1,
+            "arrival": 13.253769174531717,
+            "service_start": 13.253769174531717,
+            "waiting": 0.0,
+            "departure": 18.25376917453172,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 5.432070950476793,
+        "distance_km": 10.770329614269007,
+        "cost": 618.1303409141394
+      },
+      {
+        "vehicle": 3,
+        "route": [
+          0,
+          3,
+          4,
+          0
+        ],
+        "mask": 12,
+        "capacity_tonnes": 5,
+        "minutes": 71.19537287748211,
+        "schedule": [
+          {
+            "customer": 3,
+            "arrival": 19.514747585096227,
+            "service_start": 19.514747585096227,
+            "waiting": 0.0,
+            "departure": 24.514747585096227,
+            "earliest": 0,
+            "latest": 360
+          },
+          {
+            "customer": 4,
+            "arrival": 37.77345642803323,
+            "service_start": 37.77345642803323,
+            "waiting": 0.0,
+            "departure": 42.77345642803323,
+            "earliest": 0,
+            "latest": 360
+          }
+        ],
+        "waiting_minutes": 0.0,
+        "fuel_litres": 9.735846755218214,
+        "distance_km": 28.401501362462596,
+        "cost": 1217.0442243191906
+      }
+    ],
+    "certificate": true,
+    "enumeration_cost": 3067.759376540534,
+    "mip_gap": 0.0,
+    "total_minutes": 179.63782243258999,
+    "total_fuel": 25.23488549108617,
+    "route_count": 284
+  }
+}

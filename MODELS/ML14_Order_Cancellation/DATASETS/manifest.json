@@ -1,0 +1,11 @@
+{
+  "provenance": "Programmatically generated order-entry records and Bernoulli cancellation outcomes with nonlinear interactions and final-period shift. Prior history and stock are simulated proxies, not observed commercial records. Independent order IDs; no linkage to earlier trips.",
+  "seed": 144,
+  "files": {
+    "DATA_DICTIONARY.csv": "fe6b0e56ee4d059e3c3a641289c65843de653ff37d8837826bcef3084ca2d88c",
+    "validation.csv": "fb17ab87c8244e3fbda10ed645f36579082851d63383aab88bf1ed120b53b5d3",
+    "operational_records.csv": "fdb800432dad24cbeb212cbcbb6fa40f883f6398cd203f12a44f460dbcd3b1e7",
+    "test.csv": "8623d6d700c5653f37700f68d90e6bc07b581d30abbadcc69a1bf5ede9dee60e",
+    "train.csv": "204900a617b545d5889c6530a7e7d92299b0858bed78a2a9ab6ad8d9a025211b"
+  }
+}

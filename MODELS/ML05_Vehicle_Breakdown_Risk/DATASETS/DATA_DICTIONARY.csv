@@ -1,0 +1,11 @@
+variable,definition,role
+age_years,Vehicle age (years),input
+odometer_km,Odometer (km),input
+days_since_service,Days since last service,input
+engine_temp_c,Recent engine temperature (C),input
+vibration_mm_s,Recent vibration RMS (mm/s),input
+battery_voltage,12V battery resting voltage (V),input
+fault_count,Prior diagnostic fault count,input
+weekly_km,Prior seven-day distance (km),input
+vehicle_type,Vehicle class,input
+breakdown_next_7d,Breakdown within following seven days (0/1),target

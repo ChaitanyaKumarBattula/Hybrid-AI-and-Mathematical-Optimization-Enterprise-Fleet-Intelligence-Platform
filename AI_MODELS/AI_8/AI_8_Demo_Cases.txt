@@ -1,0 +1,108 @@
+FLEET INTELLIGENCE — AI_8 | INTELLIGENT MULTI-STOP DELIVERY OPTIMISATION
+Select Artificial Intelligence > Multi-Stop Delivery Optimisation; choose case, Reload Demo Data, Execute Hybrid AI.
+Generated planar stops and frozen leg predictions, not real roads or vehicle outcomes. Directed closures use origin>destination; comma-separated.
+
+01 — Normal multi-stop delivery
+Five stops and depot return.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=121.75316130558824; fuel L=25.091606263547547; total min=154.92780838315198; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+02 — Fuel priority
+Increase fuel objective weight.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=503.38140335478244; fuel L=25.091606263547547; total min=154.92780838315198; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 20, "time_weight": 0.01, "seed": 32}
+
+03 — Time priority
+Increase time objective weight.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=465.0343412120915; fuel L=25.091606263547547; total min=154.92780838315198; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 0.01, "time_weight": 3, "seed": 32}
+
+04 — Directed road closure
+Close one directed connection.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=123.21879786081212; fuel L=25.156682110182242; total min=159.16250510088463; gap %=0.0
+Tour: Depot -> S5 -> S4 -> S3 -> S2 -> S1 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "S1>S2", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+05 — Peak traffic
+Higher traffic and lower historical speed.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=182.46233617205013; fuel L=29.816697320367606; total min=310.04081403649104; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.95}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.95}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.95}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.95}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.95}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 900, "historical_speed_kph": 28, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.95, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+06 — Short shift
+No feasible tour within a ten-minute shift.
+Expected: INFEASIBLE_PROVEN
+Observed: INFEASIBLE_PROVEN; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 10, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+07 — Payload exceeded
+Operationally infeasible starting payload.
+Expected: INFEASIBLE_PROVEN
+Observed: INFEASIBLE_PROVEN; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+08 — Isolated stop
+Close every connection into one required stop.
+Expected: INFEASIBLE_PROVEN
+Observed: INFEASIBLE_PROVEN; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "Depot>S3,S1>S3,S2>S3,S4>S3,S5>S3", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+09 — Invalid coordinate
+Reject coordinates outside the supported region.
+Expected: REJECTED
+Observed: REJECTED; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": -1, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+10 — Single stop
+Boundary case with return to depot.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=32.496281879267; fuel L=6.891489559253754; total min=39.40604400501914; gap %=0.0
+Tour: Depot -> S1 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+11 — Nine stops
+Larger heuristic search; no exact reference.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=223.24682772560823; fuel L=45.82140769803971; total min=285.94201543829706; gap %=None
+Tour: Depot -> S1 -> S2 -> S6 -> S3 -> S7 -> S8 -> S9 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}, {"id": "S6", "x_km": 30, "y_km": 7, "payload_kg": 170, "service_minutes": 8, "traffic_index": 0.45}, {"id": "S7", "x_km": 34, "y_km": 22, "payload_kg": 140, "service_minutes": 8, "traffic_index": 0.6}, {"id": "S8", "x_km": 22, "y_km": 32, "payload_kg": 100, "service_minutes": 8, "traffic_index": 0.3}, {"id": "S9", "x_km": 5, "y_km": 34, "payload_kg": 130, "service_minutes": 8, "traffic_index": 0.55}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 900, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+12 — Asymmetric traffic
+Change one stop congestion observation.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=122.01412986584347; fuel L=25.139425677891193; total min=155.31950944056635; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.98}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+13 — Vehicle unavailable
+Prove operational infeasibility.
+Expected: INFEASIBLE_PROVEN
+Observed: INFEASIBLE_PROVEN; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": false, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+14 — Vehicle age comparison
+Change fuel model age observation only.
+Expected: FEASIBLE_REVIEW
+Observed: FEASIBLE_REVIEW; objective=126.94669486674782; fuel L=26.82278411726741; total min=154.92780838315198; gap %=0.0
+Tour: Depot -> S1 -> S2 -> S3 -> S4 -> S5 -> Depot
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 12, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}
+
+15 — No return road
+Close all inbound depot connections.
+Expected: INFEASIBLE_PROVEN
+Observed: INFEASIBLE_PROVEN; objective=None; fuel L=None; total min=None; gap %=None
+Tour: 
+Inputs: {"stops": [{"id": "S1", "x_km": 8, "y_km": 6, "payload_kg": 180, "service_minutes": 8, "traffic_index": 0.25}, {"id": "S2", "x_km": 16, "y_km": 4, "payload_kg": 220, "service_minutes": 8, "traffic_index": 0.65}, {"id": "S3", "x_km": 22, "y_km": 15, "payload_kg": 160, "service_minutes": 8, "traffic_index": 0.4}, {"id": "S4", "x_km": 10, "y_km": 23, "payload_kg": 210, "service_minutes": 8, "traffic_index": 0.7}, {"id": "S5", "x_km": 3, "y_km": 16, "payload_kg": 150, "service_minutes": 8, "traffic_index": 0.35}], "vehicle_type": "light_truck", "capacity_kg": 3500, "vehicle_age_years": 5, "vehicle_available": true, "shift_minutes": 480, "historical_speed_kph": 55, "departure_hour": 9, "weather": "clear", "road_type": "urban", "gradient_pct": 2, "depot_traffic": 0.3, "blocked_arcs": "S1>Depot,S2>Depot,S3>Depot,S4>Depot,S5>Depot", "fuel_weight": 3, "time_weight": 0.3, "seed": 32}

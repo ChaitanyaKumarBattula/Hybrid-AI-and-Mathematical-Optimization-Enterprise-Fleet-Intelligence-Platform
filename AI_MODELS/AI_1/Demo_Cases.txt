@@ -1,0 +1,63 @@
+FLEET INTELLIGENCE — AI_1 HYBRID INTELLIGENT ROUTE PLANNING
+12 executable demonstration cases. Use Artificial Intelligence > Intelligent Route Finding. Select case, review default inputs, Execute Hybrid AI.
+Generated road data; not field observations. Expected results are independent shortest-path checks, not actual travel times.
+
+01 — Normal delivery
+Three corridors; compare minimum predicted travel time with Dijkstra.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> D -> E -> F; time 32.11848237085023; reference match True
+
+02 — Depot departure
+Different origin; verify feasible route.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path B -> C -> F; time 27.05548272159016; reference match True
+
+03 — Equal alternatives
+Symmetric branches with identical features; either optimum acceptable.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> B -> C -> F; time 42.041568089578085; reference match True
+
+04 — One-way restriction
+Directed roads; no reverse traversal.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> D -> E -> F; time 32.11848237085023; reference match True
+
+05 — Regional network
+1,000 nodes; compare reference cost and expansions.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 2000}
+Observed: DEADLINE_MET; path 64 nodes; time 487.06912791687864; reference match True
+
+06 — Peak traffic
+Higher congestion on central corridor; compare off-peak result.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 17, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> B -> C -> F; time 42.57945036810353; reference match True
+
+07 — Heavy truck
+12-tonne truck cannot cross 8-tonne bridge.
+Inputs: {"vehicle_weight": 12, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 17, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> G -> H -> F; time 42.57945036810353; reference match True
+
+08 — Large network
+10,000 nodes; measure actual inference and search time.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 2000}
+Observed: DEADLINE_MET; path 199 nodes; time 1519.3136664990004; reference match True
+
+09 — Road closure
+Close central connection; search for legal detour.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A -> B -> C -> F; time 42.41996743452011; reference match True
+
+10 — Isolated destination
+Remove all incoming roads; report no route.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: UNREACHABLE; path ; time None; reference match True
+
+11 — Same location
+Zero travel and fuel; no road traversal.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: DEADLINE_MET; path A; time 0; reference match True
+
+12 — Invalid road data
+Negative distance must be rejected before inference.
+Inputs: {"vehicle_weight": 7, "load_fraction": 0.65, "vehicle_type": "truck", "weather": "clear", "departure_hour": 9, "vehicle_age_years": 4, "deadline": 90}
+Observed: REJECTED — Invalid road distance: must be positive and finite

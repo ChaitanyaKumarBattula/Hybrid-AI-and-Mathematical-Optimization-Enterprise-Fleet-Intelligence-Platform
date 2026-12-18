@@ -1,0 +1,17 @@
+OPT_09 — Multi-Objective Logistics Optimisation
+Generated operational inputs; INR, aggregate vehicle-minutes and illustrative kg CO2e.
+01 Normal trade-offs: PARETO_REVIEW; 5 distinct efficient vectors; lowest cost INR 3214.16
+02 High fuel price: PARETO_REVIEW; 2 distinct efficient vectors; lowest cost INR 5970.31
+03 Peak traffic: PARETO_REVIEW; 7 distinct efficient vectors; lowest cost INR 3239.60
+04 Express unavailable: PARETO_REVIEW; 8 distinct efficient vectors; lowest cost INR 3214.16
+05 Tight aggregate time budget: PARETO_REVIEW; 4 distinct efficient vectors; lowest cost INR 3546.61
+06 Tight carbon budget: PARETO_REVIEW; 3 distinct efficient vectors; lowest cost INR 3965.16
+07 Impossible budget: INFEASIBLE; 0 distinct efficient vectors
+08 Single shipment: PARETO_REVIEW; 2 distinct efficient vectors; lowest cost INR 1057.30
+09 Empty demand: PARETO_REVIEW; 1 distinct efficient vectors; lowest cost INR 0.00
+10 All alternatives unavailable: INFEASIBLE; 0 distinct efficient vectors
+11 Zero fuel price: PARETO_REVIEW; 14 distinct efficient vectors; lowest cost INR 180.00
+12 Equal alternatives: PARETO_REVIEW; 8 distinct efficient vectors; lowest cost INR 3214.16
+13 Invalid distance: REJECTED; 0 distinct efficient vectors
+14 Zero emission factor: PARETO_REVIEW; 5 distinct efficient vectors; lowest cost INR 3214.16
+15 Expanded shipment set: PARETO_REVIEW; 6 distinct efficient vectors; lowest cost INR 4358.39

@@ -1,0 +1,929 @@
+{
+  "01": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        4.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 2300.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -40.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      180.0,
+      200.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2300.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2300.0
+  },
+  "02": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.0,
+        6.0
+      ]
+    ],
+    "total_cost": 2180.0,
+    "unused_supply": [
+      5.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -40.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      180.0,
+      200.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2180.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2180.0
+  },
+  "03": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE"
+  },
+  "04": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        0.0,
+        5.0,
+        3.0
+      ],
+      [
+        4.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "total_cost": 2970.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -90.0
+    ],
+    "demand_shadow_price": [
+      300.0,
+      180.0,
+      250.0
+    ],
+    "lane_shadow_price": [
+      [
+        -180.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2970.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2970.0
+  },
+  "05": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE"
+  },
+  "06": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        -0.0,
+        4.0
+      ],
+      [
+        0.0,
+        5.0,
+        2.0
+      ]
+    ],
+    "total_cost": 2500.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -40.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      180.0,
+      250.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -50.0
+      ]
+    ],
+    "dual_objective": 2500.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2500.0
+  },
+  "07": {
+    "unit_cost": [
+      [
+        400.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        0.0,
+        5.0,
+        3.0
+      ],
+      [
+        4.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "total_cost": 2970.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -90.0
+    ],
+    "demand_shadow_price": [
+      300.0,
+      180.0,
+      250.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2970.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2970.0
+  },
+  "08": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        6.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 2180.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      6.0,
+      3.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -40.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      180.0,
+      200.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2180.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 2180.0
+  },
+  "09": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": "INFEASIBLE"
+  },
+  "10": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0
+      ]
+    ],
+    "total_cost": 0.0,
+    "unused_supply": [
+      8.0,
+      7.0
+    ],
+    "fulfilled_demand": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -0.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      140.0,
+      160.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 0.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 0.0
+  },
+  "11": {
+    "unit_cost": [
+      [
+        100.0,
+        100.0,
+        100.0
+      ],
+      [
+        100.0,
+        100.0,
+        100.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        4.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 1500.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -0.0
+    ],
+    "demand_shadow_price": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 1500.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 1500.0
+  },
+  "12": {
+    "unit_cost": [
+      [
+        120.0,
+        180.0,
+        250.0
+      ],
+      [
+        210.0,
+        140.0,
+        160.0
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.5,
+        3.5,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 2270.0,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.5,
+      4.5,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -40.0
+    ],
+    "demand_shadow_price": [
+      120.0,
+      180.0,
+      200.0
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 2270.0,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": null
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numeric input"
+  },
+  "14": {
+    "unit_cost": [
+      [
+        323.961170001029,
+        491.99289998108816,
+        797.9604933795074
+      ],
+      [
+        676.4232320901756,
+        382.38312508929243,
+        518.5779521446242
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        9.064940888934622,
+        13.866351110270584,
+        24.353799705755886
+      ],
+      [
+        20.729921426230025,
+        10.772583337301887,
+        15.936797873094408
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        4.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 6757.667117885506,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -109.60977489179572
+    ],
+    "demand_shadow_price": [
+      323.961170001029,
+      491.99289998108816,
+      628.1877270364199
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 6757.667117885506,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 6757.667117885506
+  },
+  "15": {
+    "unit_cost": [
+      [
+        391.94822666803867,
+        595.9905333081175,
+        980.6139911726766
+      ],
+      [
+        831.8976427869007,
+        463.1775001190566,
+        638.1039361928322
+      ]
+    ],
+    "predicted_reference_trip_litres": [
+      [
+        9.064940888934622,
+        13.866351110270584,
+        24.353799705755886
+      ],
+      [
+        20.729921426230025,
+        10.772583337301887,
+        15.936797873094408
+      ]
+    ],
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": "OPTIMAL_REVIEW",
+    "allocation": [
+      [
+        4.0,
+        4.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.0
+      ]
+    ],
+    "total_cost": 8243.556157180674,
+    "unused_supply": [
+      0.0,
+      0.0
+    ],
+    "fulfilled_demand": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "supply_shadow_price": [
+      -0.0,
+      -132.8130331890609
+    ],
+    "demand_shadow_price": [
+      391.94822666803867,
+      595.9905333081175,
+      770.9169693818931
+    ],
+    "lane_shadow_price": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "dual_objective": 8243.556157180674,
+    "duality_gap": 0.0,
+    "certificate": true,
+    "enumeration_cost": 8243.556157180674
+  }
+}

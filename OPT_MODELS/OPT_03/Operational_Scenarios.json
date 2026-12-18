@@ -1,0 +1,695 @@
+{
+  "01": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "02": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "03": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": false,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "04": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "05": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.95,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "06": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 10,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 10,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "07": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 20,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "08": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  "09": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 0,
+    "km_cost": 12,
+    "closed": []
+  },
+  "10": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "11": {
+    "customers": [],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "12": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      },
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "13": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": -1,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "14": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  },
+  "15": {
+    "customers": [
+      {
+        "x": 5,
+        "y": 2,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "demand": 2,
+        "service": 5
+      },
+      {
+        "x": 9,
+        "y": 10,
+        "demand": 3,
+        "service": 5
+      },
+      {
+        "x": 2,
+        "y": 6,
+        "demand": 1,
+        "service": 5
+      },
+      {
+        "x": 11,
+        "y": 3,
+        "demand": 1,
+        "service": 5
+      }
+    ],
+    "vehicles": [
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      },
+      {
+        "capacity": 6,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "truck"
+      },
+      {
+        "capacity": 5,
+        "shift": 480,
+        "available": true,
+        "vehicle_type": "light_truck"
+      }
+    ],
+    "traffic_index": 0.3,
+    "fuel_price": 90,
+    "km_cost": 12,
+    "closed": []
+  }
+}

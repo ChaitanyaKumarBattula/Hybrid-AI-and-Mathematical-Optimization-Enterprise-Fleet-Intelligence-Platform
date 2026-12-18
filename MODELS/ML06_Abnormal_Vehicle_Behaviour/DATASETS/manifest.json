@@ -1,0 +1,12 @@
+{
+  "provenance": "Programmatically generated telemetry linked to first 40 weeks of ML05 fictional fleet records. Controlled abnormal events injected with varying severity; labels excluded from fitting. Not measured telemetry. Same fleet across chronological splits.",
+  "seed": 46,
+  "files": {
+    "DATA_DICTIONARY.csv": "1f33e5ce563c721ecc2f518e2e393912de95324fa92730b4dda8810850e99364",
+    "fleet_reference.csv": "cb9ec96c8690c8666a009de721feb4886d57fe29bc0453a9903b0ab7526c022f",
+    "operational_records.csv": "b773637d5fd269b7a3246b3c0b50e2dd3c6cfb53412c8332cbed2a2f3a613c00",
+    "test.csv": "8f08301454223c89739c3f8bc2f6a0ac50b93e45f56c21559a831d1ce624d1ba",
+    "train.csv": "7b54d1898afd5eb4275aaa060f058209bd6be3b4f73c3ecf0de71471c7604598",
+    "validation.csv": "794de3eeb781894f30c41cc1533643c3790b72d14cbfef2cbb4a344a8f4f0783"
+  }
+}

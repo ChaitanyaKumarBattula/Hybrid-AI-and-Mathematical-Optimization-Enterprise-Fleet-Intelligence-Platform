@@ -1,0 +1,10 @@
+{
+  "provenance": "Programmatically generated operational trip records copied from ML01; identical chronological splits. Not commercial observations.",
+  "files": {
+    "DATA_DICTIONARY.csv": "9fcbac0d230187312312ac778904752b0e708b3cdc03452d8840aa33c3fcdcca",
+    "validation.csv": "8a66a733b6a1f584dc36b16267a88bd05f13ccbecc63c98e050c6d0d951ed901",
+    "operational_records.csv": "1334bb0828dd80fe81efaf7682a15d0cf36acab7de5e8902a33946642d637008",
+    "test.csv": "b223155d53946aede9c5d3d4655a3cad7b747a78be917ac5e77126afd8ab022b",
+    "train.csv": "cef9d9a709843cd5693d3dbaad31e2b56384bc20a2618cfb92ac4907d2fe9b45"
+  }
+}

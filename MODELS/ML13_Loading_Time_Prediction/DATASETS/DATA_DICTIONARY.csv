@@ -1,0 +1,13 @@
+field,role,description
+parcel_count,input,Number of packages
+total_weight_kg,input,Shipment weight in kg
+load_fraction,input,Capacity fraction at loading
+staff_count,input,Available loading workers
+queue_length,input,Queued vehicles at loading
+departure_hour,input,Scheduled departure hour
+vehicle_type,input,Vehicle category
+depot_id,input,Fictional depot identifier
+handling_type,input,Cargo handling category
+loading_minutes,target,Generated loading and queue duration in minutes
+trip_id,identifier,Excluded from training
+departure_time,identifier,Chronological partition

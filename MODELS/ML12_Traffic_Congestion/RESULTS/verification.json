@@ -1,0 +1,6 @@
+{
+  "supplied_reload": "passed",
+  "local_reload": "passed",
+  "same_test_metrics": true,
+  "same_artifact_hash": true
+}

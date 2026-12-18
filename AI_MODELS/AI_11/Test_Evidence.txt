@@ -1,0 +1,33 @@
+Test runs on modified V34 baseline; Python 3.13 Linux.
+.........................................................                [100%]
+=============================== warnings summary ===============================
+WEB_APP/tests/test_hybrid10.py: 18 warnings
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+57 passed, 18 warnings in 8.48s
+Exception ignored in: <function Booster.__del__ at 0x7f3732647ec0>
+Traceback (most recent call last):
+  File "/opt/pyvenv/lib/python3.13/site-packages/xgboost/core.py", line 2092, in __del__
+AttributeError: 'NoneType' object has no attribute 'XGBoosterFree'
+
+........................................................................ [ 61%]
+.............................................                            [100%]
+=============================== warnings summary ===============================
+WEB_APP/tests/test_web.py: 1 warning
+WEB_APP/tests/test_hybrid3.py: 16 warnings
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+117 passed, 17 warnings in 10.60s
+Exception ignored in: <function Booster.__del__ at 0x7fec4405ba60>
+Traceback (most recent call last):
+  File "/opt/pyvenv/lib/python3.13/site-packages/xgboost/core.py", line 2092, in __del__
+AttributeError: 'NoneType' object has no attribute 'XGBoosterFree'
+
+........................................................................ [ 71%]
+.............................                                            [100%]
+101 passed in 30.99s
+

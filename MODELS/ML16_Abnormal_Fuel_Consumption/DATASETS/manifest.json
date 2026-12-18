@@ -1,0 +1,11 @@
+{
+  "seed": 61,
+  "provenance": "Programmatically generated ML04 trip records with controlled fuel-rate perturbations; no measured fleet data. Labels excluded from fitting. Chronological splits.",
+  "files": {
+    "DATA_DICTIONARY.csv": "c4b862606efd324fc52af182f815cfa8c97a60498ad1c9b57c58178d3478fe79",
+    "operational_records.csv": "a4a60d7ce4c9e6b099b084f8c260fee5ffd86ec04e1078777af065deeb6e0d73",
+    "test.csv": "2af9abbc72a551355f17aff6e6969cc671043f3f2bcdfeac962c12ba6137f16a",
+    "train.csv": "d9303e918cd1ad8004c0fce10ca6858d3ab4705c2d92e9c4d085402c72ccbea5",
+    "validation.csv": "8fc2c177b1ce08f104fc9e622f41ab95ce98daa13c16f58dc2706518f24a6e7e"
+  }
+}

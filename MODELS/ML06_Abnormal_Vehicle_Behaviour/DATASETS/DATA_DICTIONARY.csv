@@ -1,0 +1,12 @@
+variable,definition,role
+engine_temp_c,Engine temperature (C),input
+vibration_mm_s,Vibration RMS (mm/s),input
+battery_voltage,Resting battery voltage (V),input
+brake_events_per_100km,Hard braking events per 100 km,input
+idle_fraction,Idle time fraction,input
+rpm_variation,Engine RPM standard deviation,input
+fuel_rate_lph,Fuel rate (litres/hour),input
+injected_event,Injected abnormal event flag,evaluation
+event_type,Injected event category,evaluation
+vehicle_id,Fleet identifier,identifier
+inspection_date,Observation date,time

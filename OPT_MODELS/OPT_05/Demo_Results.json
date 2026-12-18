@@ -1,0 +1,603 @@
+{
+  "01": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 27,
+    "pruned_nodes": 13,
+    "reference_cost": 1064.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1064.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1,
+          3
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 456
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 2,
+    "shifts_covered": 4
+  },
+  "02": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 13,
+    "pruned_nodes": 3,
+    "reference_cost": 1368.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1368.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          1,
+          3
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 3,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 760
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 2,
+    "shifts_covered": 4
+  },
+  "03": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295193
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 19,
+    "pruned_nodes": 7,
+    "reference_cost": 1216.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1216.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 228
+      },
+      {
+        "driver": 3,
+        "shifts": [
+          3
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 380
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 3,
+    "shifts_covered": 4
+  },
+  "04": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 19,
+    "pruned_nodes": 7,
+    "reference_cost": 1216.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1216.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 228
+      },
+      {
+        "driver": 3,
+        "shifts": [
+          3
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 380
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 3,
+    "shifts_covered": 4
+  },
+  "05": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 17,
+    "pruned_nodes": 7,
+    "reference_cost": 1216.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1216.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          1,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          3
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 228
+      },
+      {
+        "driver": 3,
+        "shifts": [
+          2
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 380
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 3,
+    "shifts_covered": 4
+  },
+  "06": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 1,
+    "pruned_nodes": 1,
+    "reference_cost": null,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true
+  },
+  "07": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 1,
+    "pruned_nodes": 1,
+    "reference_cost": null,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true
+  },
+  "08": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295193
+    },
+    "shift_minutes": [],
+    "search_nodes": 1,
+    "pruned_nodes": 0,
+    "reference_cost": 0.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 2,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 0,
+    "shifts_covered": 0
+  },
+  "09": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76
+    ],
+    "search_nodes": 4,
+    "pruned_nodes": 2,
+    "reference_cost": 228.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 228.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1
+        ],
+        "minutes": 76,
+        "overtime": 0,
+        "cost": 228
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 1,
+    "shifts_covered": 1
+  },
+  "10": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 31,
+    "pruned_nodes": 15,
+    "reference_cost": 5610.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 5610.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          3
+        ],
+        "minutes": 152,
+        "overtime": 107,
+        "cost": 3390
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1
+        ],
+        "minutes": 76,
+        "overtime": 31,
+        "cost": 1065
+      },
+      {
+        "driver": 3,
+        "shifts": [
+          4
+        ],
+        "minutes": 76,
+        "overtime": 31,
+        "cost": 1155
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 3,
+    "shifts_covered": 4
+  },
+  "11": {
+    "predicted_one_way_minutes": {
+      "light": 42.56388911442841,
+      "heavy": 43.04333478882342
+    },
+    "shift_minutes": [
+      101,
+      102,
+      101,
+      102
+    ],
+    "search_nodes": 31,
+    "pruned_nodes": 15,
+    "reference_cost": 1560.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1560.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 204,
+        "overtime": 24,
+        "cost": 888
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1,
+          3
+        ],
+        "minutes": 202,
+        "overtime": 22,
+        "cost": 672
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 2,
+    "shifts_covered": 4
+  },
+  "12": {
+    "status": "REJECTED",
+    "reason": "Invalid number"
+  },
+  "13": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295193
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 1,
+    "pruned_nodes": 1,
+    "reference_cost": null,
+    "reference_solver_status": 2,
+    "status": "INFEASIBLE",
+    "certificate": true
+  },
+  "14": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602944,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 27,
+    "pruned_nodes": 13,
+    "reference_cost": 1064.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 1064.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 608
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1,
+          3
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 456
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 2,
+    "shifts_covered": 4
+  },
+  "15": {
+    "predicted_one_way_minutes": {
+      "light": 30.123022902602948,
+      "heavy": 30.366258935295185
+    },
+    "shift_minutes": [
+      76,
+      76,
+      76,
+      76
+    ],
+    "search_nodes": 61,
+    "pruned_nodes": 40,
+    "reference_cost": 760.0,
+    "reference_solver_status": 0,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 760.0,
+    "allocation": [
+      {
+        "driver": 1,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 2,
+        "shifts": [
+          1,
+          3
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 456
+      },
+      {
+        "driver": 3,
+        "shifts": [],
+        "minutes": 0,
+        "overtime": 0,
+        "cost": 0
+      },
+      {
+        "driver": 4,
+        "shifts": [
+          2,
+          4
+        ],
+        "minutes": 152,
+        "overtime": 0,
+        "cost": 304
+      }
+    ],
+    "certificate": true,
+    "drivers_used": 2,
+    "shifts_covered": 4
+  }
+}

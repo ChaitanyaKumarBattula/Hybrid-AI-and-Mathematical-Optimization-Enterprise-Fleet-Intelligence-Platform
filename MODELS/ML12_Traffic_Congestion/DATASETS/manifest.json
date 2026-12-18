@@ -1,0 +1,10 @@
+{
+  "provenance": "Programmatically generated upstream observations and downstream congestion classes linked to ML01 trip IDs; not measured traffic.",
+  "files": {
+    "DATA_DICTIONARY.csv": "e25c4d556124551378afc2df58574f0f745d615cf9f5c38ca9c5979997e074b6",
+    "validation.csv": "24744747a6332395a4c7feadb8098e59d7a1d5b415bc51e6bc60a32bf6ec5a14",
+    "operational_records.csv": "f360475db425bde93515b7b428457c8dfdb4a634ebdfb058b81386cc8522a5a4",
+    "test.csv": "3d07982026c3cceb36c9e06800ad4fff5a5388c1ff09bf4461f737d490ded387",
+    "train.csv": "f4c82b17ca092a9ed7be0a1f74817a3518debe16dd3dde9e6586a3d51aae768d"
+  }
+}

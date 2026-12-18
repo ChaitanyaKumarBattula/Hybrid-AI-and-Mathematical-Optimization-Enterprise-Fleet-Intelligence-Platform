@@ -1,0 +1,769 @@
+{
+  "01": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "02": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": false,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "03": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 10,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "04": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 60,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "05": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "06": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": false,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": false,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "07": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 60,
+        "max_minutes": 60,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 60,
+        "max_minutes": 60,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 60,
+        "max_minutes": 60,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "08": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": []
+  },
+  "09": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      }
+    ]
+  },
+  "10": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 45,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 30
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 45,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 30
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 45,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 30
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "11": {
+    "traffic_index": 0.95,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "12": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": -1,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "13": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": false,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": false,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": false,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "14": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 136,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  },
+  "15": {
+    "traffic_index": 0.2,
+    "distance_km": 15,
+    "rest_minutes": 60,
+    "drivers": [
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 4,
+        "overtime_rate": 7
+      },
+      {
+        "available": true,
+        "licence": "light",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 3,
+        "overtime_rate": 6
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 180,
+        "max_minutes": 360,
+        "rate": 5,
+        "overtime_rate": 8
+      },
+      {
+        "available": true,
+        "licence": "heavy",
+        "regular_minutes": 240,
+        "max_minutes": 400,
+        "rate": 2,
+        "overtime_rate": 4
+      }
+    ],
+    "shifts": [
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 0,
+        "service": 15,
+        "licence": "heavy"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "light"
+      },
+      {
+        "start": 240,
+        "service": 15,
+        "licence": "heavy"
+      }
+    ]
+  }
+}

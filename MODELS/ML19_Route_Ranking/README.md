@@ -1,0 +1,2 @@
+# ML19 — Intelligent Route Ranking
+LambdaMART via LightGBM 4.6.0. Five alternatives per request; group-level disjoint splits. Relevance is programmatically generated using a utility function, not commercial observations. Baseline outperforms learned ranking; experimental only. Root options 78–81. Native LightGBM text model; verify using engine.py verify --source supplied. Local training does not overwrite supplied artifacts. Notebook executes from module directory. Windows untested.

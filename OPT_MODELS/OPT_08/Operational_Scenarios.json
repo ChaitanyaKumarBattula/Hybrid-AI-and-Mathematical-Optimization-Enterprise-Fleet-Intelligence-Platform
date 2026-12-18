@@ -1,0 +1,839 @@
+{
+  "01": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "02": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 6
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "03": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": false,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "04": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 3,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 3,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 3,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "05": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 500,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "06": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": true
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "07": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": false,
+        "mandatory": true
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "08": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        null,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "09": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        null,
+        12,
+        35
+      ],
+      [
+        null,
+        15,
+        10
+      ],
+      [
+        null,
+        18,
+        18
+      ]
+    ]
+  },
+  "10": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [],
+    "unit_costs": [
+      [],
+      [],
+      []
+    ]
+  },
+  "11": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      }
+    ],
+    "unit_costs": [
+      [
+        10
+      ],
+      [
+        30
+      ],
+      [
+        18
+      ]
+    ]
+  },
+  "12": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        10,
+        10
+      ],
+      [
+        10,
+        10,
+        10
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ]
+  },
+  "13": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": -1,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "14": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4.5
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35
+      ],
+      [
+        30,
+        15,
+        10
+      ],
+      [
+        18,
+        18,
+        18
+      ]
+    ]
+  },
+  "15": {
+    "facilities": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false
+      },
+      {
+        "id": "D4",
+        "capacity": 10,
+        "fixed_cost": 140,
+        "available": true,
+        "mandatory": false
+      }
+    ],
+    "customers": [
+      {
+        "id": "C1",
+        "demand": 4
+      },
+      {
+        "id": "C2",
+        "demand": 3
+      },
+      {
+        "id": "C3",
+        "demand": 5
+      },
+      {
+        "id": "C4",
+        "demand": 2
+      },
+      {
+        "id": "C5",
+        "demand": 3
+      },
+      {
+        "id": "C6",
+        "demand": 2
+      }
+    ],
+    "unit_costs": [
+      [
+        10,
+        12,
+        35,
+        20,
+        30,
+        15
+      ],
+      [
+        30,
+        15,
+        10,
+        12,
+        20,
+        30
+      ],
+      [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      [
+        15,
+        25,
+        20,
+        10,
+        8,
+        10
+      ]
+    ]
+  }
+}

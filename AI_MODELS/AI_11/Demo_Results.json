@@ -1,0 +1,682 @@
+{
+  "01": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 3,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 53.102372872661526,
+    "chosen_exact_cost": 53.102372872661526,
+    "regret": 0.0,
+    "greedy_expected_cost": 53.102372872661526,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 7,
+        "estimated_cost": 184.44340105094028,
+        "exact_cost": 90.88237287266153
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 24,
+        "estimated_cost": 148.9079751005106,
+        "exact_cost": 74.30237287266152
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 9,
+        "estimated_cost": 196.5146373988458,
+        "exact_cost": 61.10237287266153
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7960,
+        "estimated_cost": 53.616025105812994,
+        "exact_cost": 53.102372872661526
+      }
+    ],
+    "visited_states": 26,
+    "exact_states": 56
+  },
+  "02": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 3,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 66.95516579596453,
+    "chosen_exact_cost": 66.95516579596453,
+    "regret": 0.0,
+    "greedy_expected_cost": 66.95516579596453,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 9,
+        "estimated_cost": 223.24886049473426,
+        "exact_cost": 113.37516579596452
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 10,
+        "estimated_cost": 226.35916972746287,
+        "exact_cost": 90.55516579596453
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 20,
+        "estimated_cost": 200.04396953088798,
+        "exact_cost": 74.95516579596452
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7961,
+        "estimated_cost": 67.38040143084133,
+        "exact_cost": 66.95516579596453
+      }
+    ],
+    "visited_states": 23,
+    "exact_states": 56
+  },
+  "03": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 3,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 23.08798820550501,
+    "chosen_exact_cost": 23.08798820550501,
+    "regret": 0.0,
+    "greedy_expected_cost": 23.08798820550501,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 54,
+        "estimated_cost": 59.48087738561605,
+        "exact_cost": 47.08798820550501
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 126,
+        "estimated_cost": 45.39440096632251,
+        "exact_cost": 39.08798820550501
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 428,
+        "estimated_cost": 33.654418185533096,
+        "exact_cost": 31.087988205505013
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7392,
+        "estimated_cost": 23.087988205505535,
+        "exact_cost": 23.08798820550501
+      }
+    ],
+    "visited_states": 12,
+    "exact_states": 56
+  },
+  "04": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 85.20692518335845,
+    "fuel_litres": 8.877583156801371,
+    "trip_slots": 2,
+    "dispatch_now": 1,
+    "routine_now": 1,
+    "urgent_now": 0,
+    "idle_reserved": 2,
+    "exact_optimal_actions": [
+      1
+    ],
+    "exact_optimal_cost": 214.00508952137173,
+    "chosen_exact_cost": 214.00508952137173,
+    "regret": 0.0,
+    "greedy_expected_cost": 351.60298713068374,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 2,
+        "estimated_cost": 445.26549894080824,
+        "exact_cost": 256.3250895213717
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 7972,
+        "estimated_cost": 215.82487584372817,
+        "exact_cost": 214.00508952137173
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 24,
+        "estimated_cost": 311.1175129768071,
+        "exact_cost": 259.36161213068374
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 2,
+        "estimated_cost": 468.26549894080824,
+        "exact_cost": 351.60298713068374
+      }
+    ],
+    "visited_states": 43,
+    "exact_states": 124
+  },
+  "05": {
+    "status": "HOLD_REVIEW",
+    "travel_minutes": 29.825428520513057,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 0,
+    "routine_now": 0,
+    "urgent_now": 0,
+    "idle_reserved": 3,
+    "exact_optimal_actions": [
+      0
+    ],
+    "exact_optimal_cost": 411.1150773372522,
+    "chosen_exact_cost": 411.1150773372522,
+    "regret": 0.0,
+    "greedy_expected_cost": 424.8189829812922,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 7972,
+        "estimated_cost": 419.68363226634887,
+        "exact_cost": 411.1150773372522
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 8,
+        "estimated_cost": 542.4818348770702,
+        "exact_cost": 415.68304588526547
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 13,
+        "estimated_cost": 523.8570299603931,
+        "exact_cost": 420.2510144332789
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7,
+        "estimated_cost": 547.1380565640974,
+        "exact_cost": 424.8189829812922
+      }
+    ],
+    "visited_states": 39,
+    "exact_states": 56
+  },
+  "06": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 0,
+    "urgent_now": 3,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 113.97036107816655,
+    "chosen_exact_cost": 113.97036107816655,
+    "regret": 0.0,
+    "greedy_expected_cost": 113.97036107816655,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 1,
+        "estimated_cost": 540.2639646165151,
+        "exact_cost": 409.8081860613407
+      },
+      {
+        "dispatch": 1,
+        "routine": 0,
+        "urgent": 1,
+        "visits": 2,
+        "estimated_cost": 388.76396461651507,
+        "exact_cost": 281.568585237542
+      },
+      {
+        "dispatch": 2,
+        "routine": 0,
+        "urgent": 2,
+        "visits": 4,
+        "estimated_cost": 311.76396461651507,
+        "exact_cost": 182.29947315785427
+      },
+      {
+        "dispatch": 3,
+        "routine": 0,
+        "urgent": 3,
+        "visits": 7993,
+        "estimated_cost": 116.65181753989654,
+        "exact_cost": 113.97036107816655
+      }
+    ],
+    "visited_states": 27,
+    "exact_states": 45
+  },
+  "07": {
+    "status": "HOLD_REVIEW",
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 0,
+    "routine_now": 0,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      0
+    ],
+    "exact_optimal_cost": 1029.0,
+    "chosen_exact_cost": 1029.0,
+    "regret": 0.0,
+    "greedy_expected_cost": 1029.0,
+    "greedy_dispatch": 0,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 8000,
+        "estimated_cost": 1023.9225,
+        "exact_cost": 1029.0
+      }
+    ],
+    "visited_states": 10,
+    "exact_states": 9
+  },
+  "08": {
+    "status": "HOLD_REVIEW",
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 0,
+    "routine_now": 0,
+    "urgent_now": 0,
+    "idle_reserved": 3,
+    "exact_optimal_actions": [
+      0
+    ],
+    "exact_optimal_cost": 30.014384667156516,
+    "chosen_exact_cost": 30.014384667156516,
+    "regret": 0.0,
+    "greedy_expected_cost": 30.014384667156516,
+    "greedy_dispatch": 0,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 8000,
+        "estimated_cost": 30.567520604248386,
+        "exact_cost": 30.014384667156516
+      }
+    ],
+    "visited_states": 12,
+    "exact_states": 14
+  },
+  "09": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.82542852051305,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 1,
+    "routine_now": 1,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      1
+    ],
+    "exact_optimal_cost": 459.9288934425697,
+    "chosen_exact_cost": 459.9288934425697,
+    "regret": 0.0,
+    "greedy_expected_cost": 459.9288934425697,
+    "greedy_dispatch": 1,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 1,
+        "estimated_cost": 854.087988205505,
+        "exact_cost": 508.1479882055051
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 7999,
+        "estimated_cost": 463.1275574344607,
+        "exact_cost": 459.9288934425697
+      }
+    ],
+    "visited_states": 21,
+    "exact_states": 37
+  },
+  "10": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 3,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 23.08798820550501,
+    "chosen_exact_cost": 23.08798820550501,
+    "regret": 0.0,
+    "greedy_expected_cost": 23.08798820550501,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 14,
+        "estimated_cost": 99.0,
+        "exact_cost": 99.0
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 29,
+        "estimated_cost": 73.69599606850169,
+        "exact_cost": 73.69599606850167
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 102,
+        "estimated_cost": 48.39199213700339,
+        "exact_cost": 48.39199213700334
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7855,
+        "estimated_cost": 23.087988205506154,
+        "exact_cost": 23.08798820550501
+      }
+    ],
+    "visited_states": 1,
+    "exact_states": 0
+  },
+  "11": {
+    "status": "REJECTED",
+    "error": "Invalid distance_km; expected 0.1 to 150"
+  },
+  "12": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 1,
+    "routine_now": 1,
+    "urgent_now": 0,
+    "idle_reserved": 2,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 73.11196265076586,
+    "chosen_exact_cost": 94.31196265076588,
+    "regret": 21.200000000000017,
+    "greedy_expected_cost": 73.11196265076586,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 10,
+        "estimated_cost": 194.40316383021536,
+        "exact_cost": 110.89196265076586
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 7931,
+        "estimated_cost": 96.3143320675708,
+        "exact_cost": 94.31196265076588
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 42,
+        "estimated_cost": 148.06929851149104,
+        "exact_cost": 81.11196265076586
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 17,
+        "estimated_cost": 166.77831431998698,
+        "exact_cost": 73.11196265076586
+      }
+    ],
+    "visited_states": 52,
+    "exact_states": 136
+  },
+  "13": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 1,
+    "routine_now": 1,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      1
+    ],
+    "exact_optimal_cost": 128.51148495234924,
+    "chosen_exact_cost": 128.51148495234924,
+    "regret": 0.0,
+    "greedy_expected_cost": 128.51148495234924,
+    "greedy_dispatch": 1,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 11,
+        "estimated_cost": 316.606525082236,
+        "exact_cost": 158.480597032037
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 7989,
+        "estimated_cost": 131.59751866288374,
+        "exact_cost": 128.51148495234924
+      }
+    ],
+    "visited_states": 27,
+    "exact_states": 37
+  },
+  "14": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 8.12516571048027,
+    "trip_slots": 1,
+    "dispatch_now": 3,
+    "routine_now": 3,
+    "urgent_now": 0,
+    "idle_reserved": 0,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 56.063643402313865,
+    "chosen_exact_cost": 56.063643402313865,
+    "regret": 0.0,
+    "greedy_expected_cost": 56.063643402313865,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 7,
+        "estimated_cost": 187.44758854479045,
+        "exact_cost": 93.84364340231387
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 24,
+        "estimated_cost": 151.6260494997084,
+        "exact_cost": 77.26364340231386
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 9,
+        "estimated_cost": 199.70956695579758,
+        "exact_cost": 64.06364340231386
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 7960,
+        "estimated_cost": 56.629206233600044,
+        "exact_cost": 56.063643402313865
+      }
+    ],
+    "visited_states": 26,
+    "exact_states": 56
+  },
+  "15": {
+    "status": "DISPATCH_REVIEW",
+    "travel_minutes": 29.825428520513046,
+    "fuel_litres": 7.69599606850167,
+    "trip_slots": 1,
+    "dispatch_now": 2,
+    "routine_now": 2,
+    "urgent_now": 0,
+    "idle_reserved": 1,
+    "exact_optimal_actions": [
+      3
+    ],
+    "exact_optimal_cost": 69.26396461651503,
+    "chosen_exact_cost": 77.26396461651504,
+    "regret": 8.000000000000014,
+    "greedy_expected_cost": 69.26396461651503,
+    "greedy_dispatch": 3,
+    "actions": [
+      {
+        "dispatch": 0,
+        "routine": 0,
+        "urgent": 0,
+        "visits": 8,
+        "estimated_cost": 192.14396953088794,
+        "exact_cost": 117.26396461651504
+      },
+      {
+        "dispatch": 1,
+        "routine": 1,
+        "urgent": 0,
+        "visits": 6,
+        "estimated_cost": 199.18396789276366,
+        "exact_cost": 93.26396461651503
+      },
+      {
+        "dispatch": 2,
+        "routine": 2,
+        "urgent": 0,
+        "visits": 7977,
+        "estimated_cost": 77.67913022697678,
+        "exact_cost": 77.26396461651504
+      },
+      {
+        "dispatch": 3,
+        "routine": 3,
+        "urgent": 0,
+        "visits": 9,
+        "estimated_cost": 214.9884112451252,
+        "exact_cost": 69.26396461651503
+      }
+    ],
+    "visited_states": 16,
+    "exact_states": 56
+  }
+}

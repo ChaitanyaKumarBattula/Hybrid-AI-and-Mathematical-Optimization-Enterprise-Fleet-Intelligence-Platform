@@ -1,0 +1,48 @@
+{
+  "baseline": "V47 Operational Modules",
+  "release": "V48 Enterprise Centres",
+  "files": [
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/main.py",
+      "operation": "replace",
+      "previous_sha256": "9db5b35dc6f3c531f581ca2b6b32bfae7aa5bb8104da2922bd7bc49d907533ba",
+      "sha256": "c59ccd4670cd893aedf46bf7a473ba92b707b1996a9e124fa0550d47a37a8e38"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/centres.py",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "4f52a87e0dd336067e16b7fa7e58e93f2214a54d7978b8a559d77cd9f11c3e36"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/centres.html",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "22573f4a5dcbc888347f745376dae396bab5fa41228aa3a370729b8c5c127dd4"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/templates/engineering.html",
+      "operation": "replace",
+      "previous_sha256": "5f74ba0463413b8b3c42a85b27955393f699f2dc2f1cfc2441ef99646592c4eb",
+      "sha256": "c7ea7be4b75ae82a6298c81d427ffeeca8bc8cc8ee3b05199347c1fa8fc43def"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/static/centres.js",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "c25f4feaaf7a3d94a4f23cab084064f3a5729070c69627c836d00f854dd7b54d"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_ai.py",
+      "operation": "replace",
+      "previous_sha256": "abfef1faebcd063d8a39c7379f3b944ecda7412dacf204636c72f17449a442cb",
+      "sha256": "21ee239dcdab49a6df40860f24b213df8e37a4c2db81f156ce1b1092f7400902"
+    },
+    {
+      "path": "Fleet_Optimisation_Platform/WEB_APP/tests/test_centres.py",
+      "operation": "add",
+      "previous_sha256": null,
+      "sha256": "c17bef9b53fca6bb6304e2b766778abf4f8851f6320e9aa9e0700c37b4de1196"
+    }
+  ]
+}

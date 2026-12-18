@@ -1,0 +1,199 @@
+{
+  "dataset_manifest": "ab4981e76f7c1bf831922f2b4968dd2e45c7ee9bc2414acd18893efde3f66f66",
+  "metrics": {
+    "configuration": {
+      "alpha": 0.08,
+      "gamma": 0.9,
+      "validation_mean_reward": 214.975,
+      "validation_seed_sd": 3.237024010483157
+    },
+    "possible_state_actions": 312,
+    "runs": 15,
+    "runtime_seconds": 6.340605766999943,
+    "seed_test": [
+      {
+        "fleet_shifts": 40.254,
+        "lost": 1.916,
+        "reward": 225.965,
+        "reward_se": 3.1442565494083,
+        "reward_std": 70.30771383175886,
+        "seed": 22,
+        "served": 118.868,
+        "terminal_backlog": 5.624,
+        "waiting": 11.076
+      },
+      {
+        "fleet_shifts": 39.182,
+        "lost": 2.184,
+        "reward": 224.036,
+        "reward_se": 3.0427915750406362,
+        "reward_std": 68.03888803154516,
+        "seed": 42,
+        "served": 118.498,
+        "terminal_backlog": 5.726,
+        "waiting": 14.234
+      },
+      {
+        "fleet_shifts": 39.988,
+        "lost": 2.03,
+        "reward": 223.887,
+        "reward_se": 2.983874406698429,
+        "reward_std": 66.72146009699541,
+        "seed": 62,
+        "served": 118.666,
+        "terminal_backlog": 5.712,
+        "waiting": 12.442
+      },
+      {
+        "fleet_shifts": 37.588,
+        "lost": 2.458,
+        "reward": 219.338,
+        "reward_se": 3.0929205983431434,
+        "reward_std": 69.15980706904593,
+        "seed": 82,
+        "served": 117.966,
+        "terminal_backlog": 5.984,
+        "waiting": 20.696
+      },
+      {
+        "fleet_shifts": 40.672,
+        "lost": 2.226,
+        "reward": 218.78,
+        "reward_se": 3.014484937576858,
+        "reward_std": 67.40593237571065,
+        "seed": 102,
+        "served": 118.542,
+        "terminal_backlog": 5.64,
+        "waiting": 12.224
+      }
+    ],
+    "selected_seed": 22,
+    "stress": {
+      "Fixed 1": {
+        "fleet_shifts": 24.0,
+        "lost": 92.92,
+        "reward": -721.708,
+        "reward_se": 9.1918244514074,
+        "reward_std": 205.5354431059166,
+        "served": 67.892,
+        "terminal_backlog": 11.932,
+        "waiting": 202.504
+      },
+      "Fixed 2": {
+        "fleet_shifts": 48.0,
+        "lost": 35.362,
+        "reward": -93.193,
+        "reward_se": 7.087217352501841,
+        "reward_std": 158.47499771510206,
+        "served": 127.886,
+        "terminal_backlog": 9.496,
+        "waiting": 85.71
+      },
+      "Fixed 3": {
+        "fleet_shifts": 72.0,
+        "lost": 9.248,
+        "reward": 144.235,
+        "reward_se": 3.3368868992455694,
+        "reward_std": 74.61505939941586,
+        "served": 155.818,
+        "terminal_backlog": 7.678,
+        "waiting": 18.366
+      },
+      "Greedy backlog": {
+        "fleet_shifts": 57.678,
+        "lost": 9.302,
+        "reward": 221.248,
+        "reward_se": 2.4614879316534033,
+        "reward_std": 55.04054340972367,
+        "served": 155.752,
+        "terminal_backlog": 7.69,
+        "waiting": 19.146
+      },
+      "Q-learning": {
+        "fleet_shifts": 56.344,
+        "lost": 9.928,
+        "reward": 211.961,
+        "reward_se": 2.3689410548687966,
+        "reward_std": 52.97113233376688,
+        "served": 154.872,
+        "terminal_backlog": 7.944,
+        "waiting": 25.378
+      }
+    },
+    "test": {
+      "Fixed 1": {
+        "fleet_shifts": 24.0,
+        "lost": 43.124,
+        "reward": -304.349,
+        "reward_se": 9.31142484603332,
+        "reward_std": 208.2097892311102,
+        "served": 73.738,
+        "terminal_backlog": 9.546,
+        "waiting": 139.038
+      },
+      "Fixed 2": {
+        "fleet_shifts": 48.0,
+        "lost": 8.392,
+        "reward": 83.521,
+        "reward_se": 3.9427475997419035,
+        "reward_std": 88.16251651147029,
+        "served": 111.646,
+        "terminal_backlog": 6.37,
+        "waiting": 32.474
+      },
+      "Fixed 3": {
+        "fleet_shifts": 72.0,
+        "lost": 1.65,
+        "reward": 66.172,
+        "reward_se": 5.221671431359326,
+        "reward_std": 116.7601227668808,
+        "served": 119.416,
+        "terminal_backlog": 5.342,
+        "waiting": 3.728
+      },
+      "Greedy backlog": {
+        "fleet_shifts": 42.944,
+        "lost": 1.678,
+        "reward": 224.538,
+        "reward_se": 3.27813811346959,
+        "reward_std": 73.30139661350923,
+        "served": 119.36,
+        "terminal_backlog": 5.37,
+        "waiting": 4.428
+      },
+      "Q-learning": {
+        "fleet_shifts": 40.254,
+        "lost": 1.916,
+        "reward": 225.965,
+        "reward_se": 3.1442565494083,
+        "reward_std": 70.30771383175886,
+        "served": 118.868,
+        "terminal_backlog": 5.624,
+        "waiting": 11.076
+      }
+    },
+    "training_episodes_per_run": 2000,
+    "tuning": [
+      {
+        "alpha": 0.08,
+        "gamma": 0.9,
+        "validation_mean_reward": 214.975,
+        "validation_seed_sd": 3.237024010483157
+      },
+      {
+        "alpha": 0.15,
+        "gamma": 0.95,
+        "validation_mean_reward": 176.29000000000002,
+        "validation_seed_sd": 8.286539620908648
+      },
+      {
+        "alpha": 0.25,
+        "gamma": 0.95,
+        "validation_mean_reward": 164.67266666666666,
+        "validation_seed_sd": 6.238529082332713
+      }
+    ],
+    "visited_state_actions": 312
+  },
+  "sha256": "8d2bfd9a51ecdafe1251581cf89b1df41bf6ff8fee3226b1bf851e030d787e99"
+}

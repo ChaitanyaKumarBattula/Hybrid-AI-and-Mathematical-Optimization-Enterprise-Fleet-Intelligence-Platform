@@ -1,0 +1,565 @@
+{
+  "01": {
+    "reference_cost": 346,
+    "reference_feasible_plans": 34,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 346.0,
+    "opened_count": 2,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2"
+        ],
+        "load": 7,
+        "distribution_cost": 76.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C3"
+        ],
+        "load": 5,
+        "distribution_cost": 50.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "02": {
+    "reference_cost": 502,
+    "reference_feasible_plans": 26,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 502.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "load": 14,
+        "distribution_cost": 252.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "03": {
+    "reference_cost": 466,
+    "reference_feasible_plans": 6,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 466.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": false,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "load": 12,
+        "distribution_cost": 216.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "04": {
+    "reference_cost": null,
+    "reference_feasible_plans": 0,
+    "certificate": true,
+    "status": "INFEASIBLE"
+  },
+  "05": {
+    "reference_cost": 466,
+    "reference_feasible_plans": 34,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 466.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 500,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "load": 12,
+        "distribution_cost": 216.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "06": {
+    "reference_cost": 466,
+    "reference_feasible_plans": 31,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 466.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": true,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "load": 12,
+        "distribution_cost": 216.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "07": {
+    "reference_cost": null,
+    "reference_feasible_plans": 0,
+    "certificate": true,
+    "status": "INFEASIBLE"
+  },
+  "08": {
+    "reference_cost": 466,
+    "reference_feasible_plans": 26,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 466.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "load": 12,
+        "distribution_cost": 216.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "09": {
+    "reference_cost": null,
+    "reference_feasible_plans": 0,
+    "certificate": true,
+    "status": "INFEASIBLE"
+  },
+  "10": {
+    "reference_cost": 0,
+    "reference_feasible_plans": 8,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 0.0,
+    "opened_count": 0,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "11": {
+    "reference_cost": 140,
+    "reference_feasible_plans": 12,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 140.0,
+    "opened_count": 1,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1"
+        ],
+        "load": 4,
+        "distribution_cost": 40.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "12": {
+    "reference_cost": 340,
+    "reference_feasible_plans": 34,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 340.0,
+    "opened_count": 2,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C2",
+          "C3"
+        ],
+        "load": 8,
+        "distribution_cost": 80.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1"
+        ],
+        "load": 4,
+        "distribution_cost": 40.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "13": {
+    "status": "REJECTED",
+    "reason": "Invalid numerical input"
+  },
+  "14": {
+    "reference_cost": 351.0,
+    "reference_feasible_plans": 30,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 351.0,
+    "opened_count": 2,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2"
+        ],
+        "load": 7.5,
+        "distribution_cost": 81.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C3"
+        ],
+        "load": 5,
+        "distribution_cost": 50.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      }
+    ],
+    "mip_gap": 0.0
+  },
+  "15": {
+    "reference_cost": 550,
+    "reference_feasible_plans": 3580,
+    "certificate": true,
+    "status": "OPTIMAL_REVIEW",
+    "total_cost": 550.0,
+    "opened_count": 3,
+    "allocation": [
+      {
+        "id": "D1",
+        "capacity": 8,
+        "fixed_cost": 100,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C1",
+          "C2"
+        ],
+        "load": 7,
+        "distribution_cost": 76.0
+      },
+      {
+        "id": "D2",
+        "capacity": 7,
+        "fixed_cost": 120,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C3"
+        ],
+        "load": 5,
+        "distribution_cost": 50.0
+      },
+      {
+        "id": "D3",
+        "capacity": 15,
+        "fixed_cost": 250,
+        "available": true,
+        "mandatory": false,
+        "opened": false,
+        "customers": [],
+        "load": 0,
+        "distribution_cost": 0.0
+      },
+      {
+        "id": "D4",
+        "capacity": 10,
+        "fixed_cost": 140,
+        "available": true,
+        "mandatory": false,
+        "opened": true,
+        "customers": [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "load": 7,
+        "distribution_cost": 64.0
+      }
+    ],
+    "mip_gap": 0.0
+  }
+}
