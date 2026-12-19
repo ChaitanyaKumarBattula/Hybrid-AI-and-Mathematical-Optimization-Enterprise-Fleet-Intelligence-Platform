@@ -1,54 +1,113 @@
 # Hybrid AI and  Mathematical Optimization  Enterprise Fleet Intelligence  Platform
 
-## V49 — Current cumulative portfolio candidate
-See V49_START_HERE.txt for installation. All nine home modules are included. Earlier release notes are historical. Full regression and Windows visual verification remain pending.
+# Fleet Intelligence
+### Enterprise Logistics Intelligence & Fleet Optimisation Platform
 
-# FLEET INTELLIGENCE — V24
-Enterprise Logistics Intelligence & Fleet Optimisation Platform
+**By Chaitanya Kumar Battula**
 
-By CHAITANYA KUMAR BATTULA
+[View the visual project brochure](Fleet_Intelligence_Visual_Project_Glimpse_Professional_Edition_V2.pdf)
 
-## Windows installation and daily operation
-1. Extract the complete ZIP to `D:\Fleet_Optimisation_Platform`. For an upgrade, back up the previous folder, especially `.venv`, local models and logs. Prefer a fresh folder or remove the obsolete root `Run_Project.cmd` from the earlier release after backup. Do not move an existing virtual environment to another folder.
-2. Install Python 3.12 (with the Windows Python launcher) and Google Chrome if not already installed.
-3. Double-click **Setup.cmd** once. It creates or reuses `.venv`, installs `requirements.txt`, checks dependencies and verifies the hashes of the 22 primary supplied artifacts. Internet is needed to install missing packages.
-4. Double-click **Project_RUN.cmd**. It activates `.venv`, starts a loopback-only FastAPI server if necessary, checks readiness and launches Chrome at http://127.0.0.1:8000. There is no training or dependency installation in daily launch. The console is minimized/closed; the server logs to `LOGS/web_server.log`. Closing Chrome does not stop the server; use Task Manager to stop the specific Uvicorn Python process if needed. An existing V24 server is reused. Stop any running V23 Uvicorn server before launching V24. If port 8000 is occupied by a different server, the launcher reports failure.
-5. Click Machine Learning on the enterprise dashboard, then a Model Card, review/edit sample inputs and click Execute Model. Use Home to return. Results are computed from supplied artifacts and may be downloaded as JSON. The Portfolio and Engineering Centre provide access to model evidence, charts, notebooks and Word reports.
+Fleet Intelligence brings logistics operations and decision-making into one application. The idea is simple: predict what is likely to happen, reason through the options and find better ways of using vehicles, people and resources.
 
-## Scope and limitations
-All 22 primary model artifacts and original model folders are preserved. The web app uses existing inference algorithms with model-specific adapters. Input defaults and most numeric ranges derive from complete held-out examples and observed ranges, not universal real-world limits. Forecasts start from the saved historical model endpoint, not today's date. ML18 needs its bundled ratings reference data; ML17 uses mined rules. ML19 accepts 2–20 routes via API, with three editable alternatives in UI. No batch CSV upload in V23. No authentication, external deployment, operational database, live data, or field validation. The models use programmatically generated operational data. Advisory and experimental limitations are displayed in the workbench. Only load trusted supplied artifacts.
+It includes **22 trained ML models across 12 categories, 12 hybrid AI workbenches, 10 optimisation techniques and nine application modules**, supported by a Python/FastAPI application and a Terraform-based AWS deployment design.
 
-## Verification
-46 web tests passed in Linux/Python 3.13.5 with one LightGBM feature-name warning and an XGBoost interpreter shutdown cleanup warning. Actual Windows CMD, Python 3.12 runtime and browser rendering/click-through remain unverified; Chromium navigation was blocked by the build environment. The six-column CSS is designed for a 1366×768 laptop, not a verified fit. See DOCUMENTATION/V23_RELEASE_NOTES.md. Original development scripts remain in subdirectories for reproducibility but are not exposed through the root launcher.
+## Working with the platform
 
-## V24 initial Traditional AI release
-The new 3 × 3 home has three active modules: Machine Learning, Artificial Intelligence and Engineering Centre. Six future modules are disabled. The ML dashboard is now `/ml` and sorted A–Z. AI workbenches are at `/ai`; all 12 operate on bounded, illustrative logistics scenarios. No additional Python dependencies or training are needed. See DOCUMENTATION/V24_RELEASE_NOTES.md for current scope and verified tests.
+The application opens with nine modules:
 
+| Module | What it does |
+|---|---|
+| Master Data | Maintains customers, drivers, warehouses and vehicles. |
+| Shipment Management | Registers and manages shipments through their lifecycle. |
+| Fleet Management | Tracks vehicle availability, assignments and maintenance. |
+| Machine Learning | Runs trained models against editable operational inputs. |
+| Artificial Intelligence | Compares decisions using search, reasoning and planning algorithms. |
+| Mathematical Optimisation | Solves routing, scheduling, cost and capacity problems. |
+| Command Centre | Brings operational records, dispatch recommendations and ML advisory results together. |
+| Analytics Centre | Presents shipment activity, fleet readiness and operational KPIs. |
+| Engineering Centre | Provides access to model evidence, notebooks, reports and APIs. |
 
-## V26_AI_2
-Second hybrid AI workbench: fleet maintenance decision support. See DOCUMENTATION/V26_AI_2_RELEASE_NOTES.md. 102 web tests passed; local Windows/browser verification pending.
+## Machine learning
 
-## V27_AI_3
-Third hybrid workbench: shipment priority. See DOCUMENTATION/V27_AI_3_RELEASE_NOTES.md. Stop server with Ctrl+C before replacing files, retain existing .venv, run Project_RUN.cmd. No Setup rerun needed if dependencies unchanged.
+The models cover these areas:
 
-## V28_AI_4
-Constraint satisfaction for driver/vehicle assignment, two supplied ML models, 13 scenarios, executed evidence notebook and Word report. All four hybrid workbenches include Execute Hybrid AI, Reload Demo Data, and Explain AI Algorithm. Explanation pages identify actual AI inputs and separate advisory outputs. Stop server with Ctrl+C before replacing files; preserve the existing .venv in place. Setup.cmd upgrades pip and installs dependencies only when needed; Project_RUN.cmd retains the server console for Ctrl+C. No new dependencies or training. See DOCUMENTATION/V28_AI_4_RELEASE_NOTES.md.
+- **Travel and delivery:** travel time, travel-time uncertainty, traffic congestion, late-delivery risk, delivery failure and order cancellation.
+- **Fleet condition and fuel:** fuel consumption, fuel anomalies, vehicle anomalies, breakdown risk, remaining useful life and fault diagnosis.
+- **Planning and demand:** demand forecasting, depot workload, loading time and delivery-zone clustering.
+- **Commercial and operational intelligence:** customer segmentation, carrier recommendation, shipment consolidation, route ranking, telemetry compression and dynamic fleet dispatch.
 
-## V29_AI_5
-# V29_AI_5 — STRIPS planning
-15 scenario acceptance tests; 14 valid scenarios independently checked. 151 web tests passed (Linux Python 3.13), 17 inherited LightGBM feature-name warnings and XGBoost interpreter cleanup warning. No dependency or CMD changes. Models ML01 and ML13 contribute action costs. Generated operational data; sequential one-shipment planner; no real execution, field validation, parallel steps or dynamic rescheduling. Windows and browser click-through pending. AI_1 revised Word report still pending.
+The models include Random Forest, XGBoost, CatBoost, LightGBM, Gradient Boosting, SVM, logistic and quantile regression, SARIMA, Holt-Winters, K-Means, DBSCAN, Isolation Forest, PCA and other specialised methods.
 
-## V30_AI_6 — Current release
-Case-based logistics disruption support: 72 generated historical cases, 19 executable demos, controlled ML-only comparisons, report, notebook and explanation page. Apply the update patch only to V29_AI_5. Preserve .venv and both CMD files. See DOCUMENTATION/V30_AI_6_RELEASE_NOTES.md.
+The application verifies and loads supplied trained models for inference. Model folders retain datasets, evaluation results, notebooks and engineering evidence.
 
-## V31 AI_7 — Intelligent Fleet Resource Allocation
-Genetic Algorithm with ML01 Random Forest travel time and ML04 Gradient Boosting fuel, assigning multiple dedicated sequential trips per available vehicle within payload and shift limits. Configurable fuel/time weights, 15 demo cases, exact enumeration on up to seven trips and greedy baseline, convergence chart, editable inputs, explanation page and engineering evidence. Apply V31 patch only over V30_AI_6. No new dependencies or training. See DOCUMENTATION/V31_AI_7_RELEASE_NOTES.md and included test evidence. All data and predicted outcomes are illustrative, not field validation.
+## Hybrid AI
 
-## V32 AI_8 — Intelligent Multi-Stop Delivery Optimisation
-Ant Colony Optimisation with supplied ML01 travel-time and ML04 fuel predictions. Single-vehicle depot-return tours, directed closures, payload and shift checks; 15 scenarios, exact enumeration through seven stops, nine-stop heuristic comparison. Apply only over V31_AI_7; no new dependencies. See DOCUMENTATION/V32_AI_8_RELEASE_NOTES.md and V32_TEST_EVIDENCE.txt.
+The hybrid workbenches use model evidence alongside road networks, business rules and operational constraints.
 
-## V36_AI_12 — Hybrid AI milestone
-All 12 Hybrid AI workbenches and 22 supplied ML models are exposed by the enterprise dashboard. AI_12 implements finite Minimax search with Alpha-Beta Pruning and three supplied ML models. See `AI_MODELS/AI_12/AI_12_Engineering_Report.md` for theory, actual results and limitations. Stop the server with Ctrl+C before upgrading, keep the existing `.venv` in place, and run `Project_RUN.cmd`. No new dependencies. For a fresh installation run Setup.cmd once before Project_RUN.cmd. All 295 web tests passed across five separate processes; local Windows/browser verification remains pending. This is an engineering prototype, not a field-validated production service. Mathematical Optimisation and enterprise integration are subsequent phases.
+The 12 approaches cover A* Search, Bayesian Reasoning, Minimax with Alpha-Beta Pruning, Constraint Satisfaction, STRIPS Planning, Case-Based Reasoning, Genetic Algorithms, Ant Colony Optimisation, Multi-Agent Coordination, Rule-Based Expert Systems, Monte Carlo Tree Search and Fuzzy Logic.
 
-## V46 cumulative candidate
-See RELEASE_EVIDENCE/V49/Historical_V46_START_HERE.txt for historical installation instructions and RELEASE_EVIDENCE for verification. Earlier release notes below/above are historical.
+For example, intelligent route planning uses predicted travel time as its search cost, reports the selected route, fuel estimate and deadline margin, and compares the result with Dijkstra's algorithm.
+
+## Mathematical optimisation
+
+The optimisation layer handles ten practical decision problems:
+
+- Transportation cost and distribution network optimisation.
+- Fleet selection, capacity planning and cargo loading.
+- Capacitated vehicle routing and routing with delivery time windows.
+- Driver and shift scheduling.
+- Warehouse and depot location planning.
+- Multi-objective optimisation and fleet planning under demand uncertainty.
+
+The underlying methods include Linear and Mixed-Integer Linear Programming, CVRP, VRPTW, Constraint Programming, Minimum-Cost Flow, Multidimensional Knapsack, Capacitated Facility Location, Pareto/Epsilon Constraints and Two-Stage Stochastic Programming.
+
+## Application and cloud engineering
+
+FastAPI connects the application's business workflows, model inference and optimisation engines. Jinja2 templates provide the browser interface, while a local SQLite database stores operational records.
+
+The Terraform package defines an AWS deployment in Mumbai (`ap-south-1`), including:
+
+| Layer | Infrastructure |
+|---|---|
+| Network | Two availability zones, public and private subnets, Internet Gateway and two NAT Gateways |
+| Application | EKS, two private EC2 worker nodes and an Application Load Balancer |
+| Data | Multi-AZ RDS PostgreSQL and ElastiCache Redis |
+| ML serving | SageMaker CPU inference endpoints for travel time and fuel consumption |
+| Artefacts | S3 model storage and ECR container images |
+| Security and monitoring | IAM, Systems Manager, Secrets Manager and CloudWatch |
+
+Terraform and the deployment controller handle provisioning, image/model publication, application deployment and verification.
+
+## Running locally
+
+On Windows, install Python 3.12 and Google Chrome, then open CMD in the project root.
+
+```cmd
+Setup.cmd
+Project_RUN.cmd
+```
+
+Setup prepares the environment and checks model files. The application opens at [http://127.0.0.1:8000](http://127.0.0.1:8000). Choose a workbench, edit the sample inputs and run it. Review the result in the browser or download the available evidence.
+
+For AWS deployment, refer to [the Terraform guide](TERRAFORM/README.md). Review the infrastructure plan, credentials and cost before provisioning resources.
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `MODELS/` | ML model implementations, datasets, evaluations and notebooks |
+| `SAVED_MODELS/` | Supplied trained model artefacts and metadata |
+| `AI_MODELS/` | Hybrid algorithms, scenarios and engineering reports |
+| `OPT_MODELS/` | Optimisation formulations, solver implementations and evidence |
+| `WEB_APP/` | FastAPI application, templates, static files and tests |
+| `DATA/` | Local operational database |
+| `CODES/` | Project utility scripts |
+| `RELEASE_EVIDENCE/` | Release notes and regression evidence |
+| `TERRAFORM/` | AWS infrastructure modules and deployment tooling |
+
+The repository includes 49 passing targeted V49 regression tests and eight passing offline cloud-package checks, along with model checksum verification. The sample scenarios use generated logistics data so that the workbenches can be explored and tested without exposing real customer or vehicle records.
+
+## Technology stack
+
+Python 3.12 · FastAPI · Jinja2 · NumPy · Pandas · scikit-learn · SciPy/HiGHS · XGBoost · CatBoost · LightGBM · statsmodels · SQLite · PostgreSQL · Redis · Docker · Kubernetes · AWS · Terraform · Pytest · Jupyter
+
